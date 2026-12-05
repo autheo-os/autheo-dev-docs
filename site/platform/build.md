@@ -24,12 +24,12 @@ The DevHub dashboard is the developer's home. Public pages describe it; the dash
 
 **Command line and local development** (source-backed, see [DevHub API and CLI reference](../devhub/api.md)):
 
-- `@shadw/cli` is the npm wrapper for the `shadw` CLI (deploy, projects, domains, databases, workflows, observability). The package and binary still use the platform's earlier working name.
+- `@shadw/cli` is the npm wrapper for the `shadw` CLI (deploy, projects, domains, databases, workflows, observability).
 - `@shadw/node` boots a real single `hive-cloud` node locally with `npx`, the same server binary fleet nodes run, in mock mode for development.
 - Operator CLIs `hivectl` and `fluidctl` exist in the same repository.
 
 ::: warning Naming
-DevHub was developed under the working names *shadw* and *OpenEdge*. Package names, the CLI binary, `llms.txt` and the API host `api.shadw.cloud` still use them. They are the same product as Autheo DevHub. The live getting-started page names `api.autheo.dev`, which did not resolve on 2026-10-12; use the host shown in your dashboard's API reference.
+The live getting-started page names `api.autheo.dev`, which did not resolve on 2026-10-12; use the host shown in your dashboard's API reference.
 :::
 
 ## 2. Full-stack SDKs

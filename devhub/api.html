@@ -3,7 +3,7 @@
 <p><strong>Generated from code — do not edit by hand.</strong> Produced by <code>scripts/gen-devhub-reference.mjs</code> from <a href="https://github.com/autheo-os/L0_devhub_deploy">autheo-os/L0_devhub_deploy</a> commit <a href="https://github.com/autheo-os/L0_devhub_deploy/tree/29abc9f68731963039a2fbfc3371f0237c93d39e"><code>29abc9f68731</code></a> (committed 2026-10-12), files <code>ui/lib/api-catalog.ts</code> and <code>crates/shadw-cli/src/main.rs</code>.</p>
 <p>The catalog lists <strong>34 endpoints</strong> in 8 groups and the DevHub CLI (<code>shadw</code>) has <strong>14 top-level commands</strong>. Autheo DevHub is the developer cloud at <a href="https://dev.autheo.com">dev.autheo.com</a>; see <a href="./index.html">DevHub (Layer 0)</a> for authentication and what is live.</p>
 <aside class="notice"><p class="notice-title">Base URL</p>
-<p>The catalog documents <code>https://api.shadw.cloud</code> as the API host, a legacy hostname from before the product was unified as Autheo DevHub at dev.autheo.com (create API keys there); paths are identical wherever the API is served. A self-hosted node serves the same admin API on <code>http://127.0.0.1:8786</code> by default (the CLI's default).</p>
+<p>The catalog documents <code>https://api.shadw.cloud</code> as the API host (create API keys at dev.autheo.com); paths are identical wherever the API is served. A self-hosted node serves the same admin API on <code>http://127.0.0.1:8786</code> by default (the CLI's default).</p>
 </aside>
 <h2 id="endpoints">Endpoints</h2>
 <table tabindex="0">
@@ -1129,7 +1129,7 @@
 <p><code>GET /v1/resources</code></p>
 <p>Live cluster resource totals (CPU, memory, disk) across the mesh and this node's usage.</p>
 <h2 id="devhub-cli-commands">DevHub CLI commands</h2>
-<p>The DevHub CLI binary, its config file and environment variables still carry the legacy name <code>shadw</code> in code. Every request sends <code>Authorization: Bearer &lt;key&gt;</code>. Configure with <code>shadw auth</code> (saves <code>~/.shadw/config.json</code>) or the environment: <code>SHADW_API_URL</code>, <code>SHADW_TOKEN</code>, <code>SHADW_TEAM</code>.</p>
+<p>Every request sends <code>Authorization: Bearer &lt;key&gt;</code>. Configure with <code>shadw auth</code> (saves <code>~/.shadw/config.json</code>) or the environment: <code>SHADW_API_URL</code>, <code>SHADW_TOKEN</code>, <code>SHADW_TEAM</code>.</p>
 <table tabindex="0">
 <thead>
 <tr>

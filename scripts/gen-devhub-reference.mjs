@@ -79,7 +79,7 @@ function render(d) {
 The catalog lists **${n} endpoints** in ${d.categories.length} groups and the DevHub CLI (\`shadw\`) has **${d.cli.length} top-level commands**. Autheo DevHub is the developer cloud at [dev.autheo.com](https://dev.autheo.com); see [DevHub (Layer 0)](./index.md) for authentication and what is live.
 
 ::: warning Base URL
-The catalog documents \`${d.apiBase}\` as the API host, a legacy hostname from before the product was unified as Autheo DevHub at dev.autheo.com (create API keys there); paths are identical wherever the API is served. A self-hosted node serves the same admin API on \`http://127.0.0.1:8786\` by default (the CLI's default).
+The catalog documents \`${d.apiBase}\` as the API host (create API keys at dev.autheo.com); paths are identical wherever the API is served. A self-hosted node serves the same admin API on \`http://127.0.0.1:8786\` by default (the CLI's default).
 :::
 
 ## Endpoints
@@ -96,7 +96,7 @@ The catalog documents \`${d.apiBase}\` as the API host, a legacy hostname from b
       md += params('Path parameters', e.pathParams) + params('Query parameters', e.queryParams) + params('Body', e.bodyParams);
     }
   }
-  md += `\n## DevHub CLI commands\n\nThe DevHub CLI binary, its config file and environment variables still carry the legacy name \`shadw\` in code. Every request sends \`Authorization: Bearer <key>\`. Configure with \`shadw auth\` (saves \`~/.shadw/config.json\`) or the environment: \`SHADW_API_URL\`, \`SHADW_TOKEN\`, \`SHADW_TEAM\`.\n\n| Command | Purpose |\n| --- | --- |\n`;
+  md += `\n## DevHub CLI commands\n\nEvery request sends \`Authorization: Bearer <key>\`. Configure with \`shadw auth\` (saves \`~/.shadw/config.json\`) or the environment: \`SHADW_API_URL\`, \`SHADW_TOKEN\`, \`SHADW_TEAM\`.\n\n| Command | Purpose |\n| --- | --- |\n`;
   for (const c of d.cli) md += `| \`shadw ${c.command}\` | ${esc(c.summary)} |\n`;
   return md;
 }

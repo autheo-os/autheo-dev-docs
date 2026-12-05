@@ -1,6 +1,6 @@
 # DevHub (Layer 0)
 
-**Autheo DevHub** at [dev.autheo.com](https://dev.autheo.com) is Autheo's developer cloud: Git deployments, serverless functions, containers, static sites, databases, cron jobs, workflows, domains, logs and game servers, run on a peer-to-peer compute fabric instead of a single cloud region. Its code is [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) (commit `29abc9f`, 2026-10-12). The node software is called **Hive**. A few identifiers in the code still carry the earlier working name *shadw* (the CLI binary, its config and environment variables, and a legacy API hostname); this documentation uses Autheo DevHub and dev.autheo.com throughout.
+**Autheo DevHub** at [dev.autheo.com](https://dev.autheo.com) is Autheo's developer cloud: Git deployments, serverless functions, containers, static sites, databases, cron jobs, workflows, domains, logs and game servers, run on a peer-to-peer compute fabric instead of a single cloud region. Its code is [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) (commit `29abc9f`, 2026-10-12). The node software is called **Hive**.
 
 This page covers what is implemented and how to use it. The generated [DevHub API and CLI reference](./api.md) lists every endpoint and command.
 
@@ -35,8 +35,8 @@ Checked anonymously on 2026-10-12:
 | `https://dev.autheo.com/` and marketing/docs pages (`/docs`, `/features`, `/pricing`, `/status`, `/blog` …) | Served (HTTP 200) |
 | Dashboard routes (`/projects`, `/deployments`, `/new`, `/settings/api-keys`, `/run-node` …) | Redirect to `/sign-in`; an account is required |
 | `/api`, `/api/market/theo` on dev.autheo.com | 404 |
-| `https://api.shadw.cloud/healthz` (legacy API hostname still used by the dashboard's API reference) | Returned `ok` |
-| `https://dev.autheo.com/llms.txt` | Served, but still describes the product under the legacy name |
+| `https://api.shadw.cloud/healthz` (API host) | Returned `ok` |
+| `https://dev.autheo.com/llms.txt` | Served |
 | `https://api.autheo.dev` (named on the live getting-started page) | Did not resolve (DNS) |
 
 So today you use DevHub through the signed-in dashboard, or through the API/CLI with an API key created in the dashboard. See [Status](../reference/status.md) for the wider evidence matrix.
@@ -47,12 +47,12 @@ Every API request carries `Authorization: Bearer <key>`, which scopes it to your
 
 ## Deploy with the CLI
 
-The DevHub CLI is built from `crates/shadw-cli`; its binary is still named `shadw` (the `autheo` command name shown in the repository README is not built yet).
+The DevHub CLI is built from `crates/shadw-cli`; the binary is `shadw`.
 
 ```bash
 # configure once (writes ~/.shadw/config.json), or export the variables below
 shadw auth
-export SHADW_API_URL=https://api.shadw.cloud   # current DevHub API host (legacy name); local node: http://127.0.0.1:8786
+export SHADW_API_URL=https://api.shadw.cloud   # DevHub API host; local node: http://127.0.0.1:8786
 export SHADW_TOKEN=<api key>
 export SHADW_TEAM=<team slug>                  # optional
 

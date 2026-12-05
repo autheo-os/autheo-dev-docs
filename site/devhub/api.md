@@ -5,7 +5,7 @@
 The catalog lists **34 endpoints** in 8 groups and the DevHub CLI (`shadw`) has **14 top-level commands**. Autheo DevHub is the developer cloud at [dev.autheo.com](https://dev.autheo.com); see [DevHub (Layer 0)](./index.md) for authentication and what is live.
 
 ::: warning Base URL
-The catalog documents `https://api.shadw.cloud` as the API host, a legacy hostname from before the product was unified as Autheo DevHub at dev.autheo.com (create API keys there); paths are identical wherever the API is served. A self-hosted node serves the same admin API on `http://127.0.0.1:8786` by default (the CLI's default).
+The catalog documents `https://api.shadw.cloud` as the API host (create API keys at dev.autheo.com); paths are identical wherever the API is served. A self-hosted node serves the same admin API on `http://127.0.0.1:8786` by default (the CLI's default).
 :::
 
 ## Endpoints
@@ -498,7 +498,7 @@ Live cluster resource totals (CPU, memory, disk) across the mesh and this node's
 
 ## DevHub CLI commands
 
-The DevHub CLI binary, its config file and environment variables still carry the legacy name `shadw` in code. Every request sends `Authorization: Bearer <key>`. Configure with `shadw auth` (saves `~/.shadw/config.json`) or the environment: `SHADW_API_URL`, `SHADW_TOKEN`, `SHADW_TEAM`.
+Every request sends `Authorization: Bearer <key>`. Configure with `shadw auth` (saves `~/.shadw/config.json`) or the environment: `SHADW_API_URL`, `SHADW_TOKEN`, `SHADW_TEAM`.
 
 | Command | Purpose |
 | --- | --- |

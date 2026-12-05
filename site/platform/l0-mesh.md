@@ -35,7 +35,7 @@ The public router, `fluid-gateway`, picks the deployment by `Host`, resolves the
 
 ## Run a node
 
-- **Locally, for development:** `npx @shadw/node` boots one real `hive-cloud` node in mock mode (package still uses the working name). ([Build with DevHub](./build.md#_1-ide-toolkit))
+- **Locally, for development:** `npx @shadw/node` boots one real `hive-cloud` node in mock mode. ([Build with DevHub](./build.md#_1-ide-toolkit))
 - **As a provider:** self-hosted nodes are an Enterprise feature today; read [provider preparation](../guides/provider-design.md). Public provider onboarding is **planned**.
 - **From a browser:** sign in to dev.autheo.com and open `/run-node`.
 
