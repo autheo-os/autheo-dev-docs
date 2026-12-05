@@ -147,7 +147,7 @@
     {
       "file": "mcp/index.md",
       "sourceSha256": null,
-      "publishedSha256": "aa651717357fd84273c07fe7d8bb059483b983303dc55431af611369a18995ca",
+      "publishedSha256": "8cacf9f4a447216a4785acb3b796c92f3ae9796442918448b8722cbf5cf85626",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -158,7 +158,7 @@
     {
       "file": "mcp/tools.md",
       "sourceSha256": null,
-      "publishedSha256": "44c877abfb5ace71f7c86852cfc27254f350a9d5b675c144ad141bcf6f916a2b",
+      "publishedSha256": "c6bb322b6ef2e84096df636e77dec7250994a3b87ae6aa8e5ee96c5378539a24",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "482c0b5eeca907d97ede5836a713cc73815feb63f3f2ff96ea7c2e2f13bdd46b",
+      "publishedSha256": "696389775c33900cb56607363620d7308b1e44ba04be7ec47c1351bccf116390",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -205,7 +205,7 @@
     {
       "file": "concepts/aos-stack.md",
       "sourceSha256": null,
-      "publishedSha256": "4d372cab790ca910fd66302162e4ace06d75f5eb2c8ea62622c30cf3ab991de4",
+      "publishedSha256": "5142c76d9402830e01d589197bc3fd4ddff5c5cbbed3be4538ed5d5358023e40",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -218,7 +218,7 @@
     {
       "file": "reference/faq.md",
       "sourceSha256": null,
-      "publishedSha256": "96af93d329ab16457c4014232a5ff513b1ce6d4c91f244ce87a5e24fab05ced0",
+      "publishedSha256": "fcbdf60e2595d58f3170335babba048636fad795d4aeb94153bfef6cb3ae822b",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -228,7 +228,7 @@
     {
       "file": "reference/changelog.md",
       "sourceSha256": null,
-      "publishedSha256": "c63db6ee3ea15d4c2f85e971859b553a1872358de036324b72e35cfbeec64cd1",
+      "publishedSha256": "e32b529ba03ec320ac11376aa025f64520a97f3d6d0afc6a6d8e66ab5e601016",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -272,7 +272,7 @@
     {
       "file": "platform/build.md",
       "sourceSha256": null,
-      "publishedSha256": "aec611a05d72c0c379bf87cfd2460e456cd2cb1ac1953ce97f6371fe963f14f8",
+      "publishedSha256": "782848a6a9ef231ea1aff7d4965cb35941ca1e48141a8149c1eb948de84debd0",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -373,7 +373,7 @@
     {
       "file": "platform/roadmap.md",
       "sourceSha256": null,
-      "publishedSha256": "b604f741157dd946102128bf246c7345901c8b4a9fba6f77c085f4f8a07c7c43",
+      "publishedSha256": "853c4d6afed01f1a36230d2260f5fce34d28f47cd04a53e30842e6301e1432f9",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [

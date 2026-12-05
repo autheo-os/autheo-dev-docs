@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Evidence-led AUTHEO developer documentation: chain references and clearly qualified ecosystem design guides."><title>Autheo MCP server · AUTHEO Docs</title><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/docs.css"><script src="../assets/search-index.js" defer></script><script src="../assets/docs.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">A</span> AUTHEO <span class="brand-label">DOCS</span></a><div class="header-actions"><span class="header-note">Evidence-led guides</span><button type="button" id="search-jump" class="hbtn" hidden>Search <kbd>/</kbd></button><button type="button" id="theme-toggle" class="hbtn" hidden>Theme</button><a class="hbtn" href="https://github.com/autheo-os/autheo-dev-docs">GitHub ↗</a></div></header><div class="layout"><aside class="sidebar"><details class="navigation" open><summary>Browse documentation</summary><nav aria-label="Documentation"><section class="nav-group"><h2>Start here</h2><ul><li><a href="../index.html">AUTHEO documentation</a></li><li><a href="../getting-started/index.html">Getting started</a></li><li><a href="../platform/index.html">Platform map</a></li><li><a href="../platform/stack.html">The Autheo stack (L1 → apps)</a></li><li><a href="../platform/journeys.html">Developer journeys</a></li><li><a href="../platform/roadmap.html">Roadmap and status</a></li></ul></section><section class="nav-group"><h2>1 · Build: DevHub</h2><ul><li><a href="../platform/build.html">Build with DevHub</a></li><li><a href="../devhub/index.html">DevHub (Layer 0)</a></li><li><a href="../devhub/api.html">DevHub API and CLI reference</a></li><li><a href="../components/devhub.html">DevHub and OpenEdge</a></li><li><a aria-current="page" href="index.html">Autheo MCP server</a></li><li><a href="tools.html">MCP tool reference</a></li><li><a href="../concepts/aos-stack.html">Agent operating stack (AOS)</a></li><li><a href="../concepts/agent-trust.html">Identity and agent trust</a></li><li><a href="../components/freddie.html">Freddie agents</a></li></ul></section><section class="nav-group"><h2>2 · Ship: app ecosystem</h2><ul><li><a href="../platform/app-ecosystem.html">App ecosystem</a></li><li><a href="../guides/application-lifecycle.html">Plan an application</a></li></ul></section><section class="nav-group"><h2>Run: L0 mesh &amp; marketplace</h2><ul><li><a href="../platform/l0-mesh.html">Layer 0 mesh</a></li><li><a href="../platform/compute-marketplace.html">Compute and storage marketplace</a></li><li><a href="../platform/developer-usage.html">Developer usage and billing</a></li><li><a href="../components/marketplace.html">Marketplace</a></li><li><a href="../components/mesh.html">L0 Mesh</a></li><li><a href="../components/connectivity.html">Connectivity</a></li><li><a href="../guides/provider-design.html">Provider preparation</a></li></ul></section><section class="nav-group"><h2>Settle: THEO &amp; L1</h2><ul><li><a href="../platform/theo-economy.html">THEO economy</a></li><li><a href="../concepts/theo.html">THEO price feed and markets</a></li><li><a href="../platform/l1-networks.html">L1 testnet and mainnet</a></li><li><a href="../concepts/architecture.html">Architecture</a></li><li><a href="../reference/networks.html">Network reference</a></li><li><a href="../guides/integration.html">Integration preparation</a></li><li><a href="../guides/node-operator.html">Node preparation</a></li></ul></section><section class="nav-group"><h2>Concepts</h2><ul><li><a href="../concepts/ecosystem.html">Ecosystem concepts</a></li><li><a href="../concepts/data-flows.html">Data flows and handoffs</a></li><li><a href="../concepts/security.html">Security boundaries</a></li></ul></section><section class="nav-group"><h2>Reference</h2><ul><li><a href="../reference/api.html">API reference</a></li><li><a href="../reference/status.html">Status and support boundaries</a></li><li><a href="../reference/live-status.html">What is live (dated probes)</a></li><li><a href="../reference/sources.html">Sources and verification</a></li><li><a href="../reference/glossary.html">Glossary</a></li><li><a href="../reference/faq.html">FAQ</a></li><li><a href="../reference/changelog.html">Documentation changelog</a></li></ul></section><section class="nav-group"><h2>Maintain and troubleshoot</h2><ul><li><a href="../troubleshooting/index.html">Troubleshooting</a></li><li><a href="../contributing/index.html">Contributing</a></li><li><a href="../deployment/index.html">Standalone deployment</a></li></ul></section></nav></details></aside><div class="reading"><section class="search" aria-label="Search documentation" hidden><label for="docs-search">Search all 44 documents</label><input id="docs-search" type="search" placeholder="network, API, DevHub, MCP…" autocomplete="off" aria-controls="search-results" aria-describedby="search-status"><p id="search-status" role="status"></p><ul id="search-results"></ul></section><main id="main" tabindex="-1"><p class="eyebrow">AUTHEO / DEVELOPER DOCUMENTATION</p><article><h1 id="autheo-mcp-server">Autheo MCP server</h1>
-<p><a href="https://github.com/autheo-os/autheo-MCP">autheo-os/autheo-MCP</a> is a <strong>read-only</strong> <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. The tool list is in the generated <a href="./tools.html">MCP tool reference</a>.</p>
+<p><a href="https://github.com/autheo-os/autheo-MCP">autheo-os/autheo-MCP</a> is a <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (48 tools); seven opt-in tools can change DevHub, 55 tools in all. The tool list is in the generated <a href="./tools.html">MCP tool reference</a>.</p>
 <aside class="notice"><p class="notice-title">Prototype, not a live-service guarantee</p>
 <p>The repository README states that the implementation was verified with local contract fixtures and real MCP stdio sessions, "not proof of access to a live Autheo installation". Every tool only calls the endpoints you configure. Nothing is enabled automatically.</p>
 </aside>
 <h2 id="what-it-can-do">What it can do</h2>
-<p>From the repository README at commit <code>6634165</code> (version <code>0.3.0a1</code>):</p>
+<p>From the repository README at commit <code>483d74e</code> (version <code>0.3.0a1</code>):</p>
 <table tabindex="0">
 <thead>
 <tr>
@@ -20,7 +20,7 @@
 </tr>
 <tr>
 <td>DevHub (Layer 0)</td>
-<td>Nodes, deployments and their resources, deployment-derived project discovery and settings, builds and log tails, overview, cluster, mesh, security and wallet reads</td>
+<td>Nodes, deployments and their resources, project discovery and settings, builds, log tails, domains, functions, health, overview, cluster, mesh, security and wallet reads; wait for a build to finish</td>
 </tr>
 <tr>
 <td>Private bridge</td>
@@ -44,7 +44,11 @@
 </tr>
 </tbody>
 </table>
-<p>It exposes <strong>no</strong> private keys, wallet custody, payments, approval overrides, mandate issuance or transactions.</p>
+<p>It exposes <strong>no</strong> private keys, wallet custody, payments, approval overrides, mandate issuance or chain transactions.</p>
+<h2 id="opt-in-devhub-change-tools">Opt-in DevHub change tools</h2>
+<p>Set <code>AUTHEO_ENABLE_WRITES=1</code> to register seven tools that change DevHub: <code>autheo_devhub_deploy_git</code>, <code>autheo_devhub_redeploy_project</code>, <code>autheo_devhub_promote_deployment</code> (also rolls back), <code>autheo_devhub_set_env_var</code>, <code>autheo_devhub_delete_env_var</code>, <code>autheo_devhub_attach_domain</code> and <code>autheo_devhub_delete_project</code>.</p>
+<p>Every one is a <strong>preview</strong> until you call it again with <code>confirm=true</code>. The preview shows the exact request and hides secret values. Deleting a project is permanent and also needs <code>confirm_name</code> equal to the project name. A deploy with no project name picks a random one (for example <code>calm-heron-3fa9</code>); if a name is taken a short suffix is added and the deploy retried. If the hosted redeploy route answers 404, pass the project's <code>build_id</code> and the tool deploys that repository again with <code>redeploy=true</code>.</p>
+<p>On 5 December 2026 deploy, redeploy, name retry and delete were exercised against the hosted DevHub at couchflare.com.</p>
 <h2 id="install">Install</h2>
 <p>Needs Python 3 and git.</p>
 <pre tabindex="0"><code class="language-bash">git clone https://github.com/autheo-os/autheo-MCP.git
@@ -66,6 +70,10 @@ autheo-mcp                      # or: python -m autheo_mcp.server
 </thead>
 <tbody>
 <tr>
+<td><code>AUTHEO_PROFILE</code></td>
+<td><code>dev</code> points DevHub at the hosted <code>https://couchflare.com/cloud</code>; default <code>local</code></td>
+</tr>
+<tr>
 <td><code>AUTHEO_DEVHUB_URL</code></td>
 <td>Private Hive admin origin; default <code>http://127.0.0.1:8786</code></td>
 </tr>
@@ -76,6 +84,14 @@ autheo-mcp                      # or: python -m autheo_mcp.server
 <tr>
 <td><code>AUTHEO_HIVE_TEAM</code></td>
 <td>DevHub team; default <code>personal</code>; never forwarded to the Marketplace</td>
+</tr>
+<tr>
+<td><code>AUTHEO_DEVHUB_PROJECTS</code></td>
+<td>Comma-separated project names for discovery when the hosted API refuses to list deployments for an API key</td>
+</tr>
+<tr>
+<td><code>AUTHEO_ENABLE_WRITES</code></td>
+<td>Set to <code>1</code> to register the seven DevHub change tools; off by default</td>
 </tr>
 <tr>
 <td><code>AUTHEO_MARKETPLACE_API_URL</code></td>
@@ -146,7 +162,8 @@ autheo-mcp                      # or: python -m autheo_mcp.server
 <li><code>autheo_get_integration_guide</code> and <code>autheo_get_server_info</code>: local setup and capability map, no network.</li>
 <li><code>autheo_marketplace_list_listings</code>: commercial supply with optional type/region filters.</li>
 <li><code>autheo_marketplace_get_listing</code> and <code>autheo_marketplace_estimate_listing</code>: detail and local arithmetic.</li>
-<li><code>autheo_devhub_list_deployments</code>, <code>autheo_devhub_get_build_logs</code>, <code>autheo_devhub_status</code>: infrastructure inspection.</li>
+<li><code>autheo_devhub_list_deployments</code>, <code>autheo_devhub_get_build_logs</code>, <code>autheo_devhub_status</code> (with a <code>health</code> view): infrastructure inspection.</li>
+<li>With writes enabled: <code>autheo_devhub_deploy_git</code> (preview first), then <code>autheo_devhub_wait_for_build</code>.</li>
 </ol>
 <p>Resources: <code>autheo://network</code>, <code>autheo://marketplace</code>, <code>autheo://capabilities</code>, <code>autheo://integrations</code> (and <code>autheo://agent-trust</code> with the trust extra).</p>
 <h2 id="verify-your-install">Verify your install</h2>
@@ -155,4 +172,4 @@ python review/smoke_upgrade.py   # calls all tools against localhost fixtures ov
 </code></pre>
 <h2 id="licensing">Licensing</h2>
 <p>The MCP package is MIT. Upstream repositories it was built against keep their own terms; DevHub's <code>LICENSE.md</code> is restrictive and is not MIT.</p>
-</article><nav class="page-links" aria-label="Previous and next documents"><a rel="prev" href="../components/devhub.html">← DevHub and OpenEdge</a><a rel="next" href="tools.html">MCP tool reference →</a></nav><footer>Reviewed 9 October 2026 · Source-backed is not live-tested.<br>Verify release and network before use.</footer></main></div><aside class="outline" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#what-it-can-do">What it can do</a></li><li><a href="#install">Install</a></li><li><a href="#configure">Configure</a></li><li><a href="#connect-a-client">Connect a client</a></li><li><a href="#claude-desktop">Claude Desktop</a></li><li><a href="#claude-code">Claude Code</a></li><li><a href="#openclaw-and-other-stdio-hosts">OpenClaw and other stdio hosts</a></li><li><a href="#first-tools-to-try">First tools to try</a></li><li><a href="#verify-your-install">Verify your install</a></li><li><a href="#licensing">Licensing</a></li></ul></aside></div></body></html>
+</article><nav class="page-links" aria-label="Previous and next documents"><a rel="prev" href="../components/devhub.html">← DevHub and OpenEdge</a><a rel="next" href="tools.html">MCP tool reference →</a></nav><footer>Reviewed 9 October 2026 · Source-backed is not live-tested.<br>Verify release and network before use.</footer></main></div><aside class="outline" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#what-it-can-do">What it can do</a></li><li><a href="#opt-in-devhub-change-tools">Opt-in DevHub change tools</a></li><li><a href="#install">Install</a></li><li><a href="#configure">Configure</a></li><li><a href="#connect-a-client">Connect a client</a></li><li><a href="#claude-desktop">Claude Desktop</a></li><li><a href="#claude-code">Claude Code</a></li><li><a href="#openclaw-and-other-stdio-hosts">OpenClaw and other stdio hosts</a></li><li><a href="#first-tools-to-try">First tools to try</a></li><li><a href="#verify-your-install">Verify your install</a></li><li><a href="#licensing">Licensing</a></li></ul></aside></div></body></html>

@@ -25,6 +25,7 @@ const GROUPS = [
   ['Chain reads (CometBFT / Cosmos REST)', /^autheo_(get_network_status|get_latest_block|get_block|get_transaction|get_account|get_balance)$/],
   ['THEO display price', /^autheo_(get_theo_price|convert_)/],
   ['Marketplace', /^autheo_(marketplace_|get_order$)/],
+  ['DevHub write tools (opt-in, AUTHEO_ENABLE_WRITES=1)', /^autheo_devhub_(deploy_git|redeploy_project|promote_deployment|set_env_var|delete_env_var|attach_domain|delete_project)$/],
   ['DevHub (Hive admin API)', /^autheo_devhub_/],
   ['Legacy DevHub node inspection', /^autheo_(compute_|storage_|get_provider)/],
   ['Agent trust inspection', /^autheo_agent_/],
@@ -57,8 +58,8 @@ function collect(source) {
     method = 'docs/tools.json published by the MCP repository';
   } else {
     const venv = path.join(source, '.venv', 'bin', 'python');
-    const python = fs.existsSync(venv) ? venv : 'python3';
-    raw = JSON.parse(execFileSync(python, ['-c', PY], {cwd: source, encoding: 'utf8', timeout: 120000, env: {PATH: process.env.PATH, HOME: process.env.HOME}}));
+    const python = process.env.AUTHEO_MCP_PYTHON || (fs.existsSync(venv) ? venv : 'python3');
+    raw = JSON.parse(execFileSync(python, ['-c', PY], {cwd: source, encoding: 'utf8', timeout: 120000, env: {PATH: process.env.PATH, HOME: process.env.HOME, SYSTEMROOT: process.env.SYSTEMROOT, AUTHEO_ENABLE_WRITES: '1'}}));
     method = 'FastMCP tools/list and resources/list introspection of autheo_mcp.server';
   }
   const tools = (raw.tools || []).map(t => ({
@@ -104,7 +105,7 @@ function render(data) {
   out.push('**Generated from code — do not edit by hand.** This page is produced by ' + code('scripts/gen-mcp-reference.mjs') + ' from [autheo-os/autheo-MCP](' + s.repository + ') commit [' + code(s.commit.slice(0, 12)) + '](' + s.repository + '/tree/' + s.commit + ') (package version ' + code(s.version) + ', committed ' + s.committed.slice(0, 10) + ') using ' + s.method + '.', '');
   out.push('The registered surface at that commit is **' + data.counts.tools + ' tools** and **' + data.counts.resources + ' resources**. ' + readOnly + ' of ' + data.counts.tools + ' tools declare the MCP ' + code('readOnlyHint') + ' annotation. A tool being registered does not mean a live Autheo service is reachable: every tool calls only the endpoints you configure (see [MCP server](./index.md)).', '');
   out.push('::: warning Source-backed, not live-tested');
-  out.push('The MCP README states the implementation was verified with local contract fixtures and MCP stdio sessions, "not proof of access to a live Autheo installation". Descriptions below are the docstrings registered in code.');
+  out.push('The MCP README states the implementation was verified with local contract fixtures and MCP stdio sessions. The DevHub read, deploy, redeploy and delete tools were also exercised against the hosted DevHub on 2026-12-05; chain and Marketplace tools were not tested against live services. Descriptions below are the docstrings registered in code.');
   out.push(':::', '');
   out.push('## Summary', '');
   out.push('| Group | Tools |', '| --- | --- |');

@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/autheo-os/autheo-MCP",
-    "commit": "663416577abbd4ef5b7bb2d85448e70bb1a828f5",
-    "committed": "2026-10-12T17:47:44-06:00",
+    "commit": "483d74e9c6ab58ac3d1cce252c8e8edc7add65d7",
+    "committed": "2026-12-05T14:03:07-07:00",
     "version": "0.3.0a1",
     "method": "FastMCP tools/list and resources/list introspection of autheo_mcp.server"
   },
   "counts": {
-    "tools": 44,
+    "tools": 55,
     "resources": 5
   },
   "tools": [
@@ -260,6 +260,200 @@
       }
     },
     {
+      "name": "autheo_devhub_attach_domain",
+      "description": "Attach a custom domain to a project. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "project": {
+            "title": "Project",
+            "type": "string"
+          },
+          "domain": {
+            "title": "Domain",
+            "type": "string"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "project",
+          "domain"
+        ],
+        "title": "autheo_devhub_attach_domainArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_delete_env_var",
+      "description": "Remove an environment variable from a project. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "project": {
+            "title": "Project",
+            "type": "string"
+          },
+          "key": {
+            "title": "Key",
+            "type": "string"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "project",
+          "key"
+        ],
+        "title": "autheo_devhub_delete_env_varArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_delete_project",
+      "description": "Permanently delete a project with its deployments and settings, across the mesh. This cannot be undone and the name is not reusable. Previews unless confirm=true, and confirm=true also needs confirm_name to equal project exactly.",
+      "inputSchema": {
+        "properties": {
+          "project": {
+            "title": "Project",
+            "type": "string"
+          },
+          "confirm_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Confirm Name"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "project"
+        ],
+        "title": "autheo_devhub_delete_projectArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_deploy_git",
+      "description": "Clone, build and deploy a public https Git repository to DevHub. Returns a build id; follow it with autheo_devhub_get_build and autheo_devhub_get_build_logs. Leave project empty for a random name (e.g. calm-heron-3fa9); if a name is taken a short suffix is added and the deploy retried. Previews unless confirm=true. target is production or preview; omit it to classify by branch.",
+      "inputSchema": {
+        "properties": {
+          "repo_url": {
+            "title": "Repo Url",
+            "type": "string"
+          },
+          "project": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Project"
+          },
+          "branch": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Branch"
+          },
+          "root_dir": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Root Dir"
+          },
+          "target": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Target"
+          },
+          "use_cache": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Use Cache"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "repo_url"
+        ],
+        "title": "autheo_devhub_deploy_gitArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_get_build",
       "description": "Read DevHub build state and evidence from the real /v1/builds/{id} route.",
       "inputSchema": {
@@ -375,6 +569,26 @@
       }
     },
     {
+      "name": "autheo_devhub_get_logs",
+      "description": "Read the most recent request and control-plane events for the configured DevHub team (1-500).",
+      "inputSchema": {
+        "properties": {
+          "limit": {
+            "default": 50,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "autheo_devhub_get_logsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_get_project",
       "description": "Retrieve an Autheo DevHub project.",
       "inputSchema": {
@@ -402,6 +616,34 @@
       "inputSchema": {
         "properties": {},
         "title": "autheo_devhub_list_deploymentsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_list_domains",
+      "description": "List custom domains attached to the configured DevHub team.",
+      "inputSchema": {
+        "properties": {},
+        "title": "autheo_devhub_list_domainsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_list_functions",
+      "description": "List serverless functions registered for the configured DevHub team.",
+      "inputSchema": {
+        "properties": {},
+        "title": "autheo_devhub_list_functionsArguments",
         "type": "object"
       },
       "annotations": {
@@ -439,6 +681,98 @@
       }
     },
     {
+      "name": "autheo_devhub_promote_deployment",
+      "description": "Promote a deployment, or roll production back to an earlier one, by re-pointing the production alias. No rebuild. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "deployment_id": {
+            "title": "Deployment Id",
+            "type": "string"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "deployment_id"
+        ],
+        "title": "autheo_devhub_promote_deploymentArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_redeploy_project",
+      "description": "Rebuild a project's latest source with its current settings. If DevHub answers 404 (no deployment to redeploy, seen on the hosted DevHub), pass build_id of an earlier build of this project and the repository is deployed again with redeploy=true. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "project": {
+            "title": "Project",
+            "type": "string"
+          },
+          "target": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Target"
+          },
+          "use_cache": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Use Cache"
+          },
+          "build_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Build Id"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "project"
+        ],
+        "title": "autheo_devhub_redeploy_projectArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_search",
       "description": "Search deployment-backed DevHub projects and deployments (not a complete project inventory).",
       "inputSchema": {
@@ -461,8 +795,70 @@
       }
     },
     {
+      "name": "autheo_devhub_set_env_var",
+      "description": "Add or update a project environment variable (target production, preview or all). The value is never echoed in a preview. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "project": {
+            "title": "Project",
+            "type": "string"
+          },
+          "key": {
+            "title": "Key",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value",
+            "type": "string"
+          },
+          "target": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Target"
+          },
+          "sensitive": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Sensitive"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "project",
+          "key",
+          "value"
+        ],
+        "title": "autheo_devhub_set_env_varArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_status",
-      "description": "Read overview, cluster, mesh, security, or wallet metadata; process liveness is not mesh health.",
+      "description": "Read health, overview, cluster, mesh, security, or wallet metadata. `health` needs no credentials and only proves the process is up, not that the mesh is healthy.",
       "inputSchema": {
         "properties": {
           "view": {
@@ -472,6 +868,33 @@
           }
         },
         "title": "autheo_devhub_statusArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_wait_for_build",
+      "description": "Wait up to timeout_seconds (1-300) for a build to reach ready, error, failed or canceled; read-only polling that never starts a build.",
+      "inputSchema": {
+        "properties": {
+          "build_id": {
+            "title": "Build Id",
+            "type": "string"
+          },
+          "timeout_seconds": {
+            "default": 60,
+            "title": "Timeout Seconds",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "build_id"
+        ],
+        "title": "autheo_devhub_wait_for_buildArguments",
         "type": "object"
       },
       "annotations": {

@@ -85,7 +85,7 @@ Operators can contribute compute by running a Hive node. The dashboard's **Run a
 
 ## Use DevHub from an AI agent
 
-The [Autheo MCP server](../mcp/index.md) exposes read-only DevHub tools (deployments, builds and logs, nodes, cluster and mesh status) when you set `AUTHEO_DEVHUB_URL` and a DevHub key.
+The [Autheo MCP server](../mcp/index.md) exposes DevHub read tools (deployments, builds and logs, nodes, domains, functions, cluster and mesh status, health) when you set `AUTHEO_DEVHUB_URL` (or `AUTHEO_PROFILE=dev` for the hosted DevHub) and a DevHub key. With `AUTHEO_ENABLE_WRITES=1` it also deploys a Git repository, redeploys, promotes, sets environment variables, attaches domains and deletes projects; each change previews first and needs `confirm=true`.
 
 ## Licence
 

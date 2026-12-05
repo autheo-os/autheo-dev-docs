@@ -19,7 +19,7 @@ Sign in at dev.autheo.com, create an API key, then use `shadw deploy` or `POST /
 Yes, DevHub has game server presets (for example Team Fortress 2, Don't Starve Together, GoldenEye: Source) with a guided setup in the dashboard.
 
 **Can my AI agent use Autheo?**
-Yes, read-only, through the [Autheo MCP server](../mcp/index.md): 44 tools covering Marketplace, DevHub, chain reads, THEO display price and agent-trust inspection. It sends no transactions and was verified against local fixtures, not a live installation.
+Yes, through the [Autheo MCP server](../mcp/index.md): 55 tools covering Marketplace, DevHub, chain reads, THEO display price and agent-trust inspection. 48 are read-only. Seven more can change DevHub (deploy, redeploy, promote, environment variables, domains, delete project); they are off unless you set `AUTHEO_ENABLE_WRITES=1`, and each previews first and needs `confirm=true`. It sends no chain transactions. The DevHub tools were exercised against the hosted DevHub on 2026-12-05; chain and Marketplace tools were verified against local fixtures.
 
 **Can an agent spend money or sign transactions?**
 No. Neither the MCP server nor the agent trust prototype holds wallet keys, makes payments or executes transactions. Agent trust budgets are simulated DEMO units.

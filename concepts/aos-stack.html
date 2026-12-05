@@ -79,7 +79,7 @@
 <li><strong>Layer 0 / DevHub</strong> hosts workloads (<a href="../devhub/index.html">DevHub</a>).</li>
 <li><strong>Marketplace</strong> provider orchestration supplies DevHub hosting capacity priced in THEO.</li>
 <li>A distinct, <strong>proposed Layer 1</strong> handles verification and settlement on the Autheo chain (Cosmos SDK / CometBFT with EVM).</li>
-<li><strong>Autheo MCP</strong> gives agents read-only, agent-facing tools over DevHub, Marketplace and the chain.</li>
+<li><strong>Autheo MCP</strong> gives agents agent-facing tools over DevHub, Marketplace and the chain: read-only by default, with seven opt-in DevHub change tools that preview before they act.</li>
 <li>The <strong>Autheo Agent Environment</strong> gives agents identities, delegated authority and signed receipts (<a href="./agent-trust.html">Identity and agent trust</a>).</li>
 </ul>
 <p>An agent task in this model flows: request → JARVIS kernel → policy check (Autheo Agent Environment, signed receipt) → tool call (MCP) → DevHub or Marketplace → result with receipt.</p>

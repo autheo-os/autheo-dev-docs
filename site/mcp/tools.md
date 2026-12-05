@@ -1,11 +1,11 @@
 # MCP tool reference
 
-**Generated from code — do not edit by hand.** This page is produced by `scripts/gen-mcp-reference.mjs` from [autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) commit [`663416577abb`](https://github.com/autheo-os/autheo-MCP/tree/663416577abbd4ef5b7bb2d85448e70bb1a828f5) (package version `0.3.0a1`, committed 2026-10-12) using FastMCP tools/list and resources/list introspection of autheo_mcp.server.
+**Generated from code — do not edit by hand.** This page is produced by `scripts/gen-mcp-reference.mjs` from [autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) commit [`483d74e9c6ab`](https://github.com/autheo-os/autheo-MCP/tree/483d74e9c6ab58ac3d1cce252c8e8edc7add65d7) (package version `0.3.0a1`, committed 2026-12-05) using FastMCP tools/list and resources/list introspection of autheo_mcp.server.
 
-The registered surface at that commit is **44 tools** and **5 resources**. 44 of 44 tools declare the MCP `readOnlyHint` annotation. A tool being registered does not mean a live Autheo service is reachable: every tool calls only the endpoints you configure (see [MCP server](./index.md)).
+The registered surface at that commit is **55 tools** and **5 resources**. 48 of 55 tools declare the MCP `readOnlyHint` annotation. A tool being registered does not mean a live Autheo service is reachable: every tool calls only the endpoints you configure (see [MCP server](./index.md)).
 
 ::: warning Source-backed, not live-tested
-The MCP README states the implementation was verified with local contract fixtures and MCP stdio sessions, "not proof of access to a live Autheo installation". Descriptions below are the docstrings registered in code.
+The MCP README states the implementation was verified with local contract fixtures and MCP stdio sessions. The DevHub read, deploy, redeploy and delete tools were also exercised against the hosted DevHub on 2026-12-05; chain and Marketplace tools were not tested against live services. Descriptions below are the docstrings registered in code.
 :::
 
 ## Summary
@@ -16,7 +16,8 @@ The MCP README states the implementation was verified with local contract fixtur
 | [Chain reads (CometBFT / Cosmos REST)](#chain-reads-cometbft-cosmos-rest) | 6 |
 | [THEO display price](#theo-display-price) | 3 |
 | [Marketplace](#marketplace) | 11 |
-| [DevHub (Hive admin API)](#devhub-hive-admin-api) | 11 |
+| [DevHub write tools (opt-in, AUTHEO_ENABLE_WRITES=1)](#devhub-write-tools-opt-in-autheo_enable_writes1) | 7 |
+| [DevHub (Hive admin API)](#devhub-hive-admin-api) | 15 |
 | [Legacy DevHub node inspection](#legacy-devhub-node-inspection) | 6 |
 | [Agent trust inspection](#agent-trust-inspection) | 5 |
 
@@ -284,6 +285,110 @@ Read own provider profile, listings, node_bindings, orders, or infrastructure_re
 
 Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
 
+## DevHub write tools (opt-in, AUTHEO_ENABLE_WRITES=1)
+
+| Tool | Summary |
+| --- | --- |
+| [`autheo_devhub_attach_domain`](#autheo_devhub_attach_domain) | Attach a custom domain to a project. Previews unless confirm=true. |
+| [`autheo_devhub_delete_env_var`](#autheo_devhub_delete_env_var) | Remove an environment variable from a project. Previews unless confirm=true. |
+| [`autheo_devhub_delete_project`](#autheo_devhub_delete_project) | Permanently delete a project with its deployments and settings, across the mesh. This cannot be undone and the name is not reusable. Previews unless confirm=true, and confirm=true also needs confirm_name to equal project exactly. |
+| [`autheo_devhub_deploy_git`](#autheo_devhub_deploy_git) | Clone, build and deploy a public https Git repository to DevHub. Returns a build id; follow it with autheo_devhub_get_build and autheo_devhub_get_build_logs. Leave project empty for a random name (e.g. calm-heron-3fa9); if a name is taken a short suffix is added and the deploy retried. Previews unless confirm=true. target is production or preview; omit it to classify by branch. |
+| [`autheo_devhub_promote_deployment`](#autheo_devhub_promote_deployment) | Promote a deployment, or roll production back to an earlier one, by re-pointing the production alias. No rebuild. Previews unless confirm=true. |
+| [`autheo_devhub_redeploy_project`](#autheo_devhub_redeploy_project) | Rebuild a project's latest source with its current settings. If DevHub answers 404 (no deployment to redeploy, seen on the hosted DevHub), pass build_id of an earlier build of this project and the repository is deployed again with redeploy=true. Previews unless confirm=true. |
+| [`autheo_devhub_set_env_var`](#autheo_devhub_set_env_var) | Add or update a project environment variable (target production, preview or all). The value is never echoed in a preview. Previews unless confirm=true. |
+
+### autheo_devhub_attach_domain
+
+Attach a custom domain to a project. Previews unless confirm=true.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `project` | string | yes | — |
+| `domain` | string | yes | — |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: false`, `idempotentHint: false`, `openWorldHint: true`.
+
+### autheo_devhub_delete_env_var
+
+Remove an environment variable from a project. Previews unless confirm=true.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `project` | string | yes | — |
+| `key` | string | yes | — |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: true`, `idempotentHint: true`, `openWorldHint: true`.
+
+### autheo_devhub_delete_project
+
+Permanently delete a project with its deployments and settings, across the mesh. This cannot be undone and the name is not reusable. Previews unless confirm=true, and confirm=true also needs confirm_name to equal project exactly.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `project` | string | yes | — |
+| `confirm_name` | string or null | no | `null` |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: true`, `idempotentHint: true`, `openWorldHint: true`.
+
+### autheo_devhub_deploy_git
+
+Clone, build and deploy a public https Git repository to DevHub. Returns a build id; follow it with autheo_devhub_get_build and autheo_devhub_get_build_logs. Leave project empty for a random name (e.g. calm-heron-3fa9); if a name is taken a short suffix is added and the deploy retried. Previews unless confirm=true. target is production or preview; omit it to classify by branch.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `repo_url` | string | yes | — |
+| `project` | string or null | no | `null` |
+| `branch` | string or null | no | `null` |
+| `root_dir` | string or null | no | `null` |
+| `target` | string or null | no | `null` |
+| `use_cache` | boolean or null | no | `null` |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: false`, `idempotentHint: false`, `openWorldHint: true`.
+
+### autheo_devhub_promote_deployment
+
+Promote a deployment, or roll production back to an earlier one, by re-pointing the production alias. No rebuild. Previews unless confirm=true.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `deployment_id` | string | yes | — |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: true`, `idempotentHint: true`, `openWorldHint: true`.
+
+### autheo_devhub_redeploy_project
+
+Rebuild a project's latest source with its current settings. If DevHub answers 404 (no deployment to redeploy, seen on the hosted DevHub), pass build_id of an earlier build of this project and the repository is deployed again with redeploy=true. Previews unless confirm=true.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `project` | string | yes | — |
+| `target` | string or null | no | `null` |
+| `use_cache` | boolean or null | no | `null` |
+| `build_id` | string or null | no | `null` |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: false`, `idempotentHint: false`, `openWorldHint: true`.
+
+### autheo_devhub_set_env_var
+
+Add or update a project environment variable (target production, preview or all). The value is never echoed in a preview. Previews unless confirm=true.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `project` | string | yes | — |
+| `key` | string | yes | — |
+| `value` | string | yes | — |
+| `target` | string or null | no | `null` |
+| `sensitive` | boolean or null | no | `null` |
+| `confirm` | boolean | no | `false` |
+
+Annotations: `readOnlyHint: false`, `destructiveHint: false`, `idempotentHint: false`, `openWorldHint: true`.
+
 ## DevHub (Hive admin API)
 
 | Tool | Summary |
@@ -293,12 +398,16 @@ Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: tr
 | [`autheo_devhub_get_deployment`](#autheo_devhub_get_deployment) | Find a deployment in the team-scoped /deployments response. |
 | [`autheo_devhub_get_deployment_resources`](#autheo_devhub_get_deployment_resources) | Read actual deployment resources from DevHub. |
 | [`autheo_devhub_get_job`](#autheo_devhub_get_job) | Retrieve an Autheo DevHub workload/job. |
+| [`autheo_devhub_get_logs`](#autheo_devhub_get_logs) | Read the most recent request and control-plane events for the configured DevHub team (1-500). |
 | [`autheo_devhub_get_project`](#autheo_devhub_get_project) | Retrieve an Autheo DevHub project. |
 | [`autheo_devhub_list_deployments`](#autheo_devhub_list_deployments) | Read deployments visible to the configured DevHub team. |
+| [`autheo_devhub_list_domains`](#autheo_devhub_list_domains) | List custom domains attached to the configured DevHub team. |
+| [`autheo_devhub_list_functions`](#autheo_devhub_list_functions) | List serverless functions registered for the configured DevHub team. |
 | [`autheo_devhub_list_nodes`](#autheo_devhub_list_nodes) | Read and normalize DevHub nodes; hardware totals do not imply available marketplace capacity. |
 | [`autheo_devhub_list_projects`](#autheo_devhub_list_projects) | List project names derived from visible deployments; undeployed projects are not included. |
 | [`autheo_devhub_search`](#autheo_devhub_search) | Search deployment-backed DevHub projects and deployments (not a complete project inventory). |
-| [`autheo_devhub_status`](#autheo_devhub_status) | Read overview, cluster, mesh, security, or wallet metadata; process liveness is not mesh health. |
+| [`autheo_devhub_status`](#autheo_devhub_status) | Read health, overview, cluster, mesh, security, or wallet metadata. `health` needs no credentials and only proves the process is up, not that the mesh is healthy. |
+| [`autheo_devhub_wait_for_build`](#autheo_devhub_wait_for_build) | Wait up to timeout_seconds (1-300) for a build to reach ready, error, failed or canceled; read-only polling that never starts a build. |
 
 ### autheo_devhub_get_build
 
@@ -351,6 +460,16 @@ Retrieve an Autheo DevHub workload/job.
 
 Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
 
+### autheo_devhub_get_logs
+
+Read the most recent request and control-plane events for the configured DevHub team (1-500).
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `limit` | integer | no | `50` |
+
+Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
+
 ### autheo_devhub_get_project
 
 Retrieve an Autheo DevHub project.
@@ -364,6 +483,22 @@ Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: tr
 ### autheo_devhub_list_deployments
 
 Read deployments visible to the configured DevHub team.
+
+Arguments: none.
+
+Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
+
+### autheo_devhub_list_domains
+
+List custom domains attached to the configured DevHub team.
+
+Arguments: none.
+
+Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
+
+### autheo_devhub_list_functions
+
+List serverless functions registered for the configured DevHub team.
 
 Arguments: none.
 
@@ -397,11 +532,22 @@ Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: tr
 
 ### autheo_devhub_status
 
-Read overview, cluster, mesh, security, or wallet metadata; process liveness is not mesh health.
+Read health, overview, cluster, mesh, security, or wallet metadata. `health` needs no credentials and only proves the process is up, not that the mesh is healthy.
 
 | Argument | Type | Required | Default |
 | --- | --- | --- | --- |
 | `view` | string | no | `"overview"` |
+
+Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
+
+### autheo_devhub_wait_for_build
+
+Wait up to timeout_seconds (1-300) for a build to reach ready, error, failed or canceled; read-only polling that never starts a build.
+
+| Argument | Type | Required | Default |
+| --- | --- | --- | --- |
+| `build_id` | string | yes | — |
+| `timeout_seconds` | integer | no | `60` |
 
 Annotations: `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`.
 

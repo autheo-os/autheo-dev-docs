@@ -71,7 +71,7 @@ The dashboard at `/workflows` embeds the upstream `@workflow/web` console, backe
 The agentic OS is the layer that lets AI agents build, deploy and operate on Autheo safely. It is documented in depth in [The agent operating stack (AOS)](../concepts/aos-stack.md); here is how it plugs into DevHub:
 
 - **Kernel and interface:** [JARVIS](https://github.com/SolutionsAsService/JARVIS) collects the stack (scheduler, skill and model routing, governance) and labels every component integrated, adapter or planned.
-- **Tools:** the [Autheo MCP server](../mcp/index.md) exposes DevHub, Marketplace and chain reads to any MCP client (Claude, OpenClaw and others). Write and transaction tools stay gated.
+- **Tools:** the [Autheo MCP server](../mcp/index.md) exposes DevHub, Marketplace and chain reads to any MCP client (Claude, OpenClaw and others). DevHub change tools (deploy, redeploy, promote, env vars, domains, delete project) are opt-in with `AUTHEO_ENABLE_WRITES=1` and preview before any change; chain transaction tools do not exist.
 - **Trust:** the [Autheo Agent Environment](../concepts/agent-trust.md) gives each agent an identity, a scoped mandate with budget, and a signed receipt for every action.
 - **Delegated operations:** [Freddie](../components/freddie.md) is the design for persistent, delegated operational agents.
 - **Compute for agents:** DevHub's GPU pool and managed llama.cpp inference ([`inference.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/inference.rs)) let a project serve an OpenAI-compatible model endpoint inside the fleet.
