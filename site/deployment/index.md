@@ -1,81 +1,40 @@
-# Serve these docs as static files
+# Host these docs
 
-This repository contains the approved public documentation for **autheo-os/autheo-dev-docs**. All 23 documents are committed as ordinary HTML. **Serve the repository root: no build, framework, backend, CDN or SPA fallback is required.** Reading and navigation work without JavaScript; local search is an optional enhancement.
+This repository holds the approved public documentation for **autheo-os/autheo-dev-docs**. The 44 documents are Markdown under `site/`. A small Next.js app in `web/` renders them to a static export, and the result is committed in `dist/`. **Serve `dist/` as plain static files: no build, server or SPA fallback is needed on the host.**
 
-**[Read the live documentation](https://autheo-os.github.io/autheo-dev-docs/).** GitHub Pages publishes the committed files from **main / repository root**, using the existing .nojekyll file and HTTPS. No project build command or custom deployment workflow is required. The [GitHub repository](https://github.com/autheo-os/autheo-dev-docs) is the source view, not the rendered website.
+**[Read the live documentation](https://autheo-dev-docs.shadw.app/).** The site is deployed on Shadw (and is also valid for Vercel). The [GitHub repository](https://github.com/autheo-os/autheo-dev-docs) is the source view, not the rendered website. This repository has no GitHub Actions workflows turned on.
 
-This documentation deployment does not verify an AUTHEO product deployment. The site retains **noindex, nofollow** pending a separate indexing decision; this is **not access control**.
+This documentation deployment does not verify an AUTHEO product deployment. The site keeps **noindex, nofollow** pending a separate indexing decision; this is **not access control**.
 
-## Simplest host settings
+## Host settings
 
-- Publish directory: **repository root (./)**.
-- Build command: **none**.
-- Entry file: **index.html**, already committed.
-- Serve normal .html, .css, .js and .svg files with their normal content types.
-- Do not enable a catch-all SPA rewrite. Each document has a real file, including directory index.html files.
-
-The same files work at **/** and **/autheo-dev-docs/**, or another subpath. Links and assets are relative; there is no mount-specific compilation. For example, reference/api.html is an ordinary file and remains readable when opened directly or reloaded.
-
-## Preview without installing dependencies
-
-With Node.js 22 or newer, run from this repository root:
-
-~~~sh
-node scripts/serve.mjs
-~~~
-
-Open the printed loopback URL. Stop with Ctrl+C. This small preview server has no rewrites and serves only the static-file allowlist, excluding source files, maintenance scripts, Git history, dependencies and test artifacts. No package installation is required to preview the committed viewer. Any ordinary static file server can also display it.
-
-When publishing a tracked repository root, maintenance files and the approved Markdown sources may also be reachable; they are public source, not secrets. Never upload an unfiltered local working directory containing ignored artifacts or credentials. Deny dotfiles, especially .git, and exclude node_modules, .gm and artifacts. For a static-only upload, use the explicit generated page/asset allowlist or the optional dist copy below.
+- Publish directory: **`dist/`** (the root `vercel.json` sets `outputDirectory` to `dist`; `dist/vercel.json` sets `.`, so either Root Directory works).
+- Build and install commands: **none**. `fluid.json` points `static_dir` at `dist`.
+- Entry file: `dist/index.html`. A root `index.html` redirects to it for other static hosts.
+- Every document has a real `.html` file. Do not add a catch-all SPA rewrite.
+- The repository root stays plain static: it holds no framework dependency, so a host does not try to build it as one.
 
 ## Edit and regenerate
 
-The Markdown sources remain under site. publication.json is the exact 23-page public allowlist. Use the pinned build-time parser only when updating generated HTML:
+Edit the Markdown under `site/`; `publication.json` is the exact public page list. Then:
 
 ~~~sh
 npm ci --ignore-scripts
+(cd web && npm ci)
 npm run docs:build
-npm run check
+npm test
 ~~~
 
-First regenerate the root HTML and local search index with docs:build. The check then runs source safety, provenance and generated-output parity tests, regenerates again and checks all local links, assets and fragments at both mounts. If adapting the deployment page, update its publishedSha256 in provenance.json before checking; do not change the other 22 source-page hashes. Commit the generated files together with source changes. No runtime dependency is needed by the resulting viewer.
+`docs:build` renders the Markdown, runs the Next.js static export and rewrites `dist/`, then checks every page: one heading, body text equal to the Markdown, every local link and fragment, the search index and the deploy files. After editing a page run `node scripts/provenance.mjs --update` and commit `dist/` together with the source.
 
-The same command also creates **dist/** containing only allowlisted HTML and assets. If an existing host already publishes dist, keep that publish directory and use this build command:
+## Preview
 
-~~~sh
-npm ci --ignore-scripts && npm run docs:build
-~~~
-
-This is optional compatibility for existing build-based hosting. The default remains **root, no build**. The docs:build:pages command is an alias for the same portable output, not a different build.
-
-## Verify before release
-
-~~~sh
-npm run test:browser
-npm run export
-~~~
-
-Browser tests start and stop their own loopback ordinary-file server. They cover every direct HTML URL and reload at root and project subpath, desktop and mobile viewports, navigation, keyboard access, local search, no-JavaScript reading and WCAG-tagged automated rules. Set CHROMIUM_PATH to an installed Chromium executable if necessary. Automated checks are not full accessibility certification. Reports and screenshots stay ignored under artifacts.
-
-The export command writes an independent allowlisted source package, including committed static output, to artifacts/standalone-docs. It excludes private material, ignored artifacts, dependencies and Git history. It is not automatically pushed or uploaded. provenance.json retains original source hashes, with only this deployment page adapted to the plain-file viewer.
-
-The inactive ci/verify.yml.example template checks the same portable artifact. It remains outside .github/workflows and does not deploy. No credential escalation is needed to use the viewer.
-
-## Hosting status and 404 diagnosis
-
-On **9 October 2026 (America/Denver)**, the repository source was accessible, but GitHub Pages was not configured and the documentation website returned HTTP 404. Committing index.html alone had not activated hosting. GitHub Pages was then enabled for **main / repository root**, and the initial deployment completed successfully. The public homepage and API reference returned HTTP 200 and byte-matched the committed HTML.
-
-To verify an update, check the repository Actions page for the successful **pages-build-deployment** run at the intended commit, then open the [homepage](https://autheo-os.github.io/autheo-dev-docs/) and a direct document such as [API reference](https://autheo-os.github.io/autheo-dev-docs/reference/api.html). The Pages source must remain **main / (root)**. A GitHub blob URL is a source-code view, not the documentation viewer.
-
-If a previously copied link returns 404, use the live documentation link above and its navigation. Document URLs end in .html; Markdown source paths and unconfigured extensionless routes are not the published document URLs. No catch-all rewrite masks missing pages. Verify both HTTP status and expected page content, including a direct reload, before claiming an update is live.
+Serve `dist/` with any static file server, for example `python -m http.server` from inside `dist/`, and open the printed address.
 
 ## Operator release checklist
 
 - Preserve source-backed, design/planned and unknown status statements.
-- Keep all 23 reviewed public documents and confidentiality exclusions.
-- Confirm applicable rights and official support/security contacts; this viewer adds neither a license grant nor invented contacts.
-- If regenerating, install from the lockfile and review dependency advisories.
-- Verify direct links, refresh, search, keyboard access and mobile navigation at the actual host URL.
+- Keep the reviewed public documents and the confidentiality exclusions.
+- Confirm applicable rights and official support or security contacts; this viewer adds neither a license grant nor invented contacts.
 - Decide separately whether to remove noindex or configure a domain.
-- Publish only approved files; retain the previous Git revision for rollback.
-- Smoke-test the actual public URL and record the release commit and date. Local checks alone do not establish live deployment.
+- Smoke-test the public URL, including a direct reload of a document, and record the release commit and date. Local checks alone do not establish a live deployment.

@@ -141,7 +141,7 @@
     {
       "file": "deployment/index.md",
       "sourceSha256": "a9f22af6445a142b1c5e7c64c6f48e940dfb7c657470d6e3b5a9b51b36f8e914",
-      "publishedSha256": "187cd781d25409dbeca83b4fe6530c7fbf8ef77cf9f1deb71f5e757256ff519a",
+      "publishedSha256": "a49fb4e9857351c86350e3db3a55a5324e795f6e18666aa6c5806604ddbfef74",
       "adaptation": "Plain HTML no-build hosting, portable relative paths, standalone checks and verified GitHub Pages delivery from main/root. No product claims changed."
     },
     {
@@ -238,7 +238,7 @@
     {
       "file": "reference/live-status.md",
       "sourceSha256": null,
-      "publishedSha256": "8f69c31f7740e2d39cf347ed6bc6bea5ef186a41f096350926a8e4dcc4825727",
+      "publishedSha256": "daf885aa92211a85d3113c60363d618d85dac470426141e5a2003842f7f8c950",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [

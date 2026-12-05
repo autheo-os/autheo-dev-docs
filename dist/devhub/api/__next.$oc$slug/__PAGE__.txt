@@ -1,0 +1,1247 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3wd33buv_wb0f.js"
+3:I[88287,["$2"],"default"]
+4:I[74895,["$2"],"default"]
+5:I[38030,["$2"],""]
+1c:"ViewportBoundary"
+1d:I[51858,["$2"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[51858,["$2"],"$1e"]
+20:"$Sreact.suspense"
+21:I[49310,["$2"],"IconMark"]
+:HL["/_next/static/chunks/3e5rvpo_5chzz.css","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"site-header","children":[["$","a",null,{"className":"brand","href":"/","children":[["$","span",null,{"className":"brand-mark","aria-hidden":"true","children":"A"}]," AUTHEO ",["$","span",null,{"className":"brand-label","children":"DOCS"}]]}],["$","div",null,{"className":"header-actions","children":[["$","span",null,{"className":"header-note","children":"Evidence-led guides"}],["$","button",null,{"type":"button","id":"search-jump","className":"hbtn","hidden":true,"children":["Search ",["$","kbd",null,{"children":"/"}]]}],["$","button",null,{"type":"button","id":"theme-toggle","className":"hbtn","hidden":true,"children":"Theme"}],["$","a",null,{"className":"hbtn","href":"https://github.com/autheo-os/autheo-dev-docs","children":"GitHub ↗"}]]}]]}],["$","div",null,{"className":"layout","children":[["$","aside",null,{"className":"sidebar","children":["$","details",null,{"className":"navigation","open":true,"children":[["$","summary",null,{"children":"Browse documentation"}],["$","nav",null,{"aria-label":"Documentation","children":[["$","section","Start here",{"className":"nav-group","children":[["$","h2",null,{"children":"Start here"}],["$","ul",null,{"children":[["$","li","index.md",{"children":["$","a",null,{"href":"/index.html","children":"AUTHEO documentation"}]}],["$","li","getting-started/index.md",{"children":["$","a",null,{"href":"/getting-started/index.html","children":"Getting started"}]}],["$","li","platform/index.md",{"children":["$","a",null,{"href":"/platform/index.html","children":"Platform map"}]}],["$","li","platform/stack.md",{"children":["$","a",null,{"href":"/platform/stack.html","children":"The Autheo stack (L1 → apps)"}]}],["$","li","platform/journeys.md",{"children":["$","a",null,{"href":"/platform/journeys.html","children":"Developer journeys"}]}],["$","li","platform/roadmap.md",{"children":["$","a",null,{"href":"/platform/roadmap.html","children":"Roadmap and status"}]}]]}]]}],["$","section","1 · Build: DevHub",{"className":"nav-group","children":[["$","h2",null,{"children":"1 · Build: DevHub"}],["$","ul",null,{"children":[["$","li","platform/build.md",{"children":["$","a",null,{"href":"/platform/build.html","children":"Build with DevHub"}]}],["$","li","devhub/index.md",{"children":["$","a",null,{"href":"/devhub/index.html","children":"DevHub (Layer 0)"}]}],["$","li","devhub/api.md",{"children":["$","a",null,{"href":"/devhub/api.html","aria-current":"page","children":"DevHub API and CLI reference"}]}],["$","li","components/devhub.md",{"children":"$Lc"}],"$Ld","$Le","$Lf","$L10","$L11"]}]]}],"$L12","$L13","$L14","$L15","$L16","$L17"]}]]}]}],"$L18","$L19"]}]],null,"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"slug","t":"oc","k":"devhub/api","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3e5rvpo_5chzz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3wd33buv_wb0f.js","async":true}]],["$","html",null,{"lang":"en-US","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('autheo-docs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}"}}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L5",null,{"src":"/docs.js","strategy":"afterInteractive"}]]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"color-scheme","content":"dark light"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DevHub API and CLI reference · AUTHEO Docs"}],["$","meta","1",{"name":"description","content":"Evidence-led AUTHEO developer documentation: chain references and clearly qualified ecosystem design guides."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L21","4",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"u":"$@23","b":"L3GspMaC1jBud3k9S0p2d"}
+2d:I[51858,["$2"],"OutletBoundary"]
+c:["$","a",null,{"href":"/components/devhub.html","children":"DevHub and OpenEdge"}]
+d:["$","li","mcp/index.md",{"children":["$","a",null,{"href":"/mcp/index.html","children":"Autheo MCP server"}]}]
+e:["$","li","mcp/tools.md",{"children":["$","a",null,{"href":"/mcp/tools.html","children":"MCP tool reference"}]}]
+f:["$","li","concepts/aos-stack.md",{"children":["$","a",null,{"href":"/concepts/aos-stack.html","children":"Agent operating stack (AOS)"}]}]
+10:["$","li","concepts/agent-trust.md",{"children":["$","a",null,{"href":"/concepts/agent-trust.html","children":"Identity and agent trust"}]}]
+11:["$","li","components/freddie.md",{"children":["$","a",null,{"href":"/components/freddie.html","children":"Freddie agents"}]}]
+12:["$","section","2 · Ship: app ecosystem",{"className":"nav-group","children":[["$","h2",null,{"children":"2 · Ship: app ecosystem"}],["$","ul",null,{"children":[["$","li","platform/app-ecosystem.md",{"children":["$","a",null,{"href":"/platform/app-ecosystem.html","children":"App ecosystem"}]}],["$","li","guides/application-lifecycle.md",{"children":["$","a",null,{"href":"/guides/application-lifecycle.html","children":"Plan an application"}]}]]}]]}]
+13:["$","section","Run: L0 mesh & marketplace",{"className":"nav-group","children":[["$","h2",null,{"children":"Run: L0 mesh & marketplace"}],["$","ul",null,{"children":[["$","li","platform/l0-mesh.md",{"children":["$","a",null,{"href":"/platform/l0-mesh.html","children":"Layer 0 mesh"}]}],["$","li","platform/compute-marketplace.md",{"children":["$","a",null,{"href":"/platform/compute-marketplace.html","children":"Compute and storage marketplace"}]}],["$","li","platform/developer-usage.md",{"children":["$","a",null,{"href":"/platform/developer-usage.html","children":"Developer usage and billing"}]}],["$","li","components/marketplace.md",{"children":["$","a",null,{"href":"/components/marketplace.html","children":"Marketplace"}]}],["$","li","components/mesh.md",{"children":["$","a",null,{"href":"/components/mesh.html","children":"L0 Mesh"}]}],["$","li","components/connectivity.md",{"children":["$","a",null,{"href":"/components/connectivity.html","children":"Connectivity"}]}],["$","li","guides/provider-design.md",{"children":["$","a",null,{"href":"/guides/provider-design.html","children":"Provider preparation"}]}]]}]]}]
+14:["$","section","Settle: THEO & L1",{"className":"nav-group","children":[["$","h2",null,{"children":"Settle: THEO & L1"}],["$","ul",null,{"children":[["$","li","platform/theo-economy.md",{"children":["$","a",null,{"href":"/platform/theo-economy.html","children":"THEO economy"}]}],["$","li","concepts/theo.md",{"children":["$","a",null,{"href":"/concepts/theo.html","children":"THEO price feed and markets"}]}],["$","li","platform/l1-networks.md",{"children":["$","a",null,{"href":"/platform/l1-networks.html","children":"L1 testnet and mainnet"}]}],["$","li","concepts/architecture.md",{"children":["$","a",null,{"href":"/concepts/architecture.html","children":"Architecture"}]}],["$","li","reference/networks.md",{"children":["$","a",null,{"href":"/reference/networks.html","children":"Network reference"}]}],["$","li","guides/integration.md",{"children":["$","a",null,{"href":"/guides/integration.html","children":"Integration preparation"}]}],["$","li","guides/node-operator.md",{"children":["$","a",null,{"href":"/guides/node-operator.html","children":"Node preparation"}]}]]}]]}]
+15:["$","section","Concepts",{"className":"nav-group","children":[["$","h2",null,{"children":"Concepts"}],["$","ul",null,{"children":[["$","li","concepts/ecosystem.md",{"children":["$","a",null,{"href":"/concepts/ecosystem.html","children":"Ecosystem concepts"}]}],["$","li","concepts/data-flows.md",{"children":["$","a",null,{"href":"/concepts/data-flows.html","children":"Data flows and handoffs"}]}],["$","li","concepts/security.md",{"children":["$","a",null,{"href":"/concepts/security.html","children":"Security boundaries"}]}]]}]]}]
+16:["$","section","Reference",{"className":"nav-group","children":[["$","h2",null,{"children":"Reference"}],["$","ul",null,{"children":[["$","li","reference/api.md",{"children":["$","a",null,{"href":"/reference/api.html","children":"API reference"}]}],["$","li","reference/status.md",{"children":["$","a",null,{"href":"/reference/status.html","children":"Status and support boundaries"}]}],["$","li","reference/live-status.md",{"children":["$","a",null,{"href":"/reference/live-status.html","children":"What is live (dated probes)"}]}],["$","li","reference/sources.md",{"children":["$","a",null,{"href":"/reference/sources.html","children":"Sources and verification"}]}],["$","li","reference/glossary.md",{"children":["$","a",null,{"href":"/reference/glossary.html","children":"Glossary"}]}],["$","li","reference/faq.md",{"children":["$","a",null,{"href":"/reference/faq.html","children":"FAQ"}]}],["$","li","reference/changelog.md",{"children":["$","a",null,{"href":"/reference/changelog.html","children":"Documentation changelog"}]}]]}]]}]
+17:["$","section","Maintain and troubleshoot",{"className":"nav-group","children":[["$","h2",null,{"children":"Maintain and troubleshoot"}],["$","ul",null,{"children":[["$","li","troubleshooting/index.md",{"children":["$","a",null,{"href":"/troubleshooting/index.html","children":"Troubleshooting"}]}],["$","li","contributing/index.md",{"children":["$","a",null,{"href":"/contributing/index.html","children":"Contributing"}]}],["$","li","deployment/index.md",{"children":["$","a",null,{"href":"/deployment/index.html","children":"Standalone deployment"}]}]]}]]}]
+24:T6d9a,<h1 id="autheo-devhub-api-and-cli-reference">Autheo DevHub API and CLI reference</h1>
+<p><strong>Generated from code — do not edit by hand.</strong> Produced by <code>scripts/gen-devhub-reference.mjs</code> from <a href="https://github.com/autheo-os/L0_devhub_deploy">autheo-os/L0_devhub_deploy</a> commit <a href="https://github.com/autheo-os/L0_devhub_deploy/tree/29abc9f68731963039a2fbfc3371f0237c93d39e"><code>29abc9f68731</code></a> (committed 2026-10-12), files <code>ui/lib/api-catalog.ts</code> and <code>crates/shadw-cli/src/main.rs</code>.</p>
+<p>The catalog lists <strong>34 endpoints</strong> in 8 groups and the DevHub CLI (<code>shadw</code>) has <strong>14 top-level commands</strong>. Autheo DevHub is the developer cloud at <a href="https://dev.autheo.com">dev.autheo.com</a>; see <a href="./index.html">DevHub (Layer 0)</a> for authentication and what is live.</p>
+<aside class="notice"><p class="notice-title">Base URL</p>
+<p>The catalog documents <code>https://api.shadw.cloud</code> as the API host (create API keys at dev.autheo.com); paths are identical wherever the API is served. A self-hosted node serves the same admin API on <code>http://127.0.0.1:8786</code> by default (the CLI's default).</p>
+</aside>
+<h2 id="endpoints">Endpoints</h2>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Group</th>
+<th>Method</th>
+<th>Path</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deployments</td>
+<td>POST</td>
+<td><code>/v1/git/deploy</code></td>
+<td>Clone, build and deploy a Git repository. Returns a build id you can stream logs from. The branch (vs the project's production branch) decides production vs preview.</td>
+</tr>
+<tr>
+<td>Deployments</td>
+<td>GET</td>
+<td><code>/v1/builds/{id}</code></td>
+<td>Poll a build's status and streamed logs. State is one of building, ready or error.</td>
+</tr>
+<tr>
+<td>Deployments</td>
+<td>POST</td>
+<td><code>/v1/deployments/{id}/promote</code></td>
+<td>Promote (or roll back to) a deployment — instantly re-points the production alias to it. No rebuild.</td>
+</tr>
+<tr>
+<td>Deployments</td>
+<td>POST</td>
+<td><code>/v1/projects/{project}/redeploy</code></td>
+<td>Rebuild a project's latest source with the current project settings.</td>
+</tr>
+<tr>
+<td>Deployments</td>
+<td>DELETE</td>
+<td><code>/v1/deployments/{id}</code></td>
+<td>Delete a single deployment and unregister its functions.</td>
+</tr>
+<tr>
+<td>Projects</td>
+<td>GET</td>
+<td><code>/v1/projects/{project}/settings</code></td>
+<td>Read a project's settings (build config, env, domains, production branch, preview protection).</td>
+</tr>
+<tr>
+<td>Projects</td>
+<td>POST</td>
+<td><code>/v1/projects/{project}/env</code></td>
+<td>Add or update an environment variable. Sensitive values are encrypted at rest (ChaCha20-Poly1305).</td>
+</tr>
+<tr>
+<td>Projects</td>
+<td>DELETE</td>
+<td><code>/v1/projects/{project}/env/{key}</code></td>
+<td>Remove an environment variable from a project.</td>
+</tr>
+<tr>
+<td>Projects</td>
+<td>DELETE</td>
+<td><code>/v1/projects/{project}</code></td>
+<td>Delete a project and all of its deployments.</td>
+</tr>
+<tr>
+<td>Domains</td>
+<td>GET</td>
+<td><code>/v1/domains</code></td>
+<td>List the custom domains for the active team.</td>
+</tr>
+<tr>
+<td>Domains</td>
+<td>POST</td>
+<td><code>/v1/projects/{project}/domains</code></td>
+<td>Attach a custom domain to a project. The domain's root label is aliased to the project's current deployment.</td>
+</tr>
+<tr>
+<td>Domains</td>
+<td>GET</td>
+<td><code>/v1/domains/{domain}</code></td>
+<td>Get a domain with its DNS records, nameservers, SSL certificate and connected projects.</td>
+</tr>
+<tr>
+<td>Domains</td>
+<td>PUT</td>
+<td><code>/v1/domains/{domain}/nameservers</code></td>
+<td>Set the domain's nameservers (when delegating the whole zone to shadw).</td>
+</tr>
+<tr>
+<td>Domains</td>
+<td>POST</td>
+<td><code>/v1/domains/{domain}/ssl/renew</code></td>
+<td>Reissue the free managed (Let's Encrypt-style) certificate for the domain.</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>POST</td>
+<td><code>/v1/domains/{domain}/records</code></td>
+<td>Create a DNS record. shadw's authoritative DNS server answers queries for the domain from these records.</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>PUT</td>
+<td><code>/v1/domains/{domain}/records/{id}</code></td>
+<td>Edit an existing DNS record (system-managed records are immutable).</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>DELETE</td>
+<td><code>/v1/domains/{domain}/records/{id}</code></td>
+<td>Delete a DNS record.</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>POST</td>
+<td><code>/v1/domains/{domain}/import</code></td>
+<td>Bulk-import records (DNS migration) from a list and/or a pasted BIND zone file. Idempotent — exact duplicates are skipped.</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>GET</td>
+<td><code>/v1/domains/{domain}/scan</code></td>
+<td>Detect a domain's CURRENT public DNS records (via DNS-over-HTTPS) so they can be migrated into the console with one click. Records are returned, not added.</td>
+</tr>
+<tr>
+<td>Webhooks</td>
+<td>GET</td>
+<td><code>/v1/webhooks</code></td>
+<td>List outbound webhooks for the active team.</td>
+</tr>
+<tr>
+<td>Webhooks</td>
+<td>GET</td>
+<td><code>/v1/webhooks/events</code></td>
+<td>List the event types a webhook can subscribe to.</td>
+</tr>
+<tr>
+<td>Webhooks</td>
+<td>POST</td>
+<td><code>/v1/git/webhook</code></td>
+<td>Inbound GitHub webhook. A push to the production branch deploys to production; any other branch or a pull request builds a preview.</td>
+</tr>
+<tr>
+<td>Webhooks</td>
+<td>DELETE</td>
+<td><code>/v1/webhooks/{id}</code></td>
+<td>Delete an outbound webhook.</td>
+</tr>
+<tr>
+<td>Teams</td>
+<td>GET</td>
+<td><code>/v1/teams</code></td>
+<td>List the teams you belong to.</td>
+</tr>
+<tr>
+<td>Teams</td>
+<td>GET</td>
+<td><code>/v1/teams/{slug}</code></td>
+<td>Get a team's details, members and plan.</td>
+</tr>
+<tr>
+<td>Teams</td>
+<td>POST</td>
+<td><code>/v1/teams/{slug}/members</code></td>
+<td>Invite a member to a team.</td>
+</tr>
+<tr>
+<td>Teams</td>
+<td>DELETE</td>
+<td><code>/v1/teams/{slug}/members/{email}</code></td>
+<td>Remove a member from a team.</td>
+</tr>
+<tr>
+<td>Tokens &amp; API Keys</td>
+<td>POST</td>
+<td><code>/v1/apikeys</code></td>
+<td>Create a long-lived platform API key (hive_…) bound to the active team. The plaintext token is returned exactly once — only its SHA-256 hash is stored. Present it as <code>Authorization: Bearer hive_…</code> to scope requests to the key's team.</td>
+</tr>
+<tr>
+<td>Tokens &amp; API Keys</td>
+<td>GET</td>
+<td><code>/v1/apikeys</code></td>
+<td>List the API keys for the active team. Only the display prefix is returned — the full token is shown once at creation and never stored.</td>
+</tr>
+<tr>
+<td>Tokens &amp; API Keys</td>
+<td>DELETE</td>
+<td><code>/v1/apikeys/{id}</code></td>
+<td>Revoke an API key. Requests presenting the revoked token stop resolving immediately.</td>
+</tr>
+<tr>
+<td>Tokens &amp; API Keys</td>
+<td>POST</td>
+<td><code>/v1/token</code></td>
+<td>Mint a short-lived (8 h) JWT bearer token scoped to a team + role. Requires HIVE_JWT_SECRET to be configured on the node (returns 400 otherwise). When JWT auth is enforced, mutating requests must present a JWT.</td>
+</tr>
+<tr>
+<td>Observability</td>
+<td>GET</td>
+<td><code>/v1/overview</code></td>
+<td>Platform overview: deployments, regions, request counters and WAF status.</td>
+</tr>
+<tr>
+<td>Observability</td>
+<td>GET</td>
+<td><code>/v1/logs</code></td>
+<td>Recent request + control-plane events for the active team.</td>
+</tr>
+<tr>
+<td>Observability</td>
+<td>GET</td>
+<td><code>/v1/resources</code></td>
+<td>Live cluster resource totals (CPU, memory, disk) across the mesh and this node's usage.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="deployments">Deployments</h2>
+<h3 id="create-a-deployment">Create a deployment</h3>
+<p><code>POST /v1/git/deploy</code></p>
+<p>Clone, build and deploy a Git repository. Returns a build id you can stream logs from. The branch (vs the project's production branch) decides production vs preview.</p>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>repo_url</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Git repository URL to clone and build.</td>
+</tr>
+<tr>
+<td><code>branch</code></td>
+<td>string</td>
+<td>no</td>
+<td>Branch to deploy (defaults to the repo's default branch).</td>
+</tr>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>no</td>
+<td>Project name (auto-generated when omitted).</td>
+</tr>
+<tr>
+<td><code>root_dir</code></td>
+<td>string</td>
+<td>no</td>
+<td>Subdirectory to build, for monorepos.</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td>"production" | "preview"</td>
+<td>no</td>
+<td>Force the environment; omit to classify by branch.</td>
+</tr>
+<tr>
+<td><code>use_cache</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Reuse the dependency build cache (default true).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get-a-build">Get a build</h3>
+<p><code>GET /v1/builds/{id}</code></p>
+<p>Poll a build's status and streamed logs. State is one of building, ready or error.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The build id returned by Create a deployment.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="promote-a-deployment">Promote a deployment</h3>
+<p><code>POST /v1/deployments/{id}/promote</code></p>
+<p>Promote (or roll back to) a deployment — instantly re-points the production alias to it. No rebuild.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The deployment id to promote.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="redeploy-a-project">Redeploy a project</h3>
+<p><code>POST /v1/projects/{project}/redeploy</code></p>
+<p>Rebuild a project's latest source with the current project settings.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The project name.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>target</code></td>
+<td>"production" | "preview"</td>
+<td>no</td>
+<td>Environment for the new deployment.</td>
+</tr>
+<tr>
+<td><code>use_cache</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Reuse the existing build cache (default true).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="delete-a-deployment">Delete a deployment</h3>
+<p><code>DELETE /v1/deployments/{id}</code></p>
+<p>Delete a single deployment and unregister its functions.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The deployment id to delete.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="projects">Projects</h2>
+<h3 id="get-project-settings">Get project settings</h3>
+<p><code>GET /v1/projects/{project}/settings</code></p>
+<p>Read a project's settings (build config, env, domains, production branch, preview protection).</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The project name.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set-an-environment-variable">Set an environment variable</h3>
+<p><code>POST /v1/projects/{project}/env</code></p>
+<p>Add or update an environment variable. Sensitive values are encrypted at rest (ChaCha20-Poly1305).</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The project name.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>key</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Variable name.</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Value (sealed at rest when sensitive).</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td>"production" | "preview" | "all"</td>
+<td>no</td>
+<td>Which environments it applies to.</td>
+</tr>
+<tr>
+<td><code>sensitive</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Encrypt at rest and mask in the UI.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="delete-an-environment-variable">Delete an environment variable</h3>
+<p><code>DELETE /v1/projects/{project}/env/{key}</code></p>
+<p>Remove an environment variable from a project.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The project name.</td>
+</tr>
+<tr>
+<td><code>key</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The variable name to delete.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="delete-a-project">Delete a project</h3>
+<p><code>DELETE /v1/projects/{project}</code></p>
+<p>Delete a project and all of its deployments.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The project name.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="domains">Domains</h2>
+<h3 id="list-domains">List domains</h3>
+<p><code>GET /v1/domains</code></p>
+<p>List the custom domains for the active team.</p>
+<h3 id="attach-a-domain-to-a-project">Attach a domain to a project</h3>
+<p><code>POST /v1/projects/{project}/domains</code></p>
+<p>Attach a custom domain to a project. The domain's root label is aliased to the project's current deployment.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>project</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The project name.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The fully-qualified domain to attach.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get-a-domain">Get a domain</h3>
+<p><code>GET /v1/domains/{domain}</code></p>
+<p>Get a domain with its DNS records, nameservers, SSL certificate and connected projects.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set-nameservers">Set nameservers</h3>
+<p><code>PUT /v1/domains/{domain}/nameservers</code></p>
+<p>Set the domain's nameservers (when delegating the whole zone to shadw).</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nameservers</code></td>
+<td>string[]</td>
+<td>yes</td>
+<td>Nameservers to delegate the zone to.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="renew-the-ssl-certificate">Renew the SSL certificate</h3>
+<p><code>POST /v1/domains/{domain}/ssl/renew</code></p>
+<p>Reissue the free managed (Let's Encrypt-style) certificate for the domain.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="dns">DNS</h2>
+<h3 id="create-a-dns-record">Create a DNS record</h3>
+<p><code>POST /v1/domains/{domain}/records</code></p>
+<p>Create a DNS record. shadw's authoritative DNS server answers queries for the domain from these records.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td>"A" | "AAAA" | "CNAME" | "TXT" | "MX" | "NS"</td>
+<td>yes</td>
+<td>Record type.</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Subdomain (e.g. "www") or "@" for the apex.</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Record value (IP, hostname, text…).</td>
+</tr>
+<tr>
+<td><code>ttl</code></td>
+<td>number</td>
+<td>no</td>
+<td>Time-to-live in seconds (default 3600).</td>
+</tr>
+<tr>
+<td><code>priority</code></td>
+<td>number</td>
+<td>no</td>
+<td>Priority (MX records).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="update-a-dns-record">Update a DNS record</h3>
+<p><code>PUT /v1/domains/{domain}/records/{id}</code></p>
+<p>Edit an existing DNS record (system-managed records are immutable).</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The record id.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Record type.</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Subdomain or @ for the apex.</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Record value.</td>
+</tr>
+<tr>
+<td><code>ttl</code></td>
+<td>number</td>
+<td>no</td>
+<td>Time-to-live in seconds.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="delete-a-dns-record">Delete a DNS record</h3>
+<p><code>DELETE /v1/domains/{domain}/records/{id}</code></p>
+<p>Delete a DNS record.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The record id.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="import-dns-records">Import DNS records</h3>
+<p><code>POST /v1/domains/{domain}/import</code></p>
+<p>Bulk-import records (DNS migration) from a list and/or a pasted BIND zone file. Idempotent — exact duplicates are skipped.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>records</code></td>
+<td>DnsRecord[]</td>
+<td>no</td>
+<td>Structured records to import.</td>
+</tr>
+<tr>
+<td><code>zone</code></td>
+<td>string</td>
+<td>no</td>
+<td>Raw BIND-style zone text to parse and import.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="scan-existing-dns">Scan existing DNS</h3>
+<p><code>GET /v1/domains/{domain}/scan</code></p>
+<p>Detect a domain's CURRENT public DNS records (via DNS-over-HTTPS) so they can be migrated into the console with one click. Records are returned, not added.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The domain name.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="webhooks">Webhooks</h2>
+<h3 id="list-webhooks">List webhooks</h3>
+<p><code>GET /v1/webhooks</code></p>
+<p>List outbound webhooks for the active team.</p>
+<h3 id="list-webhook-events">List webhook events</h3>
+<p><code>GET /v1/webhooks/events</code></p>
+<p>List the event types a webhook can subscribe to.</p>
+<h3 id="inbound-git-webhook">Inbound Git webhook</h3>
+<p><code>POST /v1/git/webhook</code></p>
+<p>Inbound GitHub webhook. A push to the production branch deploys to production; any other branch or a pull request builds a preview.</p>
+<h3 id="delete-a-webhook">Delete a webhook</h3>
+<p><code>DELETE /v1/webhooks/{id}</code></p>
+<p>Delete an outbound webhook.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The webhook id.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="teams">Teams</h2>
+<h3 id="list-teams">List teams</h3>
+<p><code>GET /v1/teams</code></p>
+<p>List the teams you belong to.</p>
+<h3 id="get-a-team">Get a team</h3>
+<p><code>GET /v1/teams/{slug}</code></p>
+<p>Get a team's details, members and plan.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>slug</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The team slug.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="add-a-team-member">Add a team member</h3>
+<p><code>POST /v1/teams/{slug}/members</code></p>
+<p>Invite a member to a team.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>slug</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The team slug.</td>
+</tr>
+</tbody>
+</table>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>email</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The member's email.</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td>"owner" | "member"</td>
+<td>no</td>
+<td>Role to assign (default member).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="remove-a-team-member">Remove a team member</h3>
+<p><code>DELETE /v1/teams/{slug}/members/{email}</code></p>
+<p>Remove a member from a team.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>slug</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The team slug.</td>
+</tr>
+<tr>
+<td><code>email</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The member's email.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tokens-api-keys">Tokens &amp; API Keys</h2>
+<h3 id="create-an-api-key">Create an API key</h3>
+<p><code>POST /v1/apikeys</code></p>
+<p>Create a long-lived platform API key (hive_…) bound to the active team. The plaintext token is returned exactly once — only its SHA-256 hash is stored. Present it as <code>Authorization: Bearer hive_…</code> to scope requests to the key's team.</p>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td>A label for the key (e.g. "ci").</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td>"owner" | "member"</td>
+<td>no</td>
+<td>Role bound to the key (default "member").</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list-api-keys">List API keys</h3>
+<p><code>GET /v1/apikeys</code></p>
+<p>List the API keys for the active team. Only the display prefix is returned — the full token is shown once at creation and never stored.</p>
+<h3 id="revoke-an-api-key">Revoke an API key</h3>
+<p><code>DELETE /v1/apikeys/{id}</code></p>
+<p>Revoke an API key. Requests presenting the revoked token stop resolving immediately.</p>
+<p>Path parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>yes</td>
+<td>The API key id.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="mint-a-token">Mint a token</h3>
+<p><code>POST /v1/token</code></p>
+<p>Mint a short-lived (8 h) JWT bearer token scoped to a team + role. Requires HIVE_JWT_SECRET to be configured on the node (returns 400 otherwise). When JWT auth is enforced, mutating requests must present a JWT.</p>
+<p>Body:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sub</code></td>
+<td>string</td>
+<td>no</td>
+<td>Subject / user id embedded in the token (default "user").</td>
+</tr>
+<tr>
+<td><code>tenant</code></td>
+<td>string</td>
+<td>no</td>
+<td>Team slug the token is scoped to (default "default").</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td>"owner" | "member" | "service"</td>
+<td>no</td>
+<td>Role embedded in the token (default "owner").</td>
+</tr>
+</tbody>
+</table>
+<h2 id="observability">Observability</h2>
+<h3 id="get-the-overview">Get the overview</h3>
+<p><code>GET /v1/overview</code></p>
+<p>Platform overview: deployments, regions, request counters and WAF status.</p>
+<h3 id="get-logs">Get logs</h3>
+<p><code>GET /v1/logs</code></p>
+<p>Recent request + control-plane events for the active team.</p>
+<p>Query parameters:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>limit</code></td>
+<td>number</td>
+<td>no</td>
+<td>Max events to return (default 100).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get-cluster-resources">Get cluster resources</h3>
+<p><code>GET /v1/resources</code></p>
+<p>Live cluster resource totals (CPU, memory, disk) across the mesh and this node's usage.</p>
+<h2 id="devhub-cli-commands">DevHub CLI commands</h2>
+<p>Every request sends <code>Authorization: Bearer &lt;key&gt;</code>. Configure with <code>shadw auth</code> (saves <code>~/.shadw/config.json</code>) or the environment: <code>SHADW_API_URL</code>, <code>SHADW_TOKEN</code>, <code>SHADW_TEAM</code>.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Command</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shadw auth</code></td>
+<td>Authenticate the CLI with your API key (saves ~/.shadw/config.json).</td>
+</tr>
+<tr>
+<td><code>shadw deploy</code></td>
+<td>Deploy a Git repository (clone → build → deploy).</td>
+</tr>
+<tr>
+<td><code>shadw build</code></td>
+<td>Inspect a build (status + streamed logs).</td>
+</tr>
+<tr>
+<td><code>shadw deployments</code></td>
+<td>Deployments — list, promote (rollback), delete, inspect.</td>
+</tr>
+<tr>
+<td><code>shadw projects</code></td>
+<td>Projects — settings, env vars, redeploy, domains, delete.</td>
+</tr>
+<tr>
+<td><code>shadw domains</code></td>
+<td>Domains &amp; DNS — records, migration (scan/import), nameservers, SSL.</td>
+</tr>
+<tr>
+<td><code>shadw webhooks</code></td>
+<td>Outbound webhooks.</td>
+</tr>
+<tr>
+<td><code>shadw teams</code></td>
+<td>Teams &amp; members.</td>
+</tr>
+<tr>
+<td><code>shadw keys</code></td>
+<td>API keys.</td>
+</tr>
+<tr>
+<td><code>shadw databases</code></td>
+<td>Databases.</td>
+</tr>
+<tr>
+<td><code>shadw cron</code></td>
+<td>Cron jobs.</td>
+</tr>
+<tr>
+<td><code>shadw workflows</code></td>
+<td>Workflows.</td>
+</tr>
+<tr>
+<td><code>shadw observability</code></td>
+<td>Observability — overview, logs, resources, metrics, regions, nodes.</td>
+</tr>
+<tr>
+<td><code>shadw api</code></td>
+<td>Generic API passthrough for any endpoint (escape hatch).</td>
+</tr>
+</tbody>
+</table>
+18:["$","div",null,{"className":"reading","children":[["$","section",null,{"className":"search","aria-label":"Search documentation","hidden":true,"children":[["$","label",null,{"htmlFor":"docs-search","children":["Search all ",44," documents"]}],["$","input",null,{"id":"docs-search","type":"search","placeholder":"network, API, DevHub, MCP…","autoComplete":"off","aria-controls":"search-results","aria-describedby":"search-status"}],["$","p",null,{"id":"search-status","role":"status"}],["$","ul",null,{"id":"search-results"}]]}],null,["$","main",null,{"id":"main","tabIndex":-1,"children":[["$","p",null,{"className":"eyebrow","children":"AUTHEO / DEVELOPER DOCUMENTATION"}],["$","article",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}],"$L25","$L26"]}]]}]
+19:["$","aside",null,{"className":"outline","aria-label":"On this page","children":[["$","h2",null,{"children":"On this page"}],["$","ul",null,{"children":[["$","li","endpoints",{"children":["$","a",null,{"href":"#endpoints","children":"Endpoints"}]}],["$","li","deployments",{"children":["$","a",null,{"href":"#deployments","children":"Deployments"}]}],["$","li","create-a-deployment",{"children":["$","a",null,{"href":"#create-a-deployment","children":"Create a deployment"}]}],["$","li","get-a-build",{"children":["$","a",null,{"href":"#get-a-build","children":"Get a build"}]}],["$","li","promote-a-deployment",{"children":["$","a",null,{"href":"#promote-a-deployment","children":"Promote a deployment"}]}],["$","li","redeploy-a-project",{"children":["$","a",null,{"href":"#redeploy-a-project","children":"Redeploy a project"}]}],["$","li","delete-a-deployment",{"children":["$","a",null,{"href":"#delete-a-deployment","children":"Delete a deployment"}]}],["$","li","projects",{"children":["$","a",null,{"href":"#projects","children":"Projects"}]}],["$","li","get-project-settings",{"children":["$","a",null,{"href":"#get-project-settings","children":"Get project settings"}]}],["$","li","set-an-environment-variable",{"children":["$","a",null,{"href":"#set-an-environment-variable","children":"Set an environment variable"}]}],["$","li","delete-an-environment-variable",{"children":["$","a",null,{"href":"#delete-an-environment-variable","children":"Delete an environment variable"}]}],["$","li","delete-a-project",{"children":["$","a",null,{"href":"#delete-a-project","children":"Delete a project"}]}],["$","li","domains",{"children":["$","a",null,{"href":"#domains","children":"Domains"}]}],["$","li","list-domains",{"children":["$","a",null,{"href":"#list-domains","children":"List domains"}]}],["$","li","attach-a-domain-to-a-project",{"children":["$","a",null,{"href":"#attach-a-domain-to-a-project","children":"Attach a domain to a project"}]}],["$","li","get-a-domain",{"children":["$","a",null,{"href":"#get-a-domain","children":"Get a domain"}]}],["$","li","set-nameservers",{"children":["$","a",null,{"href":"#set-nameservers","children":"Set nameservers"}]}],["$","li","renew-the-ssl-certificate",{"children":["$","a",null,{"href":"#renew-the-ssl-certificate","children":"Renew the SSL certificate"}]}],["$","li","dns",{"children":["$","a",null,{"href":"#dns","children":"DNS"}]}],["$","li","create-a-dns-record",{"children":["$","a",null,{"href":"#create-a-dns-record","children":"Create a DNS record"}]}],["$","li","update-a-dns-record",{"children":["$","a",null,{"href":"#update-a-dns-record","children":"Update a DNS record"}]}],["$","li","delete-a-dns-record",{"children":["$","a",null,{"href":"#delete-a-dns-record","children":"Delete a DNS record"}]}],["$","li","import-dns-records",{"children":["$","a",null,{"href":"#import-dns-records","children":"Import DNS records"}]}],["$","li","scan-existing-dns",{"children":["$","a",null,{"href":"#scan-existing-dns","children":"Scan existing DNS"}]}],["$","li","webhooks",{"children":["$","a",null,{"href":"#webhooks","children":"Webhooks"}]}],["$","li","list-webhooks",{"children":["$","a",null,{"href":"#list-webhooks","children":"List webhooks"}]}],["$","li","list-webhook-events",{"children":["$","a",null,{"href":"#list-webhook-events","children":"List webhook events"}]}],["$","li","inbound-git-webhook",{"children":["$","a",null,{"href":"#inbound-git-webhook","children":"Inbound Git webhook"}]}],["$","li","delete-a-webhook",{"children":["$","a",null,{"href":"#delete-a-webhook","children":"Delete a webhook"}]}],["$","li","teams",{"children":["$","a",null,{"href":"#teams","children":"Teams"}]}],["$","li","list-teams",{"children":["$","a",null,{"href":"#list-teams","children":"List teams"}]}],["$","li","get-a-team",{"children":["$","a",null,{"href":"#get-a-team","children":"Get a team"}]}],["$","li","add-a-team-member",{"children":["$","a",null,{"href":"#add-a-team-member","children":"Add a team member"}]}],["$","li","remove-a-team-member",{"children":["$","a",null,{"href":"#remove-a-team-member","children":"Remove a team member"}]}],["$","li","tokens-api-keys",{"children":["$","a",null,{"href":"#tokens-api-keys","children":"Tokens & API Keys"}]}],["$","li","create-an-api-key",{"children":["$","a",null,{"href":"#create-an-api-key","children":"Create an API key"}]}],["$","li","list-api-keys",{"children":["$","a",null,{"href":"#list-api-keys","children":"List API keys"}]}],["$","li","revoke-an-api-key",{"children":["$","a",null,{"href":"#revoke-an-api-key","children":"Revoke an API key"}]}],["$","li","mint-a-token",{"children":"$L27"}],"$L28","$L29","$L2a","$L2b","$L2c"]}]]}]
+1a:["$","$L2d",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+7:300
+25:["$","nav",null,{"className":"page-links","aria-label":"Previous and next documents","children":[["$","a",null,{"rel":"prev","href":"/devhub/index.html","children":["← ","DevHub (Layer 0)"]}],["$","a",null,{"rel":"next","href":"/components/devhub.html","children":["DevHub and OpenEdge"," →"]}]]}]
+26:["$","footer",null,{"children":["Reviewed ","9 October 2026"," · Source-backed is not live-tested.",["$","br",null,{}],"Verify release and network before use."]}]
+27:["$","a",null,{"href":"#mint-a-token","children":"Mint a token"}]
+28:["$","li","observability",{"children":["$","a",null,{"href":"#observability","children":"Observability"}]}]
+29:["$","li","get-the-overview",{"children":["$","a",null,{"href":"#get-the-overview","children":"Get the overview"}]}]
+2a:["$","li","get-logs",{"children":["$","a",null,{"href":"#get-logs","children":"Get logs"}]}]
+2b:["$","li","get-cluster-resources",{"children":["$","a",null,{"href":"#get-cluster-resources","children":"Get cluster resources"}]}]
+2c:["$","li","devhub-cli-commands",{"children":["$","a",null,{"href":"#devhub-cli-commands","children":"DevHub CLI commands"}]}]
+2e:null
+23:true
+7:C
+9:"$undefined"
+6:"$undefined"
+22:"$undefined"
+1b:"$undefined"

@@ -1,6 +1,7 @@
 node_modules/
+.next/
+web/out/
 .build/
-dist/
 artifacts/
 .gm/
 .env

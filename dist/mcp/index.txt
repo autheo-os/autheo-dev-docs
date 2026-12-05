@@ -1,0 +1,208 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3wd33buv_wb0f.js"
+3:I[88287,["$2"],"default"]
+4:I[74895,["$2"],"default"]
+5:I[38030,["$2"],""]
+a:I[51858,["$2"],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[51858,["$2"],"$d"]
+10:"MetadataBoundary"
+11:I[51858,["$2"],"$10"]
+13:I[52576,["$2"],"default",1]
+:HL["/_next/static/chunks/3e5rvpo_5chzz.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"slug","t":"oc","k":"mcp/index","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","mcp","index"],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3e5rvpo_5chzz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3wd33buv_wb0f.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-US","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('autheo-docs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}"}}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L5",null,{"src":"/docs.js","strategy":"afterInteractive"}]]}]]}]]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3e5rvpo_5chzz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"L3GspMaC1jBud3k9S0p2d"}
+7:C
+9:[["$","header",null,{"className":"site-header","children":[["$","a",null,{"className":"brand","href":"/","children":[["$","span",null,{"className":"brand-mark","aria-hidden":"true","children":"A"}]," AUTHEO ",["$","span",null,{"className":"brand-label","children":"DOCS"}]]}],["$","div",null,{"className":"header-actions","children":[["$","span",null,{"className":"header-note","children":"Evidence-led guides"}],["$","button",null,{"type":"button","id":"search-jump","className":"hbtn","hidden":true,"children":["Search ",["$","kbd",null,{"children":"/"}]]}],["$","button",null,{"type":"button","id":"theme-toggle","className":"hbtn","hidden":true,"children":"Theme"}],["$","a",null,{"className":"hbtn","href":"https://github.com/autheo-os/autheo-dev-docs","children":"GitHub ↗"}]]}]]}],["$","div",null,{"className":"layout","children":[["$","aside",null,{"className":"sidebar","children":["$","details",null,{"className":"navigation","open":true,"children":[["$","summary",null,{"children":"Browse documentation"}],["$","nav",null,{"aria-label":"Documentation","children":[["$","section","Start here",{"className":"nav-group","children":[["$","h2",null,{"children":"Start here"}],["$","ul",null,{"children":[["$","li","index.md",{"children":["$","a",null,{"href":"/index.html","aria-current":"$undefined","children":"AUTHEO documentation"}]}],["$","li","getting-started/index.md",{"children":["$","a",null,{"href":"/getting-started/index.html","aria-current":"$undefined","children":"Getting started"}]}],["$","li","platform/index.md",{"children":["$","a",null,{"href":"/platform/index.html","aria-current":"$undefined","children":"Platform map"}]}],["$","li","platform/stack.md",{"children":["$","a",null,{"href":"/platform/stack.html","aria-current":"$undefined","children":"The Autheo stack (L1 → apps)"}]}],["$","li","platform/journeys.md",{"children":["$","a",null,{"href":"/platform/journeys.html","aria-current":"$undefined","children":"Developer journeys"}]}],["$","li","platform/roadmap.md",{"children":["$","a",null,{"href":"/platform/roadmap.html","aria-current":"$undefined","children":"Roadmap and status"}]}]]}]]}],["$","section","1 · Build: DevHub",{"className":"nav-group","children":[["$","h2",null,{"children":"1 · Build: DevHub"}],["$","ul",null,{"children":[["$","li","platform/build.md",{"children":["$","a",null,{"href":"/platform/build.html","aria-current":"$undefined","children":"Build with DevHub"}]}],["$","li","devhub/index.md",{"children":["$","a",null,{"href":"/devhub/index.html","aria-current":"$undefined","children":"DevHub (Layer 0)"}]}],["$","li","devhub/api.md",{"children":["$","a",null,{"href":"/devhub/api.html","aria-current":"$undefined","children":"DevHub API and CLI reference"}]}],["$","li","components/devhub.md",{"children":["$","a",null,{"href":"/components/devhub.html","aria-current":"$undefined","children":"DevHub and OpenEdge"}]}],["$","li","mcp/index.md",{"children":["$","a",null,{"href":"/mcp/index.html","aria-current":"page","children":"Autheo MCP server"}]}],["$","li","mcp/tools.md",{"children":["$","a",null,{"href":"/mcp/tools.html","aria-current":"$undefined","children":"MCP tool reference"}]}],["$","li","concepts/aos-stack.md",{"children":["$","a",null,{"href":"/concepts/aos-stack.html","aria-current":"$undefined","children":"Agent operating stack (AOS)"}]}],["$","li","concepts/agent-trust.md",{"children":["$","a",null,{"href":"/concepts/agent-trust.html","aria-current":"$undefined","children":"Identity and agent trust"}]}],["$","li","components/freddie.md",{"children":["$","a",null,{"href":"/components/freddie.html","aria-current":"$undefined","children":"Freddie agents"}]}]]}]]}],["$","section","2 · Ship: app ecosystem",{"className":"nav-group","children":[["$","h2",null,{"children":"2 · Ship: app ecosystem"}],["$","ul",null,{"children":[["$","li","platform/app-ecosystem.md",{"children":["$","a",null,{"href":"/platform/app-ecosystem.html","aria-current":"$undefined","children":"App ecosystem"}]}],["$","li","guides/application-lifecycle.md",{"children":["$","a",null,{"href":"/guides/application-lifecycle.html","aria-current":"$undefined","children":"Plan an application"}]}]]}]]}],["$","section","Run: L0 mesh & marketplace",{"className":"nav-group","children":[["$","h2",null,{"children":"Run: L0 mesh & marketplace"}],["$","ul",null,{"children":[["$","li","platform/l0-mesh.md",{"children":["$","a",null,{"href":"/platform/l0-mesh.html","aria-current":"$undefined","children":"Layer 0 mesh"}]}],["$","li","platform/compute-marketplace.md",{"children":["$","a",null,{"href":"/platform/compute-marketplace.html","aria-current":"$undefined","children":"Compute and storage marketplace"}]}],["$","li","platform/developer-usage.md",{"children":["$","a",null,{"href":"/platform/developer-usage.html","aria-current":"$undefined","children":"Developer usage and billing"}]}],"$L14","$L15","$L16","$L17"]}]]}],"$L18","$L19","$L1a","$L1b"]}]]}]}],"$L1c","$L1d"]}]]
+14:["$","li","components/marketplace.md",{"children":["$","a",null,{"href":"/components/marketplace.html","aria-current":"$undefined","children":"Marketplace"}]}]
+15:["$","li","components/mesh.md",{"children":["$","a",null,{"href":"/components/mesh.html","aria-current":"$undefined","children":"L0 Mesh"}]}]
+16:["$","li","components/connectivity.md",{"children":["$","a",null,{"href":"/components/connectivity.html","aria-current":"$undefined","children":"Connectivity"}]}]
+17:["$","li","guides/provider-design.md",{"children":["$","a",null,{"href":"/guides/provider-design.html","aria-current":"$undefined","children":"Provider preparation"}]}]
+18:["$","section","Settle: THEO & L1",{"className":"nav-group","children":[["$","h2",null,{"children":"Settle: THEO & L1"}],["$","ul",null,{"children":[["$","li","platform/theo-economy.md",{"children":["$","a",null,{"href":"/platform/theo-economy.html","aria-current":"$undefined","children":"THEO economy"}]}],["$","li","concepts/theo.md",{"children":["$","a",null,{"href":"/concepts/theo.html","aria-current":"$undefined","children":"THEO price feed and markets"}]}],["$","li","platform/l1-networks.md",{"children":["$","a",null,{"href":"/platform/l1-networks.html","aria-current":"$undefined","children":"L1 testnet and mainnet"}]}],["$","li","concepts/architecture.md",{"children":["$","a",null,{"href":"/concepts/architecture.html","aria-current":"$undefined","children":"Architecture"}]}],["$","li","reference/networks.md",{"children":["$","a",null,{"href":"/reference/networks.html","aria-current":"$undefined","children":"Network reference"}]}],["$","li","guides/integration.md",{"children":["$","a",null,{"href":"/guides/integration.html","aria-current":"$undefined","children":"Integration preparation"}]}],["$","li","guides/node-operator.md",{"children":["$","a",null,{"href":"/guides/node-operator.html","aria-current":"$undefined","children":"Node preparation"}]}]]}]]}]
+19:["$","section","Concepts",{"className":"nav-group","children":[["$","h2",null,{"children":"Concepts"}],["$","ul",null,{"children":[["$","li","concepts/ecosystem.md",{"children":["$","a",null,{"href":"/concepts/ecosystem.html","aria-current":"$undefined","children":"Ecosystem concepts"}]}],["$","li","concepts/data-flows.md",{"children":["$","a",null,{"href":"/concepts/data-flows.html","aria-current":"$undefined","children":"Data flows and handoffs"}]}],["$","li","concepts/security.md",{"children":["$","a",null,{"href":"/concepts/security.html","aria-current":"$undefined","children":"Security boundaries"}]}]]}]]}]
+1a:["$","section","Reference",{"className":"nav-group","children":[["$","h2",null,{"children":"Reference"}],["$","ul",null,{"children":[["$","li","reference/api.md",{"children":["$","a",null,{"href":"/reference/api.html","aria-current":"$undefined","children":"API reference"}]}],["$","li","reference/status.md",{"children":["$","a",null,{"href":"/reference/status.html","aria-current":"$undefined","children":"Status and support boundaries"}]}],["$","li","reference/live-status.md",{"children":["$","a",null,{"href":"/reference/live-status.html","aria-current":"$undefined","children":"What is live (dated probes)"}]}],["$","li","reference/sources.md",{"children":["$","a",null,{"href":"/reference/sources.html","aria-current":"$undefined","children":"Sources and verification"}]}],["$","li","reference/glossary.md",{"children":["$","a",null,{"href":"/reference/glossary.html","aria-current":"$undefined","children":"Glossary"}]}],["$","li","reference/faq.md",{"children":["$","a",null,{"href":"/reference/faq.html","aria-current":"$undefined","children":"FAQ"}]}],["$","li","reference/changelog.md",{"children":["$","a",null,{"href":"/reference/changelog.html","aria-current":"$undefined","children":"Documentation changelog"}]}]]}]]}]
+1b:["$","section","Maintain and troubleshoot",{"className":"nav-group","children":[["$","h2",null,{"children":"Maintain and troubleshoot"}],["$","ul",null,{"children":[["$","li","troubleshooting/index.md",{"children":["$","a",null,{"href":"/troubleshooting/index.html","aria-current":"$undefined","children":"Troubleshooting"}]}],["$","li","contributing/index.md",{"children":["$","a",null,{"href":"/contributing/index.html","aria-current":"$undefined","children":"Contributing"}]}],["$","li","deployment/index.md",{"children":["$","a",null,{"href":"/deployment/index.html","aria-current":"$undefined","children":"Standalone deployment"}]}]]}]]}]
+1e:T26c5,<h1 id="autheo-mcp-server">Autheo MCP server</h1>
+<p><a href="https://github.com/autheo-os/autheo-MCP">autheo-os/autheo-MCP</a> is a <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (48 tools); seven opt-in tools can change DevHub, 55 tools in all. The tool list is in the generated <a href="./tools.html">MCP tool reference</a>.</p>
+<aside class="notice"><p class="notice-title">Prototype, not a live-service guarantee</p>
+<p>The repository README states that the implementation was verified with local contract fixtures and real MCP stdio sessions, "not proof of access to a live Autheo installation". Every tool only calls the endpoints you configure. Nothing is enabled automatically.</p>
+</aside>
+<h2 id="what-it-can-do">What it can do</h2>
+<p>From the repository README at commit <code>483d74e</code> (version <code>0.3.0a1</code>):</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Area</th>
+<th>Read-only capability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marketplace</td>
+<td>Public listings, listing detail and capacity; with a buyer session: orders, placement policies, settlement status; with a provider session: profile, listings, node bindings, orders, reward accounting</td>
+</tr>
+<tr>
+<td>DevHub (Layer 0)</td>
+<td>Nodes, deployments and their resources, project discovery and settings, builds, log tails, domains, functions, health, overview, cluster, mesh, security and wallet reads; wait for a build to finish</td>
+</tr>
+<tr>
+<td>Private bridge</td>
+<td>HMAC-signed L0 advertisement reads, optional private CA and client certificate for the gateway's mTLS</td>
+</tr>
+<tr>
+<td>Estimates</td>
+<td>Exact-decimal listing price estimates marked <code>authoritative_quote: false</code>. No reservation, checkout, payment, allocation, purchase or deployment is created</td>
+</tr>
+<tr>
+<td>Chain</td>
+<td>CometBFT RPC reads and independently configured Cosmos REST reads</td>
+</tr>
+<tr>
+<td>THEO display price</td>
+<td>From Marketplace <code>/api/market/theo</code> or an explicit JSON feed; stale or unavailable values are not used for conversions</td>
+</tr>
+<tr>
+<td>Agent trust (optional)</td>
+<td>Five inspection tools and <code>autheo://agent-trust</code> that verify a short-lived signed summary from the <a href="https://github.com/autheo-os/autheo-agent-environment">Autheo Agent Environment</a> with an operator-pinned key</td>
+</tr>
+</tbody>
+</table>
+<p>It exposes <strong>no</strong> private keys, wallet custody, payments, approval overrides, mandate issuance or chain transactions.</p>
+<h2 id="opt-in-devhub-change-tools">Opt-in DevHub change tools</h2>
+<p>Set <code>AUTHEO_ENABLE_WRITES=1</code> to register seven tools that change DevHub: <code>autheo_devhub_deploy_git</code>, <code>autheo_devhub_redeploy_project</code>, <code>autheo_devhub_promote_deployment</code> (also rolls back), <code>autheo_devhub_set_env_var</code>, <code>autheo_devhub_delete_env_var</code>, <code>autheo_devhub_attach_domain</code> and <code>autheo_devhub_delete_project</code>.</p>
+<p>Every one is a <strong>preview</strong> until you call it again with <code>confirm=true</code>. The preview shows the exact request and hides secret values. Deleting a project is permanent and also needs <code>confirm_name</code> equal to the project name. A deploy with no project name picks a random one (for example <code>calm-heron-3fa9</code>); if a name is taken a short suffix is added and the deploy retried. If the hosted redeploy route answers 404, pass the project's <code>build_id</code> and the tool deploys that repository again with <code>redeploy=true</code>.</p>
+<p>On 5 December 2026 deploy, redeploy, name retry and delete were exercised against the hosted DevHub at couchflare.com.</p>
+<h2 id="install">Install</h2>
+<p>Needs Python 3 and git.</p>
+<pre tabindex="0"><code class="language-bash">git clone https://github.com/autheo-os/autheo-MCP.git
+cd autheo-MCP
+python -m venv .venv
+. .venv/bin/activate            # Windows: .venv\Scripts\activate
+python -m pip install -e '.[dev]'      # add ,trust for the agent trust tools: '.[dev,trust]'
+autheo-mcp                      # or: python -m autheo_mcp.server
+</code></pre>
+<p>The server speaks MCP over stdio, so you normally let your client start it rather than running it yourself.</p>
+<h2 id="configure">Configure</h2>
+<p>All configuration comes from the <strong>process environment</strong>. <code>.env.example</code> documents the names but is not loaded automatically. Never put credentials in tool arguments.</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Variable</th>
+<th>Meaning / default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>AUTHEO_PROFILE</code></td>
+<td><code>dev</code> points DevHub at the hosted <code>https://couchflare.com/cloud</code>; default <code>local</code></td>
+</tr>
+<tr>
+<td><code>AUTHEO_DEVHUB_URL</code></td>
+<td>Private Hive admin origin; default <code>http://127.0.0.1:8786</code></td>
+</tr>
+<tr>
+<td><code>AUTHEO_HIVE_JWT</code> / <code>AUTHEO_HIVE_API_KEY</code></td>
+<td>DevHub bearer identity; the JWT wins if both are set</td>
+</tr>
+<tr>
+<td><code>AUTHEO_HIVE_TEAM</code></td>
+<td>DevHub team; default <code>personal</code>; never forwarded to the Marketplace</td>
+</tr>
+<tr>
+<td><code>AUTHEO_DEVHUB_PROJECTS</code></td>
+<td>Comma-separated project names for discovery when the hosted API refuses to list deployments for an API key</td>
+</tr>
+<tr>
+<td><code>AUTHEO_ENABLE_WRITES</code></td>
+<td>Set to <code>1</code> to register the seven DevHub change tools; off by default</td>
+</tr>
+<tr>
+<td><code>AUTHEO_MARKETPLACE_API_URL</code></td>
+<td>Marketplace application origin; unset by default</td>
+</tr>
+<tr>
+<td><code>AUTHEO_MARKETPLACE_BEARER_TOKEN</code></td>
+<td>A valid Clerk Marketplace session for buyer/provider reads (expires; refresh through the deployment's sign-in flow)</td>
+</tr>
+<tr>
+<td><code>AUTHEO_MARKETPLACE_URL</code></td>
+<td>Private DevHub bridge origin (not the public Marketplace)</td>
+</tr>
+<tr>
+<td><code>AUTHEO_MARKETPLACE_HMAC_KEY_ID</code> / <code>AUTHEO_MARKETPLACE_HMAC_SECRET</code></td>
+<td>Private bridge signing credentials</td>
+</tr>
+<tr>
+<td><code>AUTHEO_MARKETPLACE_CA_FILE</code>, <code>AUTHEO_MARKETPLACE_CERT_FILE</code> / <code>AUTHEO_MARKETPLACE_KEY_FILE</code></td>
+<td>Private gateway CA and client certificate (set cert and key together)</td>
+</tr>
+<tr>
+<td><code>AUTHEO_RPC_URL</code></td>
+<td>CometBFT RPC; default <code>http://127.0.0.1:26657</code></td>
+</tr>
+<tr>
+<td><code>AUTHEO_REST_URL</code></td>
+<td>Cosmos REST base; default <code>http://127.0.0.1:1317</code></td>
+</tr>
+<tr>
+<td><code>AUTHEO_PRICE_FEED_URL</code></td>
+<td>Optional JSON feed <code>{price_usd, status: "live"}</code></td>
+</tr>
+<tr>
+<td><code>AUTHEO_REQUEST_TIMEOUT</code></td>
+<td>Seconds per HTTP request; default 30</td>
+</tr>
+<tr>
+<td><code>AUTHEO_NETWORK</code></td>
+<td>Display label only; default <code>autheo-mainnet</code></td>
+</tr>
+</tbody>
+</table>
+<p>Endpoints without a public URL in this documentation (DevHub admin, private bridge) are operator-provided. See <a href="../reference/networks.html">Networks</a> for published chain endpoints and <a href="../reference/status.html">Status</a> for what is verified.</p>
+<h2 id="connect-a-client">Connect a client</h2>
+<p>Use the absolute path of the virtual environment's <code>autheo-mcp</code> executable and pass configuration in <code>env</code>.</p>
+<h3 id="claude-desktop">Claude Desktop</h3>
+<p>Add to <code>claude_desktop_config.json</code> (Settings → Developer → Edit Config):</p>
+<pre tabindex="0"><code class="language-json">{
+  "mcpServers": {
+    "autheo": {
+      "command": "/path/to/autheo-MCP/.venv/bin/autheo-mcp",
+      "env": {
+        "AUTHEO_RPC_URL": "https://your-rpc.example",
+        "AUTHEO_MARKETPLACE_API_URL": "https://your-marketplace.example"
+      }
+    }
+  }
+}
+</code></pre>
+<h3 id="claude-code">Claude Code</h3>
+<pre tabindex="0"><code class="language-bash">claude mcp add autheo --env AUTHEO_RPC_URL=https://your-rpc.example -- /path/to/autheo-MCP/.venv/bin/autheo-mcp
+</code></pre>
+<h3 id="openclaw-and-other-stdio-hosts">OpenClaw and other stdio hosts</h3>
+<p>Register a stdio MCP server whose command is the same <code>autheo-mcp</code> path and whose environment carries the variables above. In OpenClaw this goes in the MCP servers section of the Gateway configuration.</p>
+<h2 id="first-tools-to-try">First tools to try</h2>
+<ol>
+<li><code>autheo_get_integration_guide</code> and <code>autheo_get_server_info</code>: local setup and capability map, no network.</li>
+<li><code>autheo_marketplace_list_listings</code>: commercial supply with optional type/region filters.</li>
+<li><code>autheo_marketplace_get_listing</code> and <code>autheo_marketplace_estimate_listing</code>: detail and local arithmetic.</li>
+<li><code>autheo_devhub_list_deployments</code>, <code>autheo_devhub_get_build_logs</code>, <code>autheo_devhub_status</code> (with a <code>health</code> view): infrastructure inspection.</li>
+<li>With writes enabled: <code>autheo_devhub_deploy_git</code> (preview first), then <code>autheo_devhub_wait_for_build</code>.</li>
+</ol>
+<p>Resources: <code>autheo://network</code>, <code>autheo://marketplace</code>, <code>autheo://capabilities</code>, <code>autheo://integrations</code> (and <code>autheo://agent-trust</code> with the trust extra).</p>
+<h2 id="verify-your-install">Verify your install</h2>
+<pre tabindex="0"><code class="language-bash">python -m pytest tests -q
+python review/smoke_upgrade.py   # calls all tools against localhost fixtures over real stdio
+</code></pre>
+<h2 id="licensing">Licensing</h2>
+<p>The MCP package is MIT. Upstream repositories it was built against keep their own terms; DevHub's <code>LICENSE.md</code> is restrictive and is not MIT.</p>
+1c:["$","div",null,{"className":"reading","children":[["$","section",null,{"className":"search","aria-label":"Search documentation","hidden":true,"children":[["$","label",null,{"htmlFor":"docs-search","children":["Search all ",44," documents"]}],["$","input",null,{"id":"docs-search","type":"search","placeholder":"network, API, DevHub, MCP…","autoComplete":"off","aria-controls":"search-results","aria-describedby":"search-status"}],["$","p",null,{"id":"search-status","role":"status"}],["$","ul",null,{"id":"search-results"}]]}],null,["$","main",null,{"id":"main","tabIndex":-1,"children":[["$","p",null,{"className":"eyebrow","children":"AUTHEO / DEVELOPER DOCUMENTATION"}],["$","article",null,{"dangerouslySetInnerHTML":{"__html":"$1e"}}],"$L1f","$L20"]}]]}]
+1d:["$","aside",null,{"className":"outline","aria-label":"On this page","children":[["$","h2",null,{"children":"On this page"}],["$","ul",null,{"children":[["$","li","what-it-can-do",{"children":["$","a",null,{"href":"#what-it-can-do","children":"What it can do"}]}],["$","li","opt-in-devhub-change-tools",{"children":["$","a",null,{"href":"#opt-in-devhub-change-tools","children":"Opt-in DevHub change tools"}]}],["$","li","install",{"children":["$","a",null,{"href":"#install","children":"Install"}]}],["$","li","configure",{"children":["$","a",null,{"href":"#configure","children":"Configure"}]}],["$","li","connect-a-client",{"children":["$","a",null,{"href":"#connect-a-client","children":"Connect a client"}]}],["$","li","claude-desktop",{"children":["$","a",null,{"href":"#claude-desktop","children":"Claude Desktop"}]}],["$","li","claude-code",{"children":["$","a",null,{"href":"#claude-code","children":"Claude Code"}]}],["$","li","openclaw-and-other-stdio-hosts",{"children":["$","a",null,{"href":"#openclaw-and-other-stdio-hosts","children":"OpenClaw and other stdio hosts"}]}],["$","li","first-tools-to-try",{"children":["$","a",null,{"href":"#first-tools-to-try","children":"First tools to try"}]}],["$","li","verify-your-install",{"children":["$","a",null,{"href":"#verify-your-install","children":"Verify your install"}]}],["$","li","licensing",{"children":["$","a",null,{"href":"#licensing","children":"Licensing"}]}]]}]]}]
+1f:["$","nav",null,{"className":"page-links","aria-label":"Previous and next documents","children":[["$","a",null,{"rel":"prev","href":"/components/devhub.html","children":["← ","DevHub and OpenEdge"]}],["$","a",null,{"rel":"next","href":"/mcp/tools.html","children":["MCP tool reference"," →"]}]]}]
+20:["$","footer",null,{"children":["Reviewed ","9 October 2026"," · Source-backed is not live-tested.",["$","br",null,{}],"Verify release and network before use."]}]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"color-scheme","content":"dark light"}]]
+21:I[49310,["$2"],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Autheo MCP server · AUTHEO Docs"}],["$","meta","1",{"name":"description","content":"Evidence-led AUTHEO developer documentation: chain references and clearly qualified ecosystem design guides."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L21","4",{}]]
