@@ -1,6 +1,6 @@
 # Autheo MCP server
 
-[autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) is a [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (49 tools); seven opt-in tools can change DevHub, 56 tools in all. The tool list is in the generated [MCP tool reference](./tools.md).
+[autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) is a [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (52 tools); ten opt-in tools can change DevHub, 62 tools in all. The tool list is in the generated [MCP tool reference](./tools.md).
 
 ::: warning Prototype, not a live-service guarantee
 The repository README states that the implementation was verified with local contract fixtures and real MCP stdio sessions, "not proof of access to a live Autheo installation". Every tool only calls the endpoints you configure. Nothing is enabled automatically.
@@ -24,7 +24,7 @@ It exposes **no** private keys, wallet custody, payments, approval overrides, ma
 
 ## Opt-in DevHub change tools
 
-Set `AUTHEO_ENABLE_WRITES=1` to register seven tools that change DevHub: `autheo_devhub_deploy_git`, `autheo_devhub_redeploy_project`, `autheo_devhub_promote_deployment` (also rolls back), `autheo_devhub_set_env_var`, `autheo_devhub_delete_env_var`, `autheo_devhub_attach_domain` and `autheo_devhub_delete_project`.
+Set `AUTHEO_ENABLE_WRITES=1` to register ten tools that change DevHub: `autheo_devhub_deploy_git`, `autheo_devhub_redeploy_project`, `autheo_devhub_promote_deployment` (also rolls back), `autheo_devhub_set_env_var`, `autheo_devhub_delete_env_var`, `autheo_devhub_attach_domain` and `autheo_devhub_delete_project`, plus three for databases: `autheo_devhub_create_database` (postgres, redis, blob, queue, vector, pubsub, realtime, sqlite or supabase), `autheo_devhub_delete_database` and `autheo_devhub_rotate_database_credentials`. Reading databases (`autheo_devhub_list_databases`, `autheo_devhub_get_database`, `autheo_devhub_database_health`) is read-only and never returns secrets.
 
 Every one is a **preview** until you call it again with `confirm=true`. The preview shows the exact request and hides secret values. Deleting a project is permanent and also needs `confirm_name` equal to the project name. A deploy with no project name gets a readable one derived from the repository (for example `calm-heron-3fa9`), the same in the preview and the confirmed call and skipping names already in your account; the preview says if a name you gave already exists. If a name is taken a short suffix is added and the deploy retried. `wait=true` waits for the build and returns its state and url. `autheo_devhub_check_project_name` tells you whether a name is free, and `autheo_devhub_get_project` answers not-found for a project that does not exist. If the hosted redeploy route answers 404, pass the project's `build_id` and the tool deploys that repository again with `redeploy=true`.
 
@@ -56,7 +56,7 @@ All configuration comes from the **process environment**. `.env.example` documen
 | `AUTHEO_HIVE_JWT` / `AUTHEO_HIVE_API_KEY` | DevHub bearer identity; the JWT wins if both are set |
 | `AUTHEO_HIVE_TEAM` | DevHub team; default `personal`; never forwarded to the Marketplace |
 | `AUTHEO_DEVHUB_PROJECTS` | Comma-separated project names for discovery when the hosted API refuses to list deployments for an API key |
-| `AUTHEO_ENABLE_WRITES` | Set to `1` to register the seven DevHub change tools; off by default |
+| `AUTHEO_ENABLE_WRITES` | Set to `1` to register the ten DevHub change tools; off by default |
 | `AUTHEO_MARKETPLACE_API_URL` | Marketplace application origin; unset by default |
 | `AUTHEO_MARKETPLACE_BEARER_TOKEN` | A valid Clerk Marketplace session for buyer/provider reads (expires; refresh through the deployment's sign-in flow) |
 | `AUTHEO_MARKETPLACE_URL` | Private DevHub bridge origin (not the public Marketplace) |

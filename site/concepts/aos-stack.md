@@ -33,7 +33,7 @@ The autheo-stack narrative describes the platform side:
 - **Layer 0 / DevHub** hosts workloads ([DevHub](../devhub/index.md)).
 - **Marketplace** provider orchestration supplies DevHub hosting capacity priced in THEO.
 - A distinct, **proposed Layer 1** handles verification and settlement on the Autheo chain (Cosmos SDK / CometBFT with EVM).
-- **Autheo MCP** gives agents agent-facing tools over DevHub, Marketplace and the chain: read-only by default, with seven opt-in DevHub change tools that preview before they act.
+- **Autheo MCP** gives agents agent-facing tools over DevHub, Marketplace and the chain: read-only by default, with ten opt-in DevHub change tools that preview before they act.
 - The **Autheo Agent Environment** gives agents identities, delegated authority and signed receipts ([Identity and agent trust](./agent-trust.md)).
 
 An agent task in this model flows: request → JARVIS kernel → policy check (Autheo Agent Environment, signed receipt) → tool call (MCP) → DevHub or Marketplace → result with receipt.

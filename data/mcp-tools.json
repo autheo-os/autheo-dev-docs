@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/autheo-os/autheo-MCP",
-    "commit": "a30d73193b2d340e0ac58ad5e3bf722f311f51c6",
-    "committed": "2026-12-06T07:27:03-07:00",
+    "commit": "452b96710da613e96aa23ce85d096b89294de631",
+    "committed": "2026-12-06T07:49:48-07:00",
     "version": "0.3.0a1",
     "method": "FastMCP tools/list and resources/list introspection of autheo_mcp.server"
   },
   "counts": {
-    "tools": 56,
+    "tools": 62,
     "resources": 5
   },
   "tools": [
@@ -315,6 +315,123 @@
       }
     },
     {
+      "name": "autheo_devhub_create_database",
+      "description": "Provision a database (postgres, redis, blob, queue, vector, pubsub, realtime, sqlite or supabase) for a project. Creating is idempotent per project, name and kind. With wait=true the confirmed call waits up to 90 seconds for it to become ready. The connection string is injected into the project's environment by DevHub and is never returned here. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "project": {
+            "title": "Project",
+            "type": "string"
+          },
+          "kind": {
+            "default": "postgres",
+            "title": "Kind",
+            "type": "string"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Region"
+          },
+          "wait": {
+            "default": true,
+            "title": "Wait",
+            "type": "boolean"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "name",
+          "project"
+        ],
+        "title": "autheo_devhub_create_databaseArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_database_health",
+      "description": "Check a database's health by id or name: healthy only when status is ready and mode is live, with the problems found and engine metrics when this DevHub serves them.",
+      "inputSchema": {
+        "properties": {
+          "database": {
+            "title": "Database",
+            "type": "string"
+          }
+        },
+        "required": [
+          "database"
+        ],
+        "title": "autheo_devhub_database_healthArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_delete_database",
+      "description": "Permanently delete a database and its data, by id or name. This cannot be undone. Previews unless confirm=true, and confirm=true also needs confirm_name to equal the database's name exactly.",
+      "inputSchema": {
+        "properties": {
+          "database": {
+            "title": "Database",
+            "type": "string"
+          },
+          "confirm_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Confirm Name"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "database"
+        ],
+        "title": "autheo_devhub_delete_databaseArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_delete_env_var",
       "description": "Remove an environment variable from a project. Previews unless confirm=true.",
       "inputSchema": {
@@ -530,6 +647,28 @@
       }
     },
     {
+      "name": "autheo_devhub_get_database",
+      "description": "Read one database by id or name: kind, project, status, region, replicas and connection facts. Credentials are never returned.",
+      "inputSchema": {
+        "properties": {
+          "database": {
+            "title": "Database",
+            "type": "string"
+          }
+        },
+        "required": [
+          "database"
+        ],
+        "title": "autheo_devhub_get_databaseArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_get_deployment",
       "description": "Find a deployment in the team-scoped /deployments response.",
       "inputSchema": {
@@ -638,6 +777,45 @@
       }
     },
     {
+      "name": "autheo_devhub_list_databases",
+      "description": "List the account's databases (postgres, redis, blob, queue, vector, pubsub, realtime, sqlite, supabase), optionally for one project or kind. Secrets are never returned: only host, port, database and user, plus the names of the env vars an app receives.",
+      "inputSchema": {
+        "properties": {
+          "project": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Project"
+          },
+          "kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Kind"
+          }
+        },
+        "title": "autheo_devhub_list_databasesArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_list_deployments",
       "description": "Read deployments visible to the configured DevHub team.",
       "inputSchema": {
@@ -737,7 +915,7 @@
     },
     {
       "name": "autheo_devhub_redeploy_project",
-      "description": "Rebuild a project's latest source with its current settings. If DevHub answers 404 (no deployment to redeploy, seen on the hosted DevHub), pass build_id of an earlier build of this project and the repository is deployed again with redeploy=true. Previews unless confirm=true.",
+      "description": "Rebuild a project's latest source with its current settings. If DevHub answers 404 (seen on the hosted DevHub), the repository remembered from an earlier deploy through this MCP (or the one behind build_id) is deployed again with redeploy=true. Previews unless confirm=true.",
       "inputSchema": {
         "properties": {
           "project": {
@@ -796,6 +974,34 @@
         "readOnlyHint": false,
         "destructiveHint": false,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "autheo_devhub_rotate_database_credentials",
+      "description": "Rotate a database's credentials, by id or name. Running apps keep the old values until they are redeployed. New values are never returned. Previews unless confirm=true.",
+      "inputSchema": {
+        "properties": {
+          "database": {
+            "title": "Database",
+            "type": "string"
+          },
+          "confirm": {
+            "default": false,
+            "title": "Confirm",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "database"
+        ],
+        "title": "autheo_devhub_rotate_database_credentialsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },

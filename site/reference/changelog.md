@@ -15,6 +15,7 @@ Changes to this documentation site. Product release notes live in each product r
 ## 2026-10-12
 
 - **Naming:** DevHub pages use Autheo DevHub / dev.autheo.com throughout and cite autheo-os/L0_devhub_deploy (now synced to `29abc9f`).
+- **Updated 6 December 2026: MCP server.** 62 tools: database tools for DevHub (list, get, health, create, delete and rotate credentials for Postgres, Redis and the other kinds), a deployment listing that works with API keys, and a redeploy that no longer needs a build id for projects deployed through the MCP. Secrets are never returned.
 - **Updated 5 December 2026: MCP server.** 56 tools: new DevHub read tools (logs, domains, functions, wait for build, health view, project name check) and seven opt-in write tools, with a dev profile for the hosted DevHub. See the [tool reference](../mcp/tools.md).
 - **New: MCP server section.** Install, configuration and client setup for [Autheo MCP](../mcp/index.md), plus a [tool reference](../mcp/tools.md) generated from autheo-MCP `6634165` (44 tools, 5 resources).
 - **New: DevHub (Layer 0) section.** [Overview](../devhub/index.md) with dated live-status probes of dev.autheo.com, authentication, CLI and API deploy flow, and an [API and CLI reference](../devhub/api.md) generated from L0_devhub_deploy `29abc9f` (34 endpoints, 14 `shadw` commands).
