@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/autheo-os/autheo-MCP",
-    "commit": "483d74e9c6ab58ac3d1cce252c8e8edc7add65d7",
-    "committed": "2026-12-05T14:03:07-07:00",
+    "commit": "a30d73193b2d340e0ac58ad5e3bf722f311f51c6",
+    "committed": "2026-12-06T07:27:03-07:00",
     "version": "0.3.0a1",
     "method": "FastMCP tools/list and resources/list introspection of autheo_mcp.server"
   },
   "counts": {
-    "tools": 55,
+    "tools": 56,
     "resources": 5
   },
   "tools": [
@@ -293,6 +293,28 @@
       }
     },
     {
+      "name": "autheo_devhub_check_project_name",
+      "description": "Check whether a DevHub project name is valid and unused in this account, with suggestions when it is not. Names are global across DevHub, so a name that is free here can still be taken by someone else.",
+      "inputSchema": {
+        "properties": {
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "title": "autheo_devhub_check_project_nameArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
       "name": "autheo_devhub_delete_env_var",
       "description": "Remove an environment variable from a project. Previews unless confirm=true.",
       "inputSchema": {
@@ -367,7 +389,7 @@
     },
     {
       "name": "autheo_devhub_deploy_git",
-      "description": "Clone, build and deploy a public https Git repository to DevHub. Returns a build id; follow it with autheo_devhub_get_build and autheo_devhub_get_build_logs. Leave project empty for a random name (e.g. calm-heron-3fa9); if a name is taken a short suffix is added and the deploy retried. Previews unless confirm=true. target is production or preview; omit it to classify by branch.",
+      "description": "Clone, build and deploy a public https Git repository to DevHub. Leave project empty for a readable name derived from the repository (the same name in the preview and the confirmed call, skipping names already in your account); if a name is taken a short suffix is added and the deploy retried. The preview says whether the name already exists. With wait=true the confirmed call waits (up to 4 minutes) for the build and returns its state and url. Previews unless confirm=true. target is production or preview; omit it to classify by branch.",
       "inputSchema": {
         "properties": {
           "repo_url": {
@@ -433,6 +455,11 @@
             ],
             "default": null,
             "title": "Use Cache"
+          },
+          "wait": {
+            "default": false,
+            "title": "Wait",
+            "type": "boolean"
           },
           "confirm": {
             "default": false,

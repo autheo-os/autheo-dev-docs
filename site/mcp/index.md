@@ -1,6 +1,6 @@
 # Autheo MCP server
 
-[autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) is a [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (48 tools); seven opt-in tools can change DevHub, 55 tools in all. The tool list is in the generated [MCP tool reference](./tools.md).
+[autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) is a [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (49 tools); seven opt-in tools can change DevHub, 56 tools in all. The tool list is in the generated [MCP tool reference](./tools.md).
 
 ::: warning Prototype, not a live-service guarantee
 The repository README states that the implementation was verified with local contract fixtures and real MCP stdio sessions, "not proof of access to a live Autheo installation". Every tool only calls the endpoints you configure. Nothing is enabled automatically.
@@ -26,7 +26,7 @@ It exposes **no** private keys, wallet custody, payments, approval overrides, ma
 
 Set `AUTHEO_ENABLE_WRITES=1` to register seven tools that change DevHub: `autheo_devhub_deploy_git`, `autheo_devhub_redeploy_project`, `autheo_devhub_promote_deployment` (also rolls back), `autheo_devhub_set_env_var`, `autheo_devhub_delete_env_var`, `autheo_devhub_attach_domain` and `autheo_devhub_delete_project`.
 
-Every one is a **preview** until you call it again with `confirm=true`. The preview shows the exact request and hides secret values. Deleting a project is permanent and also needs `confirm_name` equal to the project name. A deploy with no project name picks a random one (for example `calm-heron-3fa9`); if a name is taken a short suffix is added and the deploy retried. If the hosted redeploy route answers 404, pass the project's `build_id` and the tool deploys that repository again with `redeploy=true`.
+Every one is a **preview** until you call it again with `confirm=true`. The preview shows the exact request and hides secret values. Deleting a project is permanent and also needs `confirm_name` equal to the project name. A deploy with no project name gets a readable one derived from the repository (for example `calm-heron-3fa9`), the same in the preview and the confirmed call and skipping names already in your account; the preview says if a name you gave already exists. If a name is taken a short suffix is added and the deploy retried. `wait=true` waits for the build and returns its state and url. `autheo_devhub_check_project_name` tells you whether a name is free, and `autheo_devhub_get_project` answers not-found for a project that does not exist. If the hosted redeploy route answers 404, pass the project's `build_id` and the tool deploys that repository again with `redeploy=true`.
 
 On 5 December 2026 deploy, redeploy, name retry and delete were exercised against the hosted DevHub at couchflare.com.
 

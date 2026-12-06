@@ -147,7 +147,7 @@
     {
       "file": "mcp/index.md",
       "sourceSha256": null,
-      "publishedSha256": "8cacf9f4a447216a4785acb3b796c92f3ae9796442918448b8722cbf5cf85626",
+      "publishedSha256": "cfaa40689b09eafaa41e9da067442bcde6f40408470b03f12ac78cb1728c6b77",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -158,7 +158,7 @@
     {
       "file": "mcp/tools.md",
       "sourceSha256": null,
-      "publishedSha256": "c6bb322b6ef2e84096df636e77dec7250994a3b87ae6aa8e5ee96c5378539a24",
+      "publishedSha256": "35e3446a5a40188df015bd67834227c8f0de2ae091622e6a20da3b54dd550876",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -218,7 +218,7 @@
     {
       "file": "reference/faq.md",
       "sourceSha256": null,
-      "publishedSha256": "fcbdf60e2595d58f3170335babba048636fad795d4aeb94153bfef6cb3ae822b",
+      "publishedSha256": "09542ddb873dd95e4fbdb8a7902022f945353f12d3a0206cc6d06f313de656e8",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -228,7 +228,7 @@
     {
       "file": "reference/changelog.md",
       "sourceSha256": null,
-      "publishedSha256": "e32b529ba03ec320ac11376aa025f64520a97f3d6d0afc6a6d8e66ab5e601016",
+      "publishedSha256": "11ba9173129f90b5a7b7065963ade3aa88ad5c6f7afd0929d990ce40b30baa5e",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -238,7 +238,7 @@
     {
       "file": "reference/live-status.md",
       "sourceSha256": null,
-      "publishedSha256": "daf885aa92211a85d3113c60363d618d85dac470426141e5a2003842f7f8c950",
+      "publishedSha256": "156d9e622c47144b3acb961d63578fd0666c2811aacf4fcdd3177a817acf1690",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -373,7 +373,7 @@
     {
       "file": "platform/roadmap.md",
       "sourceSha256": null,
-      "publishedSha256": "853c4d6afed01f1a36230d2260f5fce34d28f47cd04a53e30842e6301e1432f9",
+      "publishedSha256": "ab1fb60fc8a4259352e69f2d45f647cd61e6cb0af46a043e434f41fd577c2988",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [

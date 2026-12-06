@@ -38,7 +38,7 @@ See [L1 testnet and mainnet](../platform/l1-networks.md).
 | --- | --- |
 | [autheo.com](https://www.autheo.com) | 308 → www.autheo.com |
 | [autheo-stack.shadw.app](https://autheo-stack.shadw.app) | 200: architecture narrative |
-| [autheo-mcp-site.shadw.app](https://autheo-mcp-site.shadw.app) | MCP site, rebuilt 2026-12-05 as a static Next.js export listing 55 tools; the 2026-10-12 check of its earlier Vercel address returned 200 and showed v0.2 (39 tools) |
+| [autheo-mcp-site.shadw.app](https://autheo-mcp-site.shadw.app) | MCP site, rebuilt 2026-12-05 as a static Next.js export listing 56 tools; the 2026-10-12 check of its earlier Vercel address returned 200 and showed v0.2 (39 tools) |
 | [This documentation](https://autheo-dev-docs.shadw.app/) | Static Next.js export; the 2026-10-12 check of its earlier GitHub Pages address returned 200 |
 
 ## Not checked
