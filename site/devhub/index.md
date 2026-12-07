@@ -45,6 +45,22 @@ So today you use DevHub through the signed-in dashboard, or through the API/CLI 
 
 Every API request carries `Authorization: Bearer <key>`, which scopes it to your team. Create keys under **Settings → API keys** in the dashboard, or with `POST /v1/apikeys` once you hold a key. Dashboard sign-in uses Clerk.
 
+## The dashboard
+
+Screenshots of the hosted DevHub at [couchflare.com](https://couchflare.com), captured 7 December 2026.
+
+![The Autheo Team workspace on DevHub: projects with their preview addresses, usage and recent previews.](../assets/devhub-projects.png)
+
+The projects page lists every project deployed from a GitHub repository, with its production address, recent previews and usage.
+
+![Team settings: API keys, webhooks, notifications and the node the team runs on.](../assets/devhub-team-settings.png)
+
+Team settings is where you create the API key an agent or the MCP server uses (see [Authentication](#authentication)).
+
+![Enterprise settings: SAML single sign-on, SCIM directory sync, audit-log streaming and IP blocking.](../assets/devhub-enterprise.png)
+
+Enterprise settings hold SAML, SCIM, audit-log streaming and IP blocking.
+
 ## Deploy with the CLI
 
 The DevHub CLI is built from `crates/shadw-cli`; the binary is `shadw`.

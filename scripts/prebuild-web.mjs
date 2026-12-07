@@ -12,5 +12,6 @@ fs.writeFileSync(out, JSON.stringify({groups: manifest.groups.map(g => ({title: 
 fs.mkdirSync('web/public/assets', {recursive: true});
 fs.writeFileSync('web/public/search-index.json', JSON.stringify(rendered.map(p => ({title: p.title, path: p.route, text: p.text}))));
 fs.copyFileSync('web/assets-src/platform-map.svg', 'web/public/assets/platform-map.svg');
+for (const f of fs.readdirSync('web/assets-src')) if (f.endsWith('.png')) fs.copyFileSync('web/assets-src/' + f, 'web/public/assets/' + f);
 fs.copyFileSync('web/assets-src/favicon.svg', 'web/public/favicon.svg');
 console.log('Prepared ' + rendered.length + ' pages for the Next.js build.');
