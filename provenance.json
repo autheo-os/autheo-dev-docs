@@ -147,7 +147,7 @@
     {
       "file": "mcp/index.md",
       "sourceSha256": null,
-      "publishedSha256": "cfaa40689b09eafaa41e9da067442bcde6f40408470b03f12ac78cb1728c6b77",
+      "publishedSha256": "812e5c2a1b8626afcca583bd595d9f6c077fc308e647a178f8b1d319264e0ca8",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -158,7 +158,7 @@
     {
       "file": "mcp/tools.md",
       "sourceSha256": null,
-      "publishedSha256": "35e3446a5a40188df015bd67834227c8f0de2ae091622e6a20da3b54dd550876",
+      "publishedSha256": "13c203db05ea64cf371a202112f2bce50ac9aa0f0b5be705d9468efb88b8320a",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "696389775c33900cb56607363620d7308b1e44ba04be7ec47c1351bccf116390",
+      "publishedSha256": "f0a48059296a95e759db990daad27441a686517f9c74caeedf21d6464463c052",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -205,7 +205,7 @@
     {
       "file": "concepts/aos-stack.md",
       "sourceSha256": null,
-      "publishedSha256": "5142c76d9402830e01d589197bc3fd4ddff5c5cbbed3be4538ed5d5358023e40",
+      "publishedSha256": "e662893366e9bf4ac2d7e6787336e2152156174f3f78fc308e7d96c053c583ef",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -218,7 +218,7 @@
     {
       "file": "reference/faq.md",
       "sourceSha256": null,
-      "publishedSha256": "09542ddb873dd95e4fbdb8a7902022f945353f12d3a0206cc6d06f313de656e8",
+      "publishedSha256": "02ac98ffbbfcda8000dcb913be473f0b0d3e76ecff4d31a459efbc482cae34eb",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -228,7 +228,7 @@
     {
       "file": "reference/changelog.md",
       "sourceSha256": null,
-      "publishedSha256": "11ba9173129f90b5a7b7065963ade3aa88ad5c6f7afd0929d990ce40b30baa5e",
+      "publishedSha256": "c6ebb475e77471d9fc1250999ee6f8dc3972d2274842f440db8cc164747b8dd7",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -238,7 +238,7 @@
     {
       "file": "reference/live-status.md",
       "sourceSha256": null,
-      "publishedSha256": "156d9e622c47144b3acb961d63578fd0666c2811aacf4fcdd3177a817acf1690",
+      "publishedSha256": "ac9ebfe4cf47e1741bddb18def1a631a1d1e507d9c28834a1197a97f979d77f7",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -373,7 +373,7 @@
     {
       "file": "platform/roadmap.md",
       "sourceSha256": null,
-      "publishedSha256": "ab1fb60fc8a4259352e69f2d45f647cd61e6cb0af46a043e434f41fd577c2988",
+      "publishedSha256": "5cfb6cd6413e10e86a9e226f10298f36710f0ca95bcd4d20da427e18fc843543",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -415,6 +415,60 @@
         "https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/dns_geo.rs",
         "https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-crsql/Cargo.toml",
         "https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-zkauth/Cargo.toml"
+      ]
+    },
+    {
+      "file": "how-to/index.md",
+      "sourceSha256": null,
+      "publishedSha256": "dfc7fd40eb1525b219532ae546560663b7a18bd1cff9436e7bf1e7985cfbb525",
+      "adaptation": null,
+      "added": "2026-12-10",
+      "sources": [
+        "site/devhub/index.md"
+      ]
+    },
+    {
+      "file": "how-to/create-an-api-key.md",
+      "sourceSha256": null,
+      "publishedSha256": "163733cab898a525fa1e17996630d55e5e8c04a6b2434d57bf8388cb4252c914",
+      "adaptation": null,
+      "added": "2026-12-10",
+      "sources": [
+        "site/devhub/api.md (Tokens and API keys)",
+        "dashboard screenshot captured 2026-12-07"
+      ]
+    },
+    {
+      "file": "how-to/deploy-a-project.md",
+      "sourceSha256": null,
+      "publishedSha256": "1f0256877b7fb7510efabf1fcf50e42a99d3cacf32cfc8a04e75d81859d19313",
+      "adaptation": null,
+      "added": "2026-12-10",
+      "sources": [
+        "site/devhub/api.md (Deployments, Projects)",
+        "dashboard screenshot captured 2026-12-07"
+      ]
+    },
+    {
+      "file": "how-to/connect-a-custom-domain.md",
+      "sourceSha256": null,
+      "publishedSha256": "e9ad257512a92e45f826585373e788c9ce023f3b4c3c026f10ae0ca9fb7173ad",
+      "adaptation": null,
+      "added": "2026-12-10",
+      "sources": [
+        "site/devhub/api.md (Domains, DNS)",
+        "dashboard screenshot captured 2026-12-10"
+      ]
+    },
+    {
+      "file": "how-to/read-the-constellation.md",
+      "sourceSha256": null,
+      "publishedSha256": "41c2372493e34b8438e079c040a4edff753db616347fe6868eb5616a9bce82ff",
+      "adaptation": null,
+      "added": "2026-12-10",
+      "sources": [
+        "dashboard Constellation page captured 2026-12-10",
+        "site/guides/node-operator.md"
       ]
     }
   ]

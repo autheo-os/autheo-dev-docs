@@ -33,6 +33,31 @@
       ]
     },
     {
+      "title": "How-to guides",
+      "pages": [
+        {
+          "file": "how-to/index.md",
+          "title": "How-to guides"
+        },
+        {
+          "file": "how-to/create-an-api-key.md",
+          "title": "Create an API key"
+        },
+        {
+          "file": "how-to/deploy-a-project.md",
+          "title": "Deploy a project"
+        },
+        {
+          "file": "how-to/connect-a-custom-domain.md",
+          "title": "Connect a custom domain"
+        },
+        {
+          "file": "how-to/read-the-constellation.md",
+          "title": "Read the Constellation mesh"
+        }
+      ]
+    },
+    {
       "title": "1 · Build: DevHub",
       "pages": [
         {

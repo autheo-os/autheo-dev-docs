@@ -2,6 +2,10 @@
 
 Changes to this documentation site. Product release notes live in each product repository.
 
+## 2026-12-10
+
+- **New: [How-to guides](../how-to/index.md).** Task guides with DevHub dashboard screenshots: create an API key, deploy a project, connect a custom domain and read the Constellation mesh.
+
 ## 2026-10-12 (layered stack)
 
 - **Restructured around the layered stack:** the Autheo L1 underlies everything; the marketplace sells Layer 0 capacity; DevHub deploys to the L0 mesh; the app ecosystem sits on top. New diagram, new pages [The Autheo stack](../platform/stack.md) (layers plus one deployment from push to settlement) and [Layer 0 mesh](../platform/l0-mesh.md) (network, compute, data, identity fabrics from L0_devhub_deploy `29abc9f`).

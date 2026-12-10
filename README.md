@@ -4,7 +4,7 @@
 
 The link opens the **rendered documentation website**. [This GitHub repository](https://github.com/autheo-os/autheo-dev-docs) holds its source and tools.
 
-The 44 documents are Markdown in `site/`. A Next.js app in `web/` renders them to a static export that is committed in `dist/`, which is what Shadw and Vercel serve with no build step on the host. Search runs in your browser. GitHub Actions workflows are turned off.
+The 49 documents are Markdown in `site/`. A Next.js app in `web/` renders them to a static export that is committed in `dist/`, which is what Shadw and Vercel serve with no build step on the host. Search runs in your browser. GitHub Actions workflows are turned off.
 
 - [Documentation home](https://autheo-dev-docs.shadw.app/)
 - [API reference](https://autheo-dev-docs.shadw.app/reference/api.html)
