@@ -4,7 +4,13 @@ DevHub clones a Git repository, builds it and serves it at a preview address. Pu
 
 **You need:** an [API key](./create-an-api-key.md) (for the CLI or API) or a signed-in dashboard, and a Git repository URL DevHub can clone.
 
-## Start a deployment
+## In the dashboard
+
+Open **New project**, paste the repository URL and press **Deploy**.
+
+![The New project screen: one box for a Git repository URL or container image, and a Deploy button.](../assets/devhub-new-project.png)
+
+## Start a deployment from the CLI or API
 
 With the CLI:
 

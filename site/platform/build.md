@@ -1,17 +1,64 @@
 # Build with DevHub (surface 1)
 
-**DevHub** is Autheo Labs' complete developer toolkit and the first go-to-market surface. It is live at [dev.autheo.com](https://dev.autheo.com) and its source is [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) (reviewed at commit `29abc9f`). DevHub is the developer surface: it builds your code and **deploys it to the [Layer 0 mesh](./l0-mesh.md)**, which runs on capacity settled in THEO on the [Autheo L1](./l1-networks.md) (see [The Autheo stack](./stack.md)). The vision groups DevHub into four parts; this page documents each one with its real status.
+**DevHub** at [dev.autheo.com](https://dev.autheo.com) takes a Git repository and turns it into a running site with its own address. You sign in, point it at a repository, and a minute later it is live. Behind the scenes it builds your code and deploys it to the [Layer 0 mesh](./l0-mesh.md), which runs on capacity settled in THEO on the [Autheo L1](./l1-networks.md) (see [The Autheo stack](./stack.md)).
 
-| Layer | What you get | Status (2026-10-12) |
+This page starts with the quickest way to get something live. SDKs, workflows and agents come after.
+
+## Deploy in three steps
+
+**1. Sign in.** Go to [dev.autheo.com](https://dev.autheo.com) and sign in with a wallet, GitHub, Google or email. Your projects live in a team.
+
+**2. Paste a repository and press Deploy.** Open **New project**. Paste a Git repository URL (or a container image) and press **Deploy**. DevHub creates the project, builds it and deploys it. No repository? Upload a `.zip` instead.
+
+![The New project screen: one box for a Git repository URL or container image, a Deploy button, and starters for smart contracts and game servers.](../assets/devhub-new-project.png)
+
+**3. Open your site.** When the build is `ready`, the project shows up on the **Projects** page with its address. Apps are served at `https://<project>.couchflare.app`.
+
+![The Autheo Team workspace on DevHub: projects with their addresses, usage and recent previews.](../assets/devhub-projects.png)
+
+Prefer a terminal or an AI agent? Create an API key under **Settings** and deploy with the CLI, the API or the [MCP server](../mcp/index.md). The same deploy is one command:
+
+```bash
+curl -s -X POST https://dev.autheo.com/cloud/v1/git/deploy   -H "Authorization: Bearer $AUTHEO_KEY" -H "Content-Type: application/json"   -d '{"repo_url":"https://github.com/<owner>/<repo>.git","project":"my-site"}'
+```
+
+[Deploy a project](../how-to/deploy-a-project.md) has the full steps, including rollback and environment variables. [Create an API key](../how-to/create-an-api-key.md) shows where keys live:
+
+![Team settings: API keys, webhooks, notifications and the node the team runs on.](../assets/devhub-team-settings.png)
+
+::: warning Which address is yours?
+Your app answers on `https://<project>.couchflare.app`. The dashboard host `couchflare.com` is not an app address, and the `*.apps.autheo.com` alias a build may report is not where the app answers.
+:::
+
+## Then make it yours
+
+| I want to… | Guide |
+| --- | --- |
+| Serve the project from my own domain | [Connect a custom domain](../how-to/connect-a-custom-domain.md) |
+| See the nodes and regions behind my projects | [Read the Constellation mesh](../how-to/read-the-constellation.md) |
+| Deploy from an AI agent instead of a terminal | [Autheo MCP server](../mcp/index.md) |
+| Look up every endpoint and command | [DevHub API and CLI reference](../devhub/api.md) |
+
+![Set up a custom domain: type the domain, pick the project, and DevHub walks you through the DNS changes.](../assets/devhub-domains.png)
+
+Team and enterprise controls (SAML single sign-on, SCIM, audit-log streaming, IP blocking) live in settings:
+
+![Enterprise settings: SAML single sign-on, SCIM directory sync, audit-log streaming and IP blocking.](../assets/devhub-enterprise.png)
+
+## What else DevHub includes
+
+DevHub is Autheo Labs' complete developer toolkit. Its source is [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) (reviewed at commit `29abc9f`). It has four parts; the deploy flow above is part 1. The rest of this page covers each, with its status.
+
+| Layer | What you get | Status |
 | --- | --- | --- |
-| [1. IDE toolkit](#_1-ide-toolkit) | Dashboard, Git deploys, previews, rollback, domains, secrets, logs, CLI, local node | **Live** dashboard behind sign-in; CLI and local node **source-backed** |
+| [1. IDE toolkit](#_1-ide-toolkit) | Dashboard, Git deploys, previews, rollback, domains, secrets, logs, CLI, local node | **Live**: dashboard, Git deploys and project addresses (deploy checked 10 December 2026); CLI and local node **source-backed** |
 | [2. Full-stack SDKs](#_2-full-stack-sdks) | REST API, SDK-compatible client, agent-trust SDKs, MCP | REST API **live**; SDKs **source-backed**; first-party typed Autheo SDKs **planned** |
 | [3. Workflow / DAG tool](#_3-workflow-dag-tool) | Durable multi-step workflows with a run graph, cron, queues | **Source-backed**; console at `/workflows` behind sign-in |
 | [4. Agentic OS](#_4-agentic-os) | Agent runtime stack, MCP tools, identities, delegated authority, receipts | Pieces **source-backed**; end-to-end agent path **planned** |
 
 ## 1. IDE toolkit
 
-The DevHub dashboard is the developer's home. Public pages describe it; the dashboard itself redirects to sign-in (probed 2026-10-12).
+The DevHub dashboard is the developer's home. It requires sign-in.
 
 **What it covers** (from the dashboard route tree under [`ui/app/`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/app) and the public [features page](https://dev.autheo.com/features)):
 
@@ -28,8 +75,8 @@ The DevHub dashboard is the developer's home. Public pages describe it; the dash
 - `@shadw/node` boots a real single `hive-cloud` node locally with `npx`, the same server binary fleet nodes run, in mock mode for development.
 - Operator CLIs `hivectl` and `fluidctl` exist in the same repository.
 
-::: warning Naming
-The live getting-started page names `api.autheo.dev`, which did not resolve on 2026-10-12; use the host shown in your dashboard's API reference.
+::: warning Which API host?
+Use the host shown in your dashboard's API reference, or `https://dev.autheo.com/cloud` as in the examples above. `api.autheo.dev`, named on an older getting-started page, did not resolve when checked.
 :::
 
 ## 2. Full-stack SDKs

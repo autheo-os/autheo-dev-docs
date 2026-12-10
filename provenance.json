@@ -9,13 +9,13 @@
     {
       "file": "index.md",
       "sourceSha256": "f02924aefa5105fe46df898b2b038dd253044fcde8ea679bc867f239a5868cfc",
-      "publishedSha256": "b6a1473dea9c6456bbccdbe9bdabaef96c8fc1cac38cf321871dcdc24d14451d",
+      "publishedSha256": "118b217f779d31ea3d1e0d8ea521ad729c84ff3779a68c5acc07ae687aae9a01",
       "adaptation": "2026-10-12: added a 'Start with the platform map' section linking the three Autheo surfaces (DevHub, app ecosystem, compute/storage marketplace) and THEO/L1 pages. Existing text unchanged."
     },
     {
       "file": "getting-started/index.md",
       "sourceSha256": "9a8da476636d794c79dfbd6fb4a6476b6ab098bd8a3fc06cca68de2b0a9b914a",
-      "publishedSha256": "570172a4ae887dc2f903b45673788eaeb339750a787254695df754c1d3108fd3",
+      "publishedSha256": "32a8e4cd75d4c668f2576bb16cc0eb7626cc81975da5f81173de21b0268a9741",
       "adaptation": "2026-10-12: added a pointer to the platform map and journeys, and two rows (DevHub deploy, testnet THEO testing) to the next-guide table. Existing guidance unchanged."
     },
     {
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "bf96d2e2d8f75a6c5412d058ac593a51cc2e2dde6e5eaed81c1de68d26aa784a",
+      "publishedSha256": "286f0c9da3449ac62cf9626f44e4f9e4e83f95af51cf724f166be935c00935a2",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -272,7 +272,7 @@
     {
       "file": "platform/build.md",
       "sourceSha256": null,
-      "publishedSha256": "782848a6a9ef231ea1aff7d4965cb35941ca1e48141a8149c1eb948de84debd0",
+      "publishedSha256": "cb4f6192a9de2b8eb69f5131abdc4ff956c2929a2c53183fb18bb5db7f879d8b",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -441,7 +441,7 @@
     {
       "file": "how-to/deploy-a-project.md",
       "sourceSha256": null,
-      "publishedSha256": "87b0d9a93a429e05e1754fb36f1a777556c104ce400a91bbaef803f955095a3d",
+      "publishedSha256": "af1a8109a1d728f8a609711ce83a859579fcae887691713538f9cb351f340bfe",
       "adaptation": null,
       "added": "2026-12-10",
       "sources": [

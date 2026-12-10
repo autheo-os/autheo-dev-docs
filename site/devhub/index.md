@@ -28,7 +28,16 @@ Post-quantum key agreement, hardware attestation, veritas reputation and on-chai
 
 ## What is live today
 
-Checked anonymously on 2026-10-12:
+Checked on 10 December 2026, with a project deployed through the API:
+
+| Surface | Result |
+| --- | --- |
+| Deploy a Git repository (`POST /v1/git/deploy`) and read the build | Works; the build reached `ready` |
+| The deployed app at `https://<project>.couchflare.app` | Served (HTTP 200, valid certificate) |
+| `https://<project>.couchflare.com` | Returns the DevHub dashboard page for any name; it is not an app address |
+| `https://<project>.apps.autheo.com` (the alias a build reports) | Did not connect |
+
+Earlier check, anonymous, on 2026-10-12:
 
 | Surface | Result |
 | --- | --- |
@@ -37,7 +46,7 @@ Checked anonymously on 2026-10-12:
 | `/api`, `/api/market/theo` on dev.autheo.com | 404 |
 | `https://api.shadw.cloud/healthz` (API host) | Returned `ok` |
 | `https://dev.autheo.com/llms.txt` | Served |
-| `https://api.autheo.dev` (named on the live getting-started page) | Did not resolve (DNS) |
+| `https://api.autheo.dev` (named on an older getting-started page) | Did not resolve (DNS) |
 
 So today you use DevHub through the signed-in dashboard, or through the API/CLI with an API key created in the dashboard. See [Status](../reference/status.md) for the wider evidence matrix.
 

@@ -18,9 +18,9 @@ Do not infer an Ethereum JSON-RPC chain ID from a Cosmos chain-ID string. Do not
 
 | Goal | Next step | Required input |
 | --- | --- | --- |
+| **Put a site on the internet** | [Build with DevHub](../platform/build.md): sign in, deploy a Git repository, get an address | A GitHub repository and an account at dev.autheo.com |
 | Query or integrate with the chain | [Integration preparation](../guides/integration.md) | Operator-approved endpoint and API family |
 | Run a full node or validator | [Node preparation](../guides/node-operator.md) | Approved release and network configuration |
-| Deploy an app on Autheo DevHub | [Build with DevHub](../platform/build.md) | An account at dev.autheo.com |
 | Test THEO payments or contracts | [L1 testnet and mainnet](../platform/l1-networks.md) | A wallet configured for testnet chain 785 |
 | Understand L0, DevHub, Marketplace, Freddie | [Ecosystem concepts](../concepts/ecosystem.md) | Start with roles and flows; obtain release evidence before execution |
 | Fix a docs problem | [Troubleshooting](../troubleshooting/index.md) | Page URL and non-sensitive error details |
