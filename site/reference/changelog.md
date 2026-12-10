@@ -4,7 +4,8 @@ Changes to this documentation site. Product release notes live in each product r
 
 ## 2026-12-10
 
-- **Clarity pass and status update, all pages.** Plain-language rewrite of every guide and concept page; status wording now follows the owner statement of 4 December 2026 and the checks of 10 December 2026 (DevHub deploys, apps at `<project>.couchflare.app`, MCP 62 tools, Marketplace coming soon, testnet RPC silent). `api.autheo.dev` is documented as not resolving. Open questions are listed in the planning repository's reconciliation record.
+- **Clarity pass and status update, all pages.** Plain-language rewrite of every guide and concept page; status wording now follows the owner statement of 4 December 2026 and the checks of 10 December 2026 (DevHub deploys, apps at `<project>.couchflare.app`, MCP 62 tools, Marketplace coming soon). `api.autheo.dev` is documented as not resolving. Open questions are listed in the planning repository's reconciliation record.
+- **Owner decisions applied (10 December 2026).** The testnet is chain ID 21270 (`autheo_21270-1`, `rpc.testnet.autheo.com`, forked from mainnet); the retired 785 testnet is history only. Apps are served at `<project>.couchflare.app`. DevHub's main address is dev.autheo.com with couchflare.com as backup, and its status is "Testing, moving to full live". OpenEdge GitOps is in use today. The Layer 0 mesh is running; only the multi-provider marketplace mesh is planned, and Freddie stays design.
 - **New: [How-to guides](../how-to/index.md).** Task guides with DevHub dashboard screenshots: create an API key, deploy a project, connect a custom domain and read the Constellation mesh.
 
 ## 2026-10-12 (layered stack)

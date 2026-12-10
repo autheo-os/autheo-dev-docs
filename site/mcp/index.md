@@ -30,7 +30,7 @@ Every one is a **preview** until you call it again with `confirm=true`. The prev
 
 On 5 December 2026 deploy, redeploy, name retry and delete were exercised against the hosted DevHub at couchflare.com.
 
-Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com` is the dashboard and API host, not an app address. The `*.apps.autheo.com` alias that a build may report is not the address the app answers on. With `AUTHEO_PROFILE=dev` the deploy tools return and check the `couchflare.app` address.
+Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com` is the backup DevHub address, not an app address. With `AUTHEO_PROFILE=dev` the deploy tools return and check the `couchflare.app` address.
 
 ## Install
 

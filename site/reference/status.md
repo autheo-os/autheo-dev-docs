@@ -8,11 +8,11 @@ Status here means **what this documentation review established**, not the produc
 | EVM integration | Ethermint EVM imports, keeper and module wiring | Enabled endpoint methods and release compatibility |
 | Mainnet configuration | Official configuration artifacts | Current liveness and peer reachability |
 | AUTHEO module query contracts | Protobuf source mappings | Live gateway exposure, auth, quotas, response behavior |
-| Connectivity / L0 Mesh | Detailed peer, execution and node-lifecycle design | Release, supported runtime profiles, tested discovery/admission/recovery |
-| DevHub / OpenEdge | Project, build and GitOps handoff design | Released portal/integration, auth, schema, rollback workflow |
+| Connectivity / L0 Mesh | The Layer 0 mesh is running (DevHub's Constellation page shows 3 nodes in 2 regions over iroh QUIC); more nodes are being added. The open multi-provider mesh, where outside providers sell capacity through the Marketplace, is planned | Supported runtime profiles, tested discovery/admission/recovery |
+| DevHub / OpenEdge | Testing, moving to full live (two instances, testnet and mainnet, December 2026). OpenEdge GitOps is in use today and runs the live deployments | Released portal/integration, auth, schema, rollback workflow |
 | Marketplace | Offering, matching, evidence and settlement-intent design; the owner states it is coming soon (4 December 2026) | Contract state/authority, metering/disputes, released terms |
-| DevHub deploy API | Live-tested 10 December 2026: API key, `POST /v1/git/deploy`, build reached `ready`, app answered 200 at `couchflare.app` (see [What is live](./live-status.md)) | Repository build commands need an isolated build executor (`BUILD_ISOLATION_UNAVAILABLE` otherwise); `*.apps.autheo.com` aliases did not connect |
-| Freddie | Persistent workflow and delegation design | Runtime release, enforceable scopes/caps/revocation/recovery |
+| DevHub deploy API | Live-tested 10 December 2026: API key, `POST /v1/git/deploy`, build reached `ready`, app answered 200 at `couchflare.app` (see [What is live](./live-status.md)) | Rollback workflow and quotas |
+| Freddie | Status: Design. Persistent workflow and delegation design | Runtime release, enforceable scopes/caps/revocation/recovery |
 | Quantum-resilient transport | No AUTHEO deployment proof established in this review | Actual enabled algorithms, negotiation and key lifecycle |
 | Security, performance, SLA and compliance | No certification established by this review | Applicable independent assurance and approved claims |
 

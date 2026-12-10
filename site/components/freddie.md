@@ -2,7 +2,7 @@
 
 This page describes Freddie, a proposed agent that carries out operational jobs for you, and the authorization rules it needs before it can run unattended.
 
-**Design (not shipped).** Freddie is the proposed persistent agent harness (the software that runs an agent and gives it tools) for transactions, operations and upkeep. It would continue a multi-step job over time instead of answering a single prompt. No Freddie release or permission contract exists yet.
+**Status: Design.** Freddie is the proposed persistent agent harness (the software that runs an agent and gives it tools) for transactions, operations and upkeep. It would continue a multi-step job over time instead of answering a single prompt.
 
 ## Intended role
 
@@ -42,7 +42,7 @@ The planning leaves autonomy and spending policy unresolved. Before unattended u
 | Audit | Which request, approval, tool action and outcome can be reconstructed? |
 | Recovery | Which operations are safe to retry, and how are duplicate side effects prevented? |
 
-These are requirements, not implemented controls. Never give a wallet seed or an unrestricted signing key to an unverified harness.
+These are requirements, not implemented controls. Never give a wallet seed or an unrestricted signing key to an agent harness you have not vetted.
 
 ## Example: recover a service without exceeding authority
 

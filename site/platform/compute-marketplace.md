@@ -11,7 +11,7 @@ The Marketplace is **coming soon**. This page documents the integration that exi
 | Listings by resource type (`compute`, `storage`) linked from a DevHub project | **Source-backed** |
 | Placement policy v1: an order pins which nodes may run the workload | **Source-backed** |
 | Private DevHub ↔ Marketplace service routes (HMAC-signed) | **Source-backed** |
-| THEO settlement on Autheo testnet (MarketplaceAtomicFeeSplit V2) | **Source-backed**, enabled only by an explicit profile |
+| THEO settlement on Autheo testnet (chain ID 21270; MarketplaceAtomicFeeSplit V2) | **Source-backed**, enabled only by an explicit profile |
 | Public Marketplace host | **Coming soon.** `marketplace.autheo.dev` did **not resolve** on 2026-10-12; `/marketplace` on dev.autheo.com redirected to `/integrations` (sign-in) that day |
 | Capacity holds, allocation status callbacks, usage ingestion | **Planned** (deliberately not implemented yet) |
 
@@ -47,7 +47,7 @@ Approved node IDs are a **hard allowlist**. If none of them is healthy, reachabl
 
 ## Provider flow: supply capacity
 
-Capacity can join the mesh in two ways (the mesh runtime itself is design; see [Layer 0 mesh](./l0-mesh.md)):
+Capacity can join the mesh in two ways (the mesh is running; opening it to outside providers is planned; see [Layer 0 mesh](./l0-mesh.md)):
 
 - **Self-hosted nodes:** run the `hive-cloud` node on your own machines (bare metal, Firecracker microVMs, Macs). Enterprise plans include self-hosted nodes and data residency ([pricing](https://dev.autheo.com/pricing)). See [node preparation](../guides/node-operator.md) for chain validators and [provider preparation](../guides/provider-design.md) for compute providers.
 - **Browser nodes (`/run-node`):** a signed-in user can donate a browser tab as a mesh node. It holds a relay identity, can serve browser-eligible functions under strict limits, or replicate a project database ([`ui/lib/run-node-targets.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/run-node-targets.ts)). Requests served by browser nodes are counted but **not billed** today.

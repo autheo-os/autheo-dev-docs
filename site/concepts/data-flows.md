@@ -2,7 +2,7 @@
 
 This page shows how a workload, its data and its payment move between Autheo components, and who owns each step. You can use it to find which component to ask when something fails.
 
-**Design.** The flows below are the target model. The exceptions are the source-backed chain references and DevHub deploys, which work today. The Marketplace is coming soon, and the mesh runtime is not shipped. The page does not specify released endpoints or message schemas.
+**Status: Design.**
 
 ## Deployment and execution
 

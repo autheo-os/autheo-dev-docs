@@ -1,6 +1,6 @@
 # Network configuration reference
 
-**Checked:** 9 October 2026. **Not checked:** live RPC health, current block height, validator membership, transaction execution, or endpoint ownership.
+**Checked:** 9 October 2026 (mainnet configuration); testnet endpoints probed 10 December 2026. **Not checked:** validator membership, transaction execution, or endpoint ownership.
 
 The public [network repository](https://github.com/autheo-blockchain/networks/blob/a02ac6576dd3b687effc0d741a71a88b094aba21/README.md) identifies itself as the official configuration source. Its inspected tree contains mainnet artifacts. A README reference to testnet in the chain repo does not supply a verified testnet configuration in this snapshot.
 
@@ -14,12 +14,26 @@ The public [network repository](https://github.com/autheo-blockchain/networks/bl
 | Genesis | mainnet/genesis.json | [source file](https://github.com/autheo-blockchain/networks/blob/a02ac6576dd3b687effc0d741a71a88b094aba21/mainnet/genesis.json) |
 | Peer and seed configuration | mainnet/persistent_peers.txt, mainnet/seeds.txt | [configuration tree](https://github.com/autheo-blockchain/networks/tree/a02ac6576dd3b687effc0d741a71a88b094aba21/mainnet) |
 
-These are published configuration values, not financial guidance or a guarantee that a particular service is available. Do not infer a JSON-RPC numeric chain ID, explorer URL, faucet URL, or bridge address from the table. Obtain those from a reviewed environment-specific source before connecting a wallet.
+These are published configuration values, not financial guidance or a guarantee that a particular service is available. Mainnet uses EVM chain ID 2127 with Cosmos chain ID `autheo_2127-1`. Do not infer an explorer URL, faucet URL, or bridge address from the table.
 
-## Testnet (open question)
+## Testnet
 
-- The docs give EVM chain ID 785 (`0x311`) from an `eth_chainId` probe of `https://testnet-rpc1.autheo.com` on 12 October 2026 (block 10,057,744).
-- The chain team's testnet Cosmos ID is `autheo_21270-1`, which implies a different EVM chain ID. This is not settled here. Confirm with the chain team before configuring a wallet.
-- On 10 December 2026 the testnet RPC did not answer (empty reply). The owner says the chain goes live again in December 2026.
+The testnet was forked from mainnet. Use these values in a wallet:
+
+| Item | Value |
+| --- | --- |
+| EVM chain ID | 21270 (`0x5316`) |
+| Cosmos chain ID | `autheo_21270-1` |
+| RPC | `https://rpc.testnet.autheo.com` |
+| Faucet | `https://faucet.testnet.autheo.com` |
+| EVM explorer | `https://evm-explorer.testnet.autheo.com` |
+| Cosmos explorer | `https://cosmos.testnet.autheo.com` |
+| Currency | THEO |
+
+On 10 December 2026 the RPC returned `eth_chainId` `0x5316` and `eth_blockNumber` `0x16c60f` (1,492,495). The faucet and both explorers answered HTTP 200. Sources: autheo.com/testnet and docs.autheo.com.
+
+### Retired testnet (history)
+
+The earlier testnet used chain ID 785 (`0x311`). It drifted from mainnet and was retired, and its public faucet and RPC (`testnet-rpc1.autheo.com`, `testnet-explorer.autheo.com`) are offline. Final legacy figures were published as of 21 September 2026, and a probe on 12 October 2026 read block 10,057,744. Chain ID 785 is not the current testnet.
 
 Continue with [node preparation](../guides/node-operator.md) or [integration preparation](../guides/integration.md).

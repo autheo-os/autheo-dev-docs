@@ -5,55 +5,59 @@ Use this page to connect a wallet or app to the Autheo testnet and to find the p
 The L1 is an EVM-capable Cosmos SDK chain (CometBFT consensus, Ethermint EVM; see [architecture](../concepts/architecture.md)). It has a **testnet**, which DevHub's marketplace settlement targets, and a published **mainnet** configuration.
 
 ::: warning Status on 2026-12-10
-The testnet RPC `https://testnet-rpc1.autheo.com` gave an empty reply on 2026-12-10. The owner says the chain goes live again in December 2026, and the testnet-to-DevHub connection follows in December 2026. The probe below is from 2026-10-12 and is historical.
+The current testnet uses EVM chain ID `21270` and answered on 2026-12-10 at `https://rpc.testnet.autheo.com`. Mainnet (EVM chain ID `2127`) gets a relaunch in December 2026, and the testnet-to-DevHub connection follows in December 2026. An older testnet used chain ID 785; it is retired (see the history note below).
 :::
 
-## Testnet (probed 2026-10-12)
+## Testnet (probed 2026-12-10)
 
 | Item | Value | Evidence |
 | --- | --- | --- |
 | Network name | Autheo Testnet | DevHub settlement profile `autheo-testnet-v1` |
-| EVM chain ID | `785` (`0x311`) | DevHub [`marketplace.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/marketplace.rs); answered 2026-10-12 |
-| JSON-RPC | `https://testnet-rpc1.autheo.com` | Same; answered 2026-10-12, empty reply 2026-12-10 |
-| Explorer | `https://testnet-explorer.autheo.com` | Same; HTTP 200 on 2026-10-12 |
+| EVM chain ID | `21270` (`0x5316`) | Autheo's testnet page and docs; `eth_chainId` returned `0x5316` on 2026-12-10 |
+| Cosmos chain ID | `autheo_21270-1` | Same. The testnet was forked from mainnet |
+| JSON-RPC | `https://rpc.testnet.autheo.com` | `eth_blockNumber` returned `0x16c60f` (1,492,495) on 2026-12-10 |
+| Faucet | `https://faucet.testnet.autheo.com` | HTTP 200 on 2026-12-10 |
+| EVM explorer | `https://evm-explorer.testnet.autheo.com` | HTTP 200 on 2026-12-10 |
+| Cosmos explorer | `https://cosmos.testnet.autheo.com` | HTTP 200 on 2026-12-10 |
 | Currency symbol | THEO | Same |
 
-**Probe, 2026-10-12 (America/Denver evening):** `eth_chainId` returned `0x311` (785) and `eth_blockNumber` returned `0x997810` (block 10,057,744). The explorer returned HTTP 200. A plain `GET` to the RPC returns 405, which is expected for a JSON-RPC endpoint. The probe shows the endpoint answered on that date; it is not an uptime guarantee.
+A plain `GET` to the RPC returns 405, which is expected for a JSON-RPC endpoint. The probe shows the endpoint answered on that date; it is not an uptime guarantee.
+
+**History:** the first testnet used chain ID 785 (`0x311`). It drifted from mainnet and was retired, and its public faucet and RPC (`testnet-rpc1.autheo.com`, `testnet-explorer.autheo.com`) are offline. Its final figures were published as of 21 September 2026; a probe on 12 October 2026 had returned block 10,057,744. Do not use 785.
 
 ### Add testnet to a wallet
 
-In MetaMask, Coinbase Wallet or Keplr (EVM mode), add a custom network with these values (from the 2026-10-12 probe; the chain ID is not re-verified, see the note below):
+In MetaMask, Coinbase Wallet or Keplr (EVM mode), add a custom network with these values (verified 2026-12-10):
 
 - Network name: *Autheo Testnet*
-- RPC URL: `https://testnet-rpc1.autheo.com`
-- Chain ID: `785`
+- RPC URL: `https://rpc.testnet.autheo.com`
+- Chain ID: `21270`
 - Currency symbol: `THEO`
-- Explorer: `https://testnet-explorer.autheo.com`
+- Explorer: `https://evm-explorer.testnet.autheo.com`
+- Faucet (test THEO): `https://faucet.testnet.autheo.com`
 
 To check the endpoint yourself, run:
 
 ```sh
-curl -s -X POST https://testnet-rpc1.autheo.com \
+curl -s -X POST https://rpc.testnet.autheo.com \
   -H 'content-type: application/json' \
   --data '{"jsonrpc":"2.0","id":1,"method":"eth_chainId","params":[]}'
-# on 2026-10-12 this returned {"jsonrpc":"2.0","id":1,"result":"0x311"}
-# on 2026-12-10 it gave an empty reply
+# on 2026-12-10 this returned {"jsonrpc":"2.0","id":1,"result":"0x5316"}
 ```
 
-Chain ID note: the chain team's testnet Cosmos chain ID is `autheo_21270-1`, which implies a different EVM chain ID than 785. This is an open question; confirm the EVM chain ID with the chain team before you rely on `785`.
-
-The testnet THEO token and fee-split contract addresses are operator configuration and are not published in these docs. No faucet is documented here.
+The testnet THEO token and fee-split contract addresses are operator configuration and are not published in these docs.
 
 ## Mainnet (configuration published)
 
 | Item | Value |
 | --- | --- |
 | Cosmos chain ID | `autheo_2127-1` |
+| EVM chain ID | `2127` |
 | Native denomination | `aauth` (1 THEO = 10^18 aauth) |
 | Binary | `autheod` |
 | Bech32 prefix | `autheo` |
 
-Source and full table: [network reference](../reference/networks.md). The mainnet EVM chain ID, public RPC and explorer were **not** verified for this documentation; obtain them from an official, environment-specific source before connecting a wallet. Do not infer an EVM chain ID from the Cosmos chain ID.
+Source and full table: [network reference](../reference/networks.md). The mainnet public RPC and explorer were **not** probed for this documentation; mainnet gets a relaunch in December 2026, so obtain endpoints from an official source before connecting a wallet.
 
 ## Which network should I use?
 

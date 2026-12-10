@@ -4,7 +4,7 @@
 A Cosmos SDK / CometBFT blockchain with EVM support, plus a developer cloud ([DevHub](../devhub/index.md)) that runs workloads on a peer-to-peer compute fabric, a resource [Marketplace](../components/marketplace.md) priced in THEO, agent tooling ([Autheo MCP](../mcp/index.md)) and an agent trust layer ([Identity and agent trust](../concepts/agent-trust.md)). The [ecosystem overview](../concepts/ecosystem.md) shows how they relate.
 
 **Is dev.autheo.com live?**
-Yes. On 10 December 2026 the sign-in page loaded and a project deployed through the API reached `ready` and answered at `https://<project>.couchflare.app`. The owner states DevHub is going live as two instances, one for testnet and one for mainnet. Details: [DevHub → What is live today](../devhub/index.md#what-is-live-today).
+Yes. On 10 December 2026 the sign-in page loaded and a project deployed through the API reached `ready` and answered at `https://<project>.couchflare.app`. DevHub status is testing, moving to full live, as two instances (testnet and mainnet) in December 2026. The main address is dev.autheo.com; couchflare.com is the backup address of the same DevHub. Details: [DevHub → What is live today](../devhub/index.md#what-is-live-today).
 
 **What is the API base URL?**
 Use `https://dev.autheo.com/cloud`. Sign in at [dev.autheo.com](https://dev.autheo.com) and [create an API key](../how-to/create-an-api-key.md) first. This base worked on 10 December 2026. `https://api.shadw.cloud` also answered `/healthz`. `https://api.autheo.dev`, named on an older getting-started page, did not resolve on 2026-10-12 or on 10 December 2026, so do not use it. A self-hosted node serves the API on `http://127.0.0.1:8786`.

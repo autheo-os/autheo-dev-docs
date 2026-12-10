@@ -37,4 +37,4 @@ DevHub source contains THEO settlement verification in two forms:
 - **Plan checkout:** an exact ERC-20 transfer to a treasury.
 - **Marketplace settlement:** a payment through the MarketplaceAtomicFeeSplit V2 contract on the Autheo testnet.
 
-The DevHub source reviewed on 2026-10-12 uses chain 785. The testnet's chain id is an open question; see [networks](../reference/networks.md). DevHub verifies payments. It never sends or signs them. Mainnet settlement is planned. See [THEO economy](../platform/theo-economy.md).
+The current testnet uses EVM chain ID 21270 (0x5316), Cosmos chain id `autheo_21270-1`, with RPC `https://rpc.testnet.autheo.com`; see [networks](../reference/networks.md). The old testnet used chain ID 785 (0x311). It was retired, and its public RPC and faucet are offline. DevHub verifies payments. It never sends or signs them. Mainnet settlement is planned. See [THEO economy](../platform/theo-economy.md).

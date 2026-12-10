@@ -27,7 +27,7 @@ curl -s -X POST https://dev.autheo.com/cloud/v1/git/deploy   -H "Authorization: 
 ![Team settings: API keys, webhooks, notifications and the node the team runs on.](../assets/devhub-team-settings.png)
 
 ::: warning Which address is yours?
-Your app answers on `https://<project>.couchflare.app`. The dashboard host `couchflare.com` is not an app address, and the `*.apps.autheo.com` alias a build may report is not where the app answers.
+Your app answers on `https://<project>.couchflare.app`. The dashboard and API are at `dev.autheo.com`; `couchflare.com` is the backup address of the same DevHub, not an app address.
 :::
 
 ## Then make it yours
@@ -67,7 +67,7 @@ The DevHub dashboard is the developer's home. It requires sign-in.
 - **Data:** GuardianDB replicated storage, serverless Postgres and Redis, a project drive with WebDAV, and storage snapshots.
 - **Networking:** custom domains and DNS with automatic TLS, regions, firewall, raw ports for game servers.
 - **Operations:** live logs, monitoring, observability (service graph, Core Web Vitals), activity and audit, usage and billing.
-- **GitOps:** platform configuration mirrored to the repository as `openedge.yaml`; a push rebuilds and redeploys. GitHub access goes through a GitHub App or Composio's v3 API ([`ui/lib/composio.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/composio.ts)).
+- **OpenEdge GitOps (in use today, runs the live deployments):** platform configuration mirrored to the repository as `openedge.yaml`; a push rebuilds and redeploys. GitHub access goes through a GitHub App or Composio's v3 API ([`ui/lib/composio.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/composio.ts)).
 
 **Command line and local development** (source-backed, see [DevHub API and CLI reference](../devhub/api.md)):
 
@@ -76,7 +76,7 @@ The DevHub dashboard is the developer's home. It requires sign-in.
 - Operator CLIs `hivectl` and `fluidctl` exist in the same repository.
 
 ::: warning Which API host?
-Use the host shown in your dashboard's API reference, or `https://dev.autheo.com/cloud` as in the examples above. `api.autheo.dev`, named on an older getting-started page, did not resolve when checked.
+Use the host shown in your dashboard's API reference, or `https://dev.autheo.com/cloud` as in the examples above. `https://couchflare.com/cloud` is the backup address of the same API.
 :::
 
 ## 2. Full-stack SDKs
@@ -90,7 +90,7 @@ Use the host shown in your dashboard's API reference, or `https://dev.autheo.com
 | Starter projects | Bun, Node, Next.js, Hono, Express | Deployable examples in [`examples/`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/examples) | **Source-backed** |
 | Autheo Agent Environment | Python, plus a JavaScript verifier | Agent identities (did:key), scoped mandates, signed receipts ([details](../concepts/agent-trust.md)) | **Source-backed** |
 | Autheo MCP server | Python (MCP) | Agent-facing tools over DevHub, Marketplace and the chain ([reference](../mcp/tools.md)) | **Source-backed**, verified against fixtures |
-| Chain access | Any EVM or Cosmos client | Standard JSON-RPC (testnet chain 785) and Cosmos SDK APIs ([L1 networks](./l1-networks.md)) | Testnet RPC **live** |
+| Chain access | Any EVM or Cosmos client | Standard JSON-RPC (testnet chain 21270) and Cosmos SDK APIs ([L1 networks](./l1-networks.md)) | Testnet RPC **live** |
 
 **Planned:** first-party, typed Autheo SDKs (TypeScript, Python, Rust) that wrap DevHub, Marketplace, THEO payments and agent trust under one client and one auth model. Until they ship, use the REST API or the Vercel-compatible client for DevHub, and standard EVM tooling for the chain.
 

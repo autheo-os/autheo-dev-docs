@@ -1,12 +1,12 @@
 # Layer 0 mesh
 
-Read this page to learn how the Layer 0 mesh is built and what a node does. **Layer 0 (L0)** is the compute fabric between the Autheo L1 and DevHub: a peer-to-peer mesh of independent nodes that is designed to run DevHub deployments. DevHub is the developer surface; L0 is where the work executes. Source: [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) at `29abc9f` (the same repository holds DevHub and the mesh node).
+Read this page to learn how the Layer 0 mesh is built and what a node does. **Layer 0 (L0)** is the compute fabric between the Autheo L1 and DevHub: a peer-to-peer mesh of independent nodes that runs DevHub deployments. DevHub is the developer surface; L0 is where the work executes. Source: [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) at `29abc9f` (the same repository holds DevHub and the mesh node).
 
 For the design discussion (admission, lifecycle, provider trust), see [L0 Mesh design](../components/mesh.md) and [Connectivity](../components/connectivity.md). This page documents what the code implements.
 
 ## Status
 
-**Design, not shipped.** The mesh runtime is a design. Its source is in the repository above and is **source-backed** at `29abc9f`. These docs did not operate a node or measure a fleet, and no public node counts or regions are published here. DevHub itself deploys projects today (see [The Autheo stack](./stack.md#one-deployment-end-to-end)).
+**Running.** This is the current mesh. DevHub's Constellation page shows 3 nodes in 2 regions over iroh QUIC, and the owner is adding more nodes. Its source is in the repository above and is **source-backed** at `29abc9f`. **Planned:** the open multi-provider mesh, where outside providers sell capacity through the Marketplace. DevHub deploys projects today (see [The Autheo stack](./stack.md#one-deployment-end-to-end)).
 
 ## The five fabrics
 

@@ -1,8 +1,8 @@
 # L0 Mesh: execution and node lifecycle
 
-This page explains the proposed L0 (Layer 0) Mesh: the network of provider machines that would run Autheo workloads. You get the node's responsibilities, the workload lifecycle and the failure behavior the design must specify.
+This page explains the L0 (Layer 0) Mesh: the network of machines that run Autheo workloads. You get the node's responsibilities, the workload lifecycle and the failure behavior the mesh must specify.
 
-**Design (not shipped).** No mesh release, installation command, admission service or workload benchmark exists to verify. DevHub deploys today ([DevHub](./devhub.md)). The mesh runtime described here is the design target.
+**Status: running, growing.** The L0 mesh is the current mesh. DevHub's Constellation page shows 3 nodes in 2 regions, connected over iroh QUIC, and more nodes are being added. The open multi-provider mesh, where outside providers sell capacity through the Marketplace, is **planned**. Parts of this page that describe provider admission, provider payment and Marketplace-scale placement are that planned part. See [DevHub](./devhub.md).
 
 ## What the mesh adds
 
@@ -14,9 +14,9 @@ The connectivity layer supplies peer identity, discovery and transport. L0 Mesh 
 - health reporting
 - distributed operational state
 
-A mesh peer is a machine running the proposed node software. It has an identity, advertised capacity, local policy and one or more workload runtimes.
+A mesh peer is a machine running the node software. It has an identity, advertised capacity, local policy and one or more workload runtimes.
 
-Providers may be data-center, edge, home, cloud-hosted or GPU operators. These are design categories. A host could join only with an eligible runtime, network path, security policy and supported hardware profile.
+In the planned multi-provider mesh, providers may be data-center, edge, home, cloud-hosted or GPU operators. A host could join only with an eligible runtime, network path, security policy and supported hardware profile.
 
 ## Control and data responsibilities
 
@@ -45,7 +45,7 @@ Each workload type has its own needs:
 
 ## Runtime choices and Fluid Compute
 
-The principal compute design proposes Firecracker microVMs (lightweight virtual machines) on suitable Linux/KVM hosts. Other research explores containers, gVisor, Litebox and hardware-assisted confidential execution. These alternatives are not interchangeable, and this site does not declare them all supported. The released runtime profile must settle compatibility, host prerequisites, tenant boundaries and device access.
+The principal compute plan uses Firecracker microVMs (lightweight virtual machines) on suitable Linux/KVM hosts. Other research explores containers, gVisor, Litebox and hardware-assisted confidential execution. These alternatives are not interchangeable, and this site does not declare them all supported. The released runtime profile must settle compatibility, host prerequisites, tenant boundaries and device access.
 
 **Fluid Compute** means keeping eligible runtimes warm so repeated invocations can skip some initialization. A warm-pool hit is an optimization, not a latency guarantee. Reuse needs a defined tenant boundary, secret cleanup and a state-reset policy. When the warm pool runs out, the design needs a documented cold-start or admission response.
 
@@ -73,4 +73,4 @@ Continue with [connectivity](./connectivity.md), [provider preparation](../guide
 
 Enterprise planning includes owned hardware, approved provider domains and optional overflow to external capacity. Treat each as a distinct placement policy.
 
-A private workload must stay inside its approved boundary unless the owner explicitly allows overflow. Availability pressure is not permission to move sensitive data. Offering spare capacity to other buyers also requires defined tenancy, maintenance and commercial obligations. None of these patterns is a shipped enterprise service.
+A private workload must stay inside its approved boundary unless the owner explicitly allows overflow. Availability pressure is not permission to move sensitive data. Offering spare capacity to other buyers also requires defined tenancy, maintenance and commercial obligations. These patterns belong to the planned multi-provider mesh.

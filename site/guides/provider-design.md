@@ -1,5 +1,7 @@
 # Prepare a compute-provider design review
 
+**Status: Design.** The open multi-provider mesh is planned.
+
 This guide is for prospective mesh providers (people who would offer machines to run Autheo workloads). It gives you the qualification questions to answer before you offer capacity. It is not an installation guide or a promise of earnings. A compute provider is not automatically an L1 validator; [chain node preparation](./node-operator.md) is a different path.
 
 ## Capacity and runtime

@@ -19,7 +19,7 @@ The red badges are the go-to-market order from the Autheo "go-to-market 1.0" pla
 | --- | --- | --- | --- |
 | **2 · App ecosystem** | Publish and distribute apps, packaged services and agents built on DevHub | Publishers and their users | [App ecosystem](./app-ecosystem.md) |
 | **1 · DevHub** (Autheo Labs) | The complete IDE toolkit: deploy, full-stack SDKs, workflow/DAG engine, agentic OS; deploys to L0 | App and agent developers | [Build with DevHub](./build.md) |
-| **Layer 0 mesh** | The compute, data and network fabric that deployments are designed to run on | Runs underneath DevHub; node operators run it | [Layer 0 mesh](./l0-mesh.md) |
+| **Layer 0 mesh** | The compute, data and network fabric that deployments run on | Runs underneath DevHub; node operators run it | [Layer 0 mesh](./l0-mesh.md) |
 | **3 · Compute / storage marketplace** | Providers sell L0 capacity, buyers attach it to projects; usage is metered | Developers who need capacity; providers | [Compute and storage marketplace](./compute-marketplace.md), [Developer usage](./developer-usage.md) |
 | **Autheo L1** (testnet, mainnet) | Token, settlement and durable evidence under everything | Everyone; integrators and validators directly | [L1 testnet and mainnet](./l1-networks.md), [THEO economy](./theo-economy.md) |
 
@@ -36,16 +36,17 @@ The red badges are the go-to-market order from the Autheo "go-to-market 1.0" pla
 Status as of **2026-12-10**. Details are on the [roadmap](./roadmap.md) and [live status](../reference/live-status.md) pages.
 
 - **Live:**
-  - **DevHub.** The dashboard is at dev.autheo.com (sign-in with a wallet, GitHub, Google or email). The API base is `https://dev.autheo.com/cloud`. A deploy through the API built and became "ready" on 2026-12-10, and the app answered at `https://<project>.couchflare.app`. DevHub is going live as two instances, one for testnet and one for mainnet.
+  - **DevHub.** The dashboard is at dev.autheo.com (sign-in with a wallet, GitHub, Google or email). The API base is `https://dev.autheo.com/cloud`. A deploy through the API built and became "ready" on 2026-12-10, and the app answered at `https://<project>.couchflare.app`. DevHub status: Testing, moving to full live. Two instances, one for testnet and one for mainnet, go live in December 2026. `couchflare.com` is the backup address of the same DevHub.
   - **Autheo MCP server.** 62 tools: 52 read-only and 10 opt-in write tools.
   - **Public docs and pricing in THEO.** Checked 2026-10-12.
-- **Chain:** the testnet RPC (chain 785) and explorer answered on 2026-10-12. The RPC gave an empty reply on 2026-12-10. The chain goes live again in December 2026, and the testnet-to-DevHub connection follows in December 2026.
+- **Chain:** the testnet (chain ID 21270) is live: RPC `https://rpc.testnet.autheo.com` answered on 2026-12-10. Mainnet (chain ID 2127) gets a relaunch in December 2026, and the testnet-to-DevHub connection follows in December 2026.
 - **Coming soon:** the Marketplace.
-- **Design, not shipped:** the L0 mesh runtime. Source for its fabrics exists (iroh QUIC networking, Fluid compute, GuardianDB replication), but the mesh is not yet shipped.
+- **Running:** the Layer 0 mesh. DevHub's Constellation page shows 3 nodes in 2 regions over iroh QUIC, and more nodes are being added. Source for its fabrics exists (iroh QUIC networking, Fluid compute, GuardianDB replication).
+- **Planned:** the open multi-provider mesh, where outside providers sell capacity through the Marketplace.
 - **Built in source, not publicly proven end to end:** DevHub workflows, the Marketplace placement and allocation boundary, THEO wallet checkout and the testnet settlement profile, browser and self-hosted nodes, GPU inference pooling.
 - **Planned:** a public app-ecosystem storefront, first-party typed Autheo SDKs, provider payouts at scale, mainnet settlement.
 
-Every page labels claims as **live** (probed on a stated date), **source-backed** (code at a pinned commit), **design** or **planned**. When a page and this map disagree, the more specific page wins.
+Every page labels claims as **live** (probed on a stated date), **source-backed** (code at a pinned commit), **design** (Freddie and similar, not shipped) or **planned**. When a page and this map disagree, the more specific page wins.
 
 ## Choose your path
 

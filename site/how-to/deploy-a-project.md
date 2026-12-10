@@ -28,7 +28,7 @@ curl -s -X POST https://dev.autheo.com/cloud/v1/git/deploy \
   -d '{"repo_url":"https://github.com/<owner>/<repo>.git","project":"my-site","branch":"main"}'
 ```
 
-The reply contains a build id. The app is served at `https://<project>.couchflare.app` (not `couchflare.com`, which is the dashboard, and not the `*.apps.autheo.com` alias a build may report). Useful options: `root_dir` for a monorepo subfolder, `target` to force `production` or `preview`, and `use_cache` to skip the dependency cache. Every field is listed in the [reference](../devhub/api.md#create-a-deployment).
+The reply contains a build id. The app is served at `https://<project>.couchflare.app` (not `couchflare.com`, which is the backup DevHub address). Useful options: `root_dir` for a monorepo subfolder, `target` to force `production` or `preview`, and `use_cache` to skip the dependency cache. Every field is listed in the [reference](../devhub/api.md#create-a-deployment).
 
 ## Watch the build
 
@@ -39,10 +39,6 @@ curl -s https://dev.autheo.com/cloud/v1/builds/<build-id> -H "Authorization: Bea
 The state is `building`, `ready` or `error`, with the log. When it is `ready`, the project appears on the **Projects** page with its production address, recent previews and usage.
 
 ![The Autheo Team workspace on DevHub: projects with their preview addresses, usage and recent previews.](../assets/devhub-projects.png)
-
-::: warning Build commands need an isolated build executor
-DevHub refuses repository-controlled commands (`npm install`, build steps) unless the node has an isolated build executor. Without one, the build fails with `BUILD_ISOLATION_UNAVAILABLE` and only pre-built static files deploy. This was the case on 10 December 2026. Commit the built site, or ask your node operator.
-:::
 
 ## Deploy again
 

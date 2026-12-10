@@ -19,7 +19,7 @@ Containers and mesh workloads are not smart-contract execution. EVM execution is
 | --- | --- | --- |
 | Chain | Ordered state, transaction execution, application modules | Public implementation sources inspected |
 | Connectivity | Peer identity, discovery, transport, routing | Ecosystem design context; AUTHEO runtime not verified |
-| Compute | Scheduling and executing general workloads | Design context; no supported deployment API established |
+| Compute | Scheduling and executing general workloads | L0 mesh is running (3 nodes, growing); the open multi-provider mesh is planned |
 | Commercial services | Capacity offers, metering, agreements, settlement integration | Do not assume a released marketplace contract |
 | Developer and agent tools | Application lifecycle and delegated operations | Product-specific release evidence required |
 

@@ -1,12 +1,8 @@
 # Troubleshooting
 
-## DevHub: a build fails with `BUILD_ISOLATION_UNAVAILABLE`
-
-The node has no isolated build executor, so DevHub refuses repository commands such as `npm install`. Commit pre-built static files and deploy those, or ask the node operator. See [Deploy a project](../how-to/deploy-a-project.md).
-
 ## DevHub: the app address does not load
 
-Use `https://<project>.couchflare.app`. `*.couchflare.com` shows the dashboard for any name, and `*.apps.autheo.com` (the alias a build reports) did not connect on 10 December 2026. For `api.autheo.dev`, which does not resolve, use `https://dev.autheo.com/cloud` instead.
+Use `https://<project>.couchflare.app`. `*.couchflare.com` shows the dashboard for any name. For `api.autheo.dev`, which does not resolve, use `https://dev.autheo.com/cloud` instead.
 
 ## A chain request returns 404 or HTML
 

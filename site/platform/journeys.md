@@ -26,7 +26,7 @@ Pick the journey that matches your role and see where each path stands. There ar
 | Step | Do | Status |
 | --- | --- | --- |
 | Prepare | Read [provider preparation](../guides/provider-design.md) | Guide |
-| Join the mesh | Run a self-hosted node, or donate a browser node at `/run-node` | Source-backed (the mesh runtime is design); `/run-node` is behind sign-in |
+| Join the mesh | Run a self-hosted node, or donate a browser node at `/run-node` | Source-backed (the mesh runs today; opening it to outside providers is planned); `/run-node` is behind sign-in |
 | List capacity | Publish a compute or storage listing in the Marketplace | Coming soon. Public Marketplace host did not resolve on 2026-10-12 |
 | Get paid | THEO settlement through the fee-split contract on testnet | Source-backed ([THEO economy](./theo-economy.md)) |
 
@@ -42,6 +42,6 @@ Pick the journey that matches your role and see where each path stands. There ar
 
 | Step | Do | Status |
 | --- | --- | --- |
-| Connect to testnet | Chain 785 at `testnet-rpc1.autheo.com` | Answered on 2026-10-12; no answer on 2026-12-10; chain goes live again in December 2026 ([L1 networks](./l1-networks.md)) |
+| Connect to testnet | Chain ID 21270 at `rpc.testnet.autheo.com` | Live: answered on 2026-12-10; mainnet relaunch in December 2026 ([L1 networks](./l1-networks.md)) |
 | Use chain APIs | Cosmos and EVM API families | Source-backed ([API reference](../reference/api.md)) |
 | Run a node | Follow [node preparation](../guides/node-operator.md) with an approved release | Guide |

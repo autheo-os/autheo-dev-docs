@@ -8,7 +8,7 @@ Chain, network and source pages were reviewed on **9 October 2026**. DevHub page
 
 ## Deploy something first
 
-The fastest way to see Autheo work is DevHub at [dev.autheo.com](https://dev.autheo.com). Sign in, point it at a Git repository and get a live address.
+The fastest way to see Autheo work is DevHub at [dev.autheo.com](https://dev.autheo.com) (backup address: [couchflare.com](https://couchflare.com)). Sign in, point it at a Git repository and get a live address.
 
 1. [Create an API key](./how-to/create-an-api-key.md), or skip this and use the dashboard.
 2. [Deploy a project](./how-to/deploy-a-project.md).
@@ -33,7 +33,7 @@ Autheo is a layered platform. The **Autheo L1** chain sits underneath, the **Lay
 - **New to AUTHEO?** Start with [the orientation](./getting-started/index.md) and [architecture](./concepts/architecture.md).
 - **Application developer?** Read [integration preparation](./guides/integration.md), then the [source-backed API reference](./reference/api.md).
 - **Node operator?** Follow [node preparation](./guides/node-operator.md) and [network reference](./reference/networks.md).
-- **Looking for mesh, DevHub, or marketplace instructions?** Read the [ecosystem map](./concepts/ecosystem.md), then [Mesh](./components/mesh.md), [DevHub](./components/devhub.md), [Marketplace](./components/marketplace.md) or [Freddie](./components/freddie.md). These design guides are not interchangeable with the implemented chain.
+- **Looking for mesh, DevHub, or marketplace instructions?** Read the [ecosystem map](./concepts/ecosystem.md), then [Mesh](./components/mesh.md), [DevHub](./components/devhub.md), [Marketplace](./components/marketplace.md) or [Freddie](./components/freddie.md). The Marketplace is coming soon and Freddie is design; neither is interchangeable with the implemented chain.
 - **Maintaining these docs?** Use [contribution rules](./contributing/index.md) and [standalone deployment](./deployment/index.md).
 
 ## Understand the whole workflow

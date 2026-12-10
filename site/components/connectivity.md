@@ -2,7 +2,7 @@
 
 This page describes the proposed connectivity layer: how a node or workload finds and connects to a peer without using an IP address as its identity. You get the design's four questions, its connection flow, and a way to diagnose failures by stage.
 
-**Design (not shipped).** No transport stack is deployed. Protocol versions and fallback behavior need implementation evidence before anyone relies on them.
+**Status: Design.**
 
 ## Four separate questions
 

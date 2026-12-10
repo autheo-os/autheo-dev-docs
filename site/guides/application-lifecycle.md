@@ -1,6 +1,6 @@
 # Plan an application deployment
 
-This guide walks application developers through six steps that produce a reviewable deployment brief. It does not deploy anything. To deploy now, use [DevHub](../devhub/index.md). The mesh and Marketplace steps below describe the design target.
+This guide walks application developers through six steps that produce a reviewable deployment brief. It does not deploy anything. To deploy now, use [DevHub](../devhub/index.md). The Marketplace and multi-provider placement steps below are planned.
 
 ## 1. Describe the application
 
@@ -42,7 +42,7 @@ Obtain these items:
 - a tested sample
 - a support route
 
-Start with a non-production workload and non-sensitive data. No mesh deploy command is supplied because the mesh runtime is not shipped. For DevHub deploys, see the [DevHub API reference](../devhub/api.md).
+Start with a non-production workload and non-sensitive data. No separate mesh deploy command is supplied. For DevHub deploys, see the [DevHub API reference](../devhub/api.md).
 
 ## Review checklist
 

@@ -1,14 +1,14 @@
 # DevHub and OpenEdge: from source to deployment
 
-This page explains what DevHub does and how it fits with OpenEdge, the GitOps bridge (GitOps means deployment config lives in a Git repository and is synced from there). You get the control-plane model, the objects you will meet, and the developer workflow, with the live and design parts marked.
+This page explains what DevHub does and how it fits with OpenEdge, the GitOps bridge (GitOps means deployment config lives in a Git repository and is synced from there). You get the control-plane model, the objects you will meet, and the developer workflow.
 
-**Status (owner statement, 4 Dec 2026):** DevHub is going live, with one instance for testnet and one for mainnet, and it already deploys projects and databases. A deploy through the DevHub API (`POST /v1/git/deploy` at `https://dev.autheo.com/cloud`) built and reached "ready" on 10 Dec 2026; the app answered over HTTPS at `https://<project>.couchflare.app`. The `<project>.apps.autheo.com` alias reported by a build did not connect on 10 Dec 2026 (certificate fix pending). For hands-on use, see the [DevHub page](../devhub/index.md).
+**Status: Testing, moving to full live.** DevHub runs as two instances, one for testnet and one for mainnet, going fully live in December 2026. It already deploys projects and databases. OpenEdge GitOps runs the live deployments. The main address is `https://dev.autheo.com` (API base `https://dev.autheo.com/cloud`); `couchflare.com` is the backup address of the same DevHub. A deploy through the DevHub API (`POST /v1/git/deploy`) built and reached "ready" on 10 Dec 2026; the app answered over HTTPS at `https://<project>.couchflare.app`. For hands-on use, see the [DevHub page](../devhub/index.md).
 
-The parts that are **design / planned** are OpenEdge GitOps (the bridge from application source to DevHub), Marketplace placement and Layer 0 (L0) mesh execution. Sample manifests and CLI verbs in the planning material are design too.
+The parts that are **planned** are Marketplace placement and the open multi-provider mesh. The L0 (Layer 0) mesh itself is running. Sample manifests and CLI verbs in the planning material are sketches.
 
 ## Responsibility boundary
 
-The target path is **GitHub → OpenEdge GitOps → DevHub → L0 Mesh**. Marketplace admission and placement, and chain settlement, run alongside the execution path. This path describes the developer experience. It does not bypass commercial or security checks.
+The path is **GitHub → OpenEdge GitOps → DevHub → L0 Mesh**. Marketplace admission and placement, and chain settlement, run alongside the execution path. This path describes the developer experience. It does not bypass commercial or security checks.
 
 - **Source repository:** application code, versioned build inputs and review history.
 - **OpenEdge:** associate repository/branch with a project and synchronize desired deployment configuration.
@@ -32,7 +32,7 @@ DevHub should show the decisions underneath, not hide failures behind one green 
 ## Intended developer workflow
 
 1. Choose a source revision and reproducible build inputs.
-2. Connect a project. Today, deploy through the DevHub API or dashboard; the OpenEdge GitOps integration is not yet released.
+2. Connect a project. Deploy through OpenEdge GitOps, the DevHub API or the dashboard.
 3. Specify artifact/runtime, resources, region, exposure, secret references, budget and recovery requirements.
 4. Review build output and admission/placement decisions before enabling traffic.
 5. Observe execution health and logs separately from settlement state.
@@ -48,10 +48,6 @@ The planning contains sample deployment manifests and CLI verbs. They are sketch
 | Admission rejection | Budget, policy or unavailable capacity blocked the workload. |
 | Execution failure | A specific attempt failed after admission. |
 | Settlement delay | An accounting outcome, separate from execution. Never display it as if the workload never ran. |
-
-## Build isolation
-
-DevHub refuses repository-controlled commands (such as `npm install` or build steps) unless the node has an isolated build executor. Without one, the build fails with `BUILD_ISOLATION_UNAVAILABLE` and only pre-built static files deploy. A node-side fix was requested; it is not confirmed done (checked 10 Dec 2026).
 
 ## Before using a released integration
 

@@ -8,15 +8,18 @@ This page records what requests returned on two dates: **10 December 2026** (wit
 | --- | --- | --- |
 | `https://dev.autheo.com` | Sign-in page (wallets, GitHub, Google, email) | The dashboard is up |
 | `https://dev.autheo.com/cloud` with an API key: whoami, projects, `POST /v1/git/deploy`, builds | All worked; a deploy reached `ready` | This is the API base to use |
-| `https://couchflare.com/cloud/healthz` | 200 | Same DevHub, on the domain Autheo is testing on |
+| `https://couchflare.com/cloud/healthz` | 200 | Same DevHub, on its backup address |
 | `https://<project>.couchflare.app` | 200, valid certificate | This is where a deployed app answers |
 | `https://<project>.couchflare.com` | The DevHub dashboard page for any name | Not an app address |
-| `https://<project>.apps.autheo.com` | Did not connect (no certificate at that subdomain depth) | Fix pending with whoever runs the Cloudflare account |
 | `https://api.autheo.dev` | Did not resolve | Not a live host |
 | `https://api.shadw.cloud/healthz` | 200 | Also answers as an API host |
-| `https://testnet-rpc1.autheo.com` | No answer (empty reply) | Testnet RPC was not reachable; the owner says the chain goes live again in December 2026 |
+| `https://rpc.testnet.autheo.com` `eth_chainId` | `0x5316` (chain 21270) | The testnet RPC answers |
+| `https://rpc.testnet.autheo.com` `eth_blockNumber` | `0x16c60f` (block 1,492,495) | The testnet is producing blocks |
+| `https://faucet.testnet.autheo.com` | 200 | Testnet faucet is up |
+| `https://evm-explorer.testnet.autheo.com` | 200 | EVM explorer is up |
+| `https://cosmos.testnet.autheo.com` | 200 | Cosmos explorer is up |
 
-The owner states (4 December 2026) that DevHub is going live as two instances (testnet and mainnet), the Marketplace is coming soon, and the MCP server is live. These are statements, not probes.
+Deploy works: a project deployed through `POST /v1/git/deploy` reached `ready` and its app answered at `https://<project>.couchflare.app`. DevHub status is testing, moving to full live (two instances, testnet and mainnet, December 2026). The owner states (4 December 2026) that the Marketplace is coming soon and the MCP server is live. Those two are statements, not probes.
 
 ## Checked 12 October 2026 (anonymous)
 
@@ -39,7 +42,7 @@ The owner states (4 December 2026) that DevHub is going live as two instances (t
 | `https://api.autheo.dev` | No connection (does not resolve), although an older getting-started page named it. Still did not resolve on 10 December 2026; use `https://dev.autheo.com/cloud` |
 | `https://autheo.dev` | No connection, although page metadata names it as the organisation URL |
 
-## Autheo L1 testnet (probed about 18:45 on 2026-10-12)
+## Legacy Autheo L1 testnet (probed about 18:45 on 2026-10-12)
 
 | Endpoint | Result |
 | --- | --- |
@@ -48,7 +51,7 @@ The owner states (4 December 2026) that DevHub is going live as two instances (t
 | `https://testnet-explorer.autheo.com` | 200 |
 | `https://marketplace.autheo.dev` | No connection (the production Marketplace URL DevHub defaults to) |
 
-This is history: on 10 December 2026 the RPC did not answer (see above). See [L1 testnet and mainnet](../platform/l1-networks.md).
+This is legacy history: the old chain 785 testnet was retired. The current testnet is chain 21270 (see the 10 December table above). See [Networks](./networks.md#testnet) and [L1 testnet and mainnet](../platform/l1-networks.md).
 
 ## Related sites
 
@@ -61,4 +64,4 @@ This is history: on 10 December 2026 the RPC did not answer (see above). See [L1
 
 ## Not checked
 
-Mainnet RPC and REST endpoints and validator liveness were not tested. The testnet explorer and Marketplace URL were not rechecked on 10 December. The [Autheo MCP](../mcp/index.md) chain and Marketplace tools were verified against local fixtures only; the DevHub tools were also exercised against the hosted DevHub on 2026-12-05.
+Mainnet RPC and REST endpoints and validator liveness were not tested. The Marketplace URL was not rechecked on 10 December. The [Autheo MCP](../mcp/index.md) chain and Marketplace tools were verified against local fixtures only; the DevHub tools were also exercised against the hosted DevHub on 2026-12-05.

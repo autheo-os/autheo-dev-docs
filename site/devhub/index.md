@@ -28,19 +28,17 @@ Post-quantum key agreement, hardware attestation, veritas reputation and on-chai
 
 ## What is live today
 
-The owner states (4 December 2026) that DevHub is going live as two instances, one for testnet and one for mainnet, and already deploys projects and databases.
+Status: Testing, moving to full live. DevHub runs as two instances, one for testnet and one for mainnet, in December 2026. It already deploys projects and databases. The main address is [dev.autheo.com](https://dev.autheo.com); [couchflare.com](https://couchflare.com) is the backup address of the same DevHub.
 
 Checked on 10 December 2026, with a project deployed through the API:
 
 | Surface | Result |
 | --- | --- |
 | API base `https://dev.autheo.com/cloud`: whoami, projects, deploy, builds (with an API key) | Worked |
-| `https://couchflare.com/cloud/healthz` | 200 (the same DevHub, on the domain Autheo is testing on) |
+| `https://couchflare.com/cloud/healthz` | 200 (the same DevHub, on its backup address) |
 | Deploy a Git repository (`POST /v1/git/deploy`) and read the build | Works; the build reached `ready` |
 | The deployed app at `https://<project>.couchflare.app` | Served (HTTP 200, valid certificate) |
 | `https://<project>.couchflare.com` | Returns the DevHub dashboard page for any name; it is not an app address |
-| `https://<project>.apps.autheo.com` (the alias a build reports) | Did not connect (certificate error; a fix is pending with whoever runs the Cloudflare account) |
-| Builds that run repository commands (`npm install`, build steps) | Refused with `BUILD_ISOLATION_UNAVAILABLE` unless the node has an isolated build executor; only pre-built static files deploy. A node-side fix was requested and is not confirmed |
 
 Earlier check, anonymous, on 2026-10-12:
 
@@ -61,7 +59,7 @@ Every API request carries `Authorization: Bearer <key>`, which scopes it to your
 
 ## The dashboard
 
-Screenshots of the hosted DevHub at [couchflare.com](https://couchflare.com), captured 7 December 2026.
+Screenshots of the hosted DevHub (backup address [couchflare.com](https://couchflare.com)), captured 7 December 2026.
 
 ![The Autheo Team workspace on DevHub: projects with their preview addresses, usage and recent previews.](../assets/devhub-projects.png)
 
@@ -77,7 +75,7 @@ Enterprise settings hold SAML, SCIM, audit-log streaming and IP blocking.
 
 ## Where your app is served
 
-Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com` is the dashboard and API host, not an app address. The `*.apps.autheo.com` alias that a build may report is not the address the app answers on. A custom domain replaces it; see [Connect a custom domain](../how-to/connect-a-custom-domain.md).
+Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com` is the backup dashboard and API address, not an app address. A custom domain can replace the app address; see [Connect a custom domain](../how-to/connect-a-custom-domain.md).
 
 ## Deploy with the CLI
 

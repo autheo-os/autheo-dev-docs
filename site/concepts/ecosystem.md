@@ -4,7 +4,7 @@ This page introduces the parts of AUTHEO and what each one does. You get a map o
 
 The design connects application development, independently supplied compute, commercial coordination and a settlement chain. The intended experience has four steps: describe a workload once, choose acceptable capacity and terms, run it on the mesh (the network of provider machines), and watch both execution and accounting without confusing the two.
 
-**Status (owner statement, 4 Dec 2026):** DevHub is going live and already deploys projects and databases. The Marketplace is coming soon. The Autheo MCP server is live. The chain goes live again in December 2026. The Layer 0 mesh runtime, connectivity layer and Freddie are design, not shipped. The chain has reviewed public source evidence; the rest of this page describes design intent. See [capability status](../reference/status.md).
+**Status:** DevHub is testing, moving to full live (two instances, testnet and mainnet, in December 2026), and already deploys projects and databases. OpenEdge GitOps runs the live deployments. The Layer 0 mesh is running (3 nodes in 2 regions, growing). The Marketplace is coming soon, along with the open multi-provider mesh. The Autheo MCP server is live. The chain gets a mainnet relaunch in December 2026. The connectivity layer design and Freddie are design. See [capability status](../reference/status.md).
 
 ## Components and their jobs
 

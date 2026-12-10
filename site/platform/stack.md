@@ -17,10 +17,10 @@ DevHub's own README uses this layering ("The Autheo Developer Cloud": developer 
 
 | Layer | Job | Built from | Status | Read |
 | --- | --- | --- | --- | --- |
-| **Autheo L1** | Ordered state, THEO, settlement, durable evidence | Cosmos SDK, CometBFT, Ethermint EVM, IBC | Testnet RPC answered on 2026-10-12 (chain 785) and gave an empty reply on 2026-12-10; the chain goes live again in December 2026. Mainnet config published | [L1 testnet and mainnet](./l1-networks.md) |
+| **Autheo L1** | Ordered state, THEO, settlement, durable evidence | Cosmos SDK, CometBFT, Ethermint EVM, IBC | Testnet live (chain ID 21270; RPC answered on 2026-12-10). Mainnet relaunch in December 2026; mainnet config published | [L1 testnet and mainnet](./l1-networks.md) |
 | **Marketplace** (3) | Sell and buy L0 capacity; pin placement; settle in THEO | DevHub marketplace boundary + Marketplace service | Coming soon. **Source-backed**; public host did not resolve on 2026-10-12 | [Compute and storage marketplace](./compute-marketplace.md) |
-| **Layer 0 mesh** | Run workloads on many independent nodes | iroh QUIC, Fluid compute, microVM cells, GuardianDB | **Design**, not shipped; source exists | [Layer 0 mesh](./l0-mesh.md) |
-| **DevHub** (1) | Turn code into running deployments | Dashboard, API, CLI, SDKs, workflows, agentic OS | **Live**: dashboard, API and deploys (checked 2026-12-10) | [Build with DevHub](./build.md) |
+| **Layer 0 mesh** | Run workloads on many independent nodes | iroh QUIC, Fluid compute, microVM cells, GuardianDB | **Running** (DevHub's Constellation page shows 3 nodes in 2 regions); more nodes are being added. The open multi-provider mesh is **planned** | [Layer 0 mesh](./l0-mesh.md) |
+| **DevHub** (1) | Turn code into running deployments | Dashboard, API, CLI, SDKs, workflows, agentic OS | **Live**: dashboard, API and deploys (checked 2026-12-10). Testing, moving to full live: two instances, testnet and mainnet, in December 2026 | [Build with DevHub](./build.md) |
 | **App ecosystem** (2) | Distribute apps, services and agents | Immutable releases, presets, templates | Releases **source-backed**; storefront **planned** | [App ecosystem](./app-ecosystem.md) |
 
 ## What each layer gives the one above
@@ -35,8 +35,8 @@ DevHub's own README uses this layering ("The Autheo Developer Cloud": developer 
 Each step names the source that implements it.
 
 1. **Push.** A Git push (GitHub App or Composio) or an upload reaches DevHub's API. ([DevHub API](../devhub/api.md))
-2. **Build.** DevHub builds in a fail-closed sandbox: Podman with gVisor (`runsc`), a pinned builder image and quota-limited volumes. Repository bytes are copied in, never bind-mounted. ([`build_executor.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/build_executor.rs)) If the node has no isolated build executor, DevHub refuses repository-controlled commands (such as `npm install` or build steps) with `BUILD_ISOLATION_UNAVAILABLE`, and only pre-built static files deploy. A node-side fix was requested and is not confirmed done (2026-12-10).
-3. **Immutable deployment.** The result is a content-addressed deployment with its own URL. Production is an alias, so promote and rollback are alias moves. On 2026-12-10 a deploy answered with HTTP 200 and a valid certificate at `https://<project>.couchflare.app`. The `https://<project>.apps.autheo.com` alias that a build reports did not connect that day (TLS certificate; a fix is pending). `https://<project>.couchflare.com` returns the DevHub dashboard for any name, so it is not an app address.
+2. **Build.** DevHub builds in a fail-closed sandbox: Podman with gVisor (`runsc`), a pinned builder image and quota-limited volumes. Repository bytes are copied in, never bind-mounted. ([`build_executor.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/build_executor.rs))
+3. **Immutable deployment.** The result is a content-addressed deployment with its own URL. Production is an alias, so promote and rollback are alias moves. On 2026-12-10 a deploy answered with HTTP 200 and a valid certificate at `https://<project>.couchflare.app`. Apps are served at `https://<project>.couchflare.app`.
 4. **Place.** Without a marketplace order, DevHub places on healthy platform nodes. With an order, it snapshots the validated placement policy and uses only its approved node IDs. ([compute marketplace](./compute-marketplace.md#placement-policy-v1))
 5. **Distribute to the mesh.** Sealed runtime artifacts move to the chosen L0 nodes. Platform state replicates over the iroh mesh through GuardianDB, and nodes coordinate by gossip. ([Layer 0 mesh](./l0-mesh.md))
 6. **Serve.** The fluid gateway routes each request to a static asset or a warm Fluid instance over a multiplexed tunnel. DNS answers with the node nearest the client.
@@ -44,7 +44,7 @@ Each step names the source that implements it.
 8. **Settle.** Plans and usage are paid in THEO. Marketplace orders settle through the fee-split contract, verified against the L1. ([THEO economy](./theo-economy.md))
 
 ::: warning Evidence level
-Steps 1–3 were exercised through the API on 2026-12-10 (build, "ready", app answered). Steps 4–7 are implemented in DevHub source at `29abc9f`; these docs did not observe them running, and the L0 mesh runtime (steps 5–6) is design, not shipped. Step 8 is source-backed against the testnet profile; mainnet settlement is planned. See [roadmap](./roadmap.md).
+Steps 1–3 were exercised through the API on 2026-12-10 (build, "ready", app answered). Steps 4–7 are implemented in DevHub source at `29abc9f`; these docs did not observe them running, and the multi-provider part of the mesh (steps 5–6) is planned. Step 8 is source-backed against the testnet profile; mainnet settlement is planned. See [roadmap](./roadmap.md).
 :::
 
 ## Where agents fit

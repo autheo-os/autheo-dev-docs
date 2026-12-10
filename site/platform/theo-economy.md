@@ -30,9 +30,9 @@ There are two settlement profiles, deliberately separated so test configuration 
 | Profile | Network | Status |
 | --- | --- | --- |
 | `base-mainnet-v1` | Base mainnet (chain 8453), THEO ERC-20 `0xebe516a20238f79dc20b07ead6768e08891ed309` | **Historical only**: existing payments still verify; no new payment intents |
-| `autheo-testnet-v1` | Autheo testnet (chain 785 / `0x311`, from the 2026-10-12 probe; see [open chain ID question](./l1-networks.md#add-testnet-to-a-wallet)) | Available only when an operator sets this exact profile and supplies audited contract addresses. The testnet RPC did not answer on 2026-12-10 |
+| `autheo-testnet-v1` | Autheo testnet (current chain ID 21270; see [wallet settings](./l1-networks.md#add-testnet-to-a-wallet)) | Available only when an operator sets this exact profile and supplies audited contract addresses. The testnet-to-DevHub connection follows in December 2026 |
 
-The testnet profile is fixed: RPC `https://testnet-rpc1.autheo.com`, explorer `https://testnet-explorer.autheo.com`, fee **500 bps**, **2** confirmations. Before it creates any intent, DevHub proves the RPC really is chain 785, that the THEO token and settlement contract addresses contain code, and that the token's `symbol()` is exactly `THEO`. An explicit audited flag and a configuration reference are also required; contract existence alone never implies approval.
+The testnet profile is fixed. In the source at `29abc9f` it names the retired first testnet and its RPC; it needs updating to chain 21270 and `https://rpc.testnet.autheo.com` for the connection in December 2026. Its fee is **500 bps** with **2** confirmations. Before it creates any intent, DevHub proves the RPC really is the profile's chain, that the THEO token and settlement contract addresses contain code, and that the token's `symbol()` is exactly `THEO`. An explicit audited flag and a configuration reference are also required; contract existence alone never implies approval.
 
 ### One transaction, three recipients
 
