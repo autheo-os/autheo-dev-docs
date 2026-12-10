@@ -1,24 +1,42 @@
 # Marketplace: offers, matching and accountable outcomes
 
-**Design / planned.** The Marketplace coordinates demand and provider supply. This page explains its intended commercial workflow; it is not an offer, price list, payment instruction, custody determination or released contract specification.
+This page explains how the Marketplace is meant to match buyers with compute providers and how it records the outcome. You get the participants, the matching steps, and what an agreement must state.
+
+**Status: coming soon (owner statement, 4 Dec 2026).** The Marketplace coordinates demand and provider supply. This page describes the intended commercial workflow only. It is not an offer, price list, payment instruction, custody determination or released contract specification.
 
 ## Participants and offerings
 
-A **buyer** states workload/service needs and acceptance terms. A **provider** advertises resources or a packaged service and accepts execution obligations. The **coordination layer** discovers offers, checks eligibility, matches demand, correlates evidence and prepares settlement-related actions.
+Three parties take part:
 
-The planning distinguishes:
+- A **buyer** states workload or service needs and acceptance terms.
+- A **provider** advertises resources or a packaged service and accepts execution obligations.
+- The **coordination layer** discovers offers, checks eligibility, matches demand, correlates evidence and prepares settlement actions.
 
-- **Raw compute:** CPU, memory, GPU, storage and network capacity with units and eligibility constraints.
-- **Packaged services:** an application plus hosting configuration, such as a game server, database or CI runner.
-- **Developer services:** application delivery or ongoing support, possibly bundled with infrastructure. Human-service acceptance needs different evidence from machine resource metering.
+The planning distinguishes three kinds of offering:
 
-These are intended categories, not currently purchasable listings. A packaged application still needs maintenance, data protection and an explicit service boundary.
+| Offering | What it is |
+| --- | --- |
+| Raw compute | CPU, memory, GPU, storage and network capacity, with units and eligibility constraints |
+| Packaged services | An application plus hosting configuration, such as a game server, database or CI runner |
+| Developer services | Application delivery or ongoing support, possibly bundled with infrastructure. Human-service acceptance needs different evidence from machine resource metering. |
+
+These are intended categories, not purchasable listings. A packaged application still needs maintenance, data protection and an explicit service boundary.
 
 ## Matching is more than finding the lowest price
 
-The proposed sequence is **validate request → filter eligible supply → rank candidates → reserve/admit → execute → collect evidence → reconcile settlement**. Candidate criteria include hardware/runtime fit, region and locality, availability, path quality, provider history and commercial terms.
+The proposed sequence has seven steps:
 
-A capacity advertisement may be stale. Matching must be followed by an admission/reservation mechanism with expiry and conflict handling. A private-node requirement must not silently become public placement just because capacity is scarce.
+1. Validate the request.
+2. Filter eligible supply.
+3. Rank candidates.
+4. Reserve and admit.
+5. Execute.
+6. Collect evidence.
+7. Reconcile settlement.
+
+Ranking weighs hardware and runtime fit, region and locality, availability, path quality, provider history and commercial terms.
+
+A capacity advertisement may be stale. Matching must be followed by an admission and reservation mechanism with expiry and conflict handling. A private-node requirement must not silently become public placement because capacity is scarce.
 
 ## Agreement and evidence
 
@@ -31,22 +49,36 @@ A capacity advertisement may be stale. Matching must be followed by an admission
 | Retry identity | Avoid duplicate execution and duplicate settlement |
 | Recovery/data ownership | Establish what survives provider failure |
 
-The design proposes signed or attributable usage/completion records. A provider's signed assertion attributes a claim; it does not independently prove that the claim is correct. Reputation, attestation and dispute evidence serve different purposes.
+The design proposes signed or attributable usage and completion records. A provider's signature shows who made a claim. It does not prove the claim is correct. Reputation, attestation and dispute evidence serve different purposes.
 
 ## Settlement design and unresolved mechanics
 
-The more consolidated planning prefers buyer-authorized, direct buyer/provider settlement using chain-enforced terms, rather than an operator-maintained customer balance. Older exchange drafts also explore escrow and other market models. Those descriptions are **not merged into a single implemented payment protocol**.
+The more consolidated planning prefers settlement that the buyer authorizes, paid directly between buyer and provider under chain-enforced terms. It avoids an operator-held customer balance. Older exchange drafts also explore escrow and other market models. These descriptions are **not merged into a single implemented payment protocol**.
 
-In particular, “funds stay in a wallet,” “contract locks a commitment” and “automatic refund” do not define the actual contract state or authority. A release must specify asset location, signing/approval rights, spend restrictions, timeout execution, fees, acceptance evidence, dispute paths and failure recovery. No deployed contract or verified bridge flow was established here; do not transfer funds based on this design.
+Phrases such as "funds stay in a wallet," "contract locks a commitment" and "automatic refund" do not define the actual contract state or authority. A release must specify:
+
+- asset location: where the asset sits
+- who holds signing and approval rights
+- spend restrictions
+- how timeouts execute
+- fees
+- acceptance evidence
+- dispute paths
+- failure recovery
+
+No deployed contract or verified bridge flow was established. Do not transfer funds based on this design.
 
 ## Reputation and service tiers
 
-The proposal uses completion history, availability, latency outcomes and policy/attestation signals to inform provider selection. On-chain anchoring may record durable evidence or summaries; it does not require every raw metric to be stored on-chain. A score is not a guarantee against failure.
+The proposal uses completion history, availability, latency outcomes and policy/attestation signals to inform provider selection. On-chain anchoring may record durable evidence or summaries. It does not require every raw metric on-chain. A score does not guarantee against failure.
 
-Best-effort, standard, premium and private capacity are design categories. Availability targets, compensation, reserve capacity and enforcement must be defined before any category becomes an SLA. Historical price examples and projected savings are not current quotes or measured economics.
+Best-effort, standard, premium and private capacity are design categories. Before any category becomes an SLA (service-level agreement), someone must define availability targets, compensation, reserve capacity and enforcement. Historical price examples and projected savings are not current quotes or measured economics.
 
 ## Failure behavior to agree before work starts
 
-Provider loss should preserve evidence and distinguish retryable work from stateful recovery. Control-plane loss should not invent a new bill or assume every in-flight workload stopped. Reconciliation needs dispatch identity, usage records and verified chain outcomes. A retry is not permission to charge again.
+- **Provider loss:** preserve evidence, and separate retryable work from stateful recovery.
+- **Control-plane loss:** do not invent a new bill, and do not assume every in-flight workload stopped.
+- **Reconciliation:** it needs dispatch identity, usage records and verified chain outcomes.
+- **Retry:** a retry is not permission to charge again.
 
 Continue with [data flows](../concepts/data-flows.md), [provider preparation](../guides/provider-design.md) and [status](../reference/status.md).

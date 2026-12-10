@@ -1,25 +1,36 @@
 # Freddie: delegated agent operations
 
-**Design / planned.** Freddie is the proposed persistent agent harness for transactions, operations and upkeep. Its purpose is to continue a multi-step job over time, not merely answer a prompt. No supported AUTHEO Freddie release or permission contract was verified here.
+This page describes Freddie, a proposed agent that carries out operational jobs for you, and the authorization rules it needs before it can run unattended.
+
+**Design (not shipped).** Freddie is the proposed persistent agent harness (the software that runs an agent and gives it tools) for transactions, operations and upkeep. It would continue a multi-step job over time instead of answering a single prompt. No Freddie release or permission contract exists yet.
 
 ## Intended role
 
-An agent runs inside or alongside a workload, has an addressable identity, receives events and coordinates work. Planning examples include renewing a capacity lease, restarting a degraded service, coordinating build or AI tasks, collecting results and reporting progress.
+An agent runs inside or alongside a workload, has an addressable identity, receives events and coordinates work. Planning examples include:
 
-A typical design flow is **trigger → coordinator → scoped worker tasks → result/evidence collection → requester update**. The harness must retain task identity and completion state across retries or disconnections. A persistent process alone does not establish durable task execution.
+- renewing a capacity lease
+- restarting a degraded service
+- coordinating build or AI tasks
+- collecting results and reporting progress
+
+A typical design flow is **trigger → coordinator → scoped worker tasks → result/evidence collection → requester update**. The harness must keep the task identity and completion state across retries and disconnections. A persistent process alone does not give durable task execution.
 
 ## Relationships to other components
 
-- **DevHub** presents deployment intent and operational status.
-- **Marketplace** supplies offers, admission and agreement-related workflows.
-- **Mesh** carries communication and executes agent/worker processes.
-- **L1** handles supported chain transactions; an agent's report is not chain finality.
+Freddie consumes the interfaces of the other components:
 
-Freddie consumes those interfaces. It must not silently redefine payment rules or treat peer connectivity as authority to act.
+| Component | Role for Freddie |
+| --- | --- |
+| DevHub | Presents deployment intent and operational status |
+| Marketplace | Supplies offers, admission and agreement-related workflows |
+| Mesh | Carries communication and executes agent/worker processes |
+| L1 (the chain) | Handles supported chain transactions. An agent's report is not chain finality. |
+
+Freddie must not silently redefine payment rules. It must not treat peer connectivity as authority to act.
 
 ## Authorization is a separate design gate
 
-The planning explicitly leaves autonomy and spending policy unresolved. Before unattended use, a release needs:
+The planning leaves autonomy and spending policy unresolved. Before unattended use, a release needs answers to these questions:
 
 | Boundary | Questions that must be answered |
 | --- | --- |
@@ -31,16 +42,37 @@ The planning explicitly leaves autonomy and spending policy unresolved. Before u
 | Audit | Which request, approval, tool action and outcome can be reconstructed? |
 | Recovery | Which operations are safe to retry, and how are duplicate side effects prevented? |
 
-These are requirements, not claims of implemented controls. Do not provide a wallet seed or unrestricted signing key to an unverified harness.
+These are requirements, not implemented controls. Never give a wallet seed or an unrestricted signing key to an unverified harness.
 
 ## Example: recover a service without exceeding authority
 
-A monitoring event can propose inspecting health and logs. A restart may be allowed within the existing deployment. Moving to a different provider, changing data locality or increasing budget may require fresh approval. The agent should report **proposed**, **authorized**, **running**, **failed** and **completed** distinctly, and verify the final result rather than equating a submitted tool call with success.
+1. A monitoring event proposes inspecting health and logs.
+2. A restart may be allowed within the existing deployment.
+3. Moving to a different provider, changing data locality or raising the budget may need fresh approval.
+4. The agent reports **proposed**, **authorized**, **running**, **failed** and **completed** as distinct states.
+5. The agent verifies the final result. A submitted tool call is not success.
 
-Repository indexing, hot reload and code-analysis research are possible development aids, not proof of Freddie runtime features. See [developer tooling](./devhub.md), [security boundaries](../concepts/security.md) and [capability status](../reference/status.md).
+Repository indexing, hot reload and code-analysis research are possible development aids. They do not show that Freddie has any runtime feature. See [developer tooling](./devhub.md), [security boundaries](../concepts/security.md) and [capability status](../reference/status.md).
 
 ## Harness responsibilities behind an agent
 
-The tooling research separates the reasoning/control loop, context handling, model-provider adapters, callable tools, procedural skills, conversation history, machine observations, scheduling and observability. This is a useful design decomposition: a model response, a tool execution and a durable task record are different objects. An interface such as a CLI, browser or message channel is an entry point, not necessarily a mandatory serial hop through every other interface.
+The tooling research splits an agent harness into nine parts:
 
-A procedural skill describes how to do work; it does not itself grant permission. A machine snapshot is an observation at a time, not proof that state remains unchanged. Context compression must not silently discard the caller's limits or unfinished obligations. Repository-graph integration is a research possibility, not a verified AUTHEO runtime dependency.
+- the reasoning and control loop
+- context handling
+- model-provider adapters
+- callable tools
+- procedural skills
+- conversation history
+- machine observations
+- scheduling
+- observability
+
+A model response, a tool execution and a durable task record are different objects. A CLI, browser or message channel is an entry point. It is not necessarily a required hop through every other interface.
+
+Four rules follow:
+
+- A procedural skill describes how to do work. It does not grant permission.
+- A machine snapshot records one moment. State may have changed since.
+- Context compression must not silently drop the caller's limits or unfinished obligations.
+- Repository-graph integration is a research possibility, not a verified AUTHEO runtime dependency.

@@ -2,7 +2,7 @@
 
 **Autheo DevHub** at [dev.autheo.com](https://dev.autheo.com) is Autheo's developer cloud: Git deployments, serverless functions, containers, static sites, databases, cron jobs, workflows, domains, logs and game servers, run on a peer-to-peer compute fabric instead of a single cloud region. Its code is [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) (commit `29abc9f`, 2026-10-12). The node software is called **Hive**.
 
-This page covers what is implemented and how to use it. The generated [DevHub API and CLI reference](./api.md) lists every endpoint and command.
+This page covers what is implemented and how to use it. For step-by-step tasks, start with the [how-to guides](../how-to/index.md). The generated [DevHub API and CLI reference](./api.md) lists every endpoint and command.
 
 ## How it is built
 
@@ -28,14 +28,19 @@ Post-quantum key agreement, hardware attestation, veritas reputation and on-chai
 
 ## What is live today
 
+The owner states (4 December 2026) that DevHub is going live as two instances, one for testnet and one for mainnet, and already deploys projects and databases.
+
 Checked on 10 December 2026, with a project deployed through the API:
 
 | Surface | Result |
 | --- | --- |
+| API base `https://dev.autheo.com/cloud`: whoami, projects, deploy, builds (with an API key) | Worked |
+| `https://couchflare.com/cloud/healthz` | 200 (the same DevHub, on the domain Autheo is testing on) |
 | Deploy a Git repository (`POST /v1/git/deploy`) and read the build | Works; the build reached `ready` |
 | The deployed app at `https://<project>.couchflare.app` | Served (HTTP 200, valid certificate) |
 | `https://<project>.couchflare.com` | Returns the DevHub dashboard page for any name; it is not an app address |
-| `https://<project>.apps.autheo.com` (the alias a build reports) | Did not connect |
+| `https://<project>.apps.autheo.com` (the alias a build reports) | Did not connect (certificate error; a fix is pending with whoever runs the Cloudflare account) |
+| Builds that run repository commands (`npm install`, build steps) | Refused with `BUILD_ISOLATION_UNAVAILABLE` unless the node has an isolated build executor; only pre-built static files deploy. A node-side fix was requested and is not confirmed |
 
 Earlier check, anonymous, on 2026-10-12:
 
@@ -46,13 +51,13 @@ Earlier check, anonymous, on 2026-10-12:
 | `/api`, `/api/market/theo` on dev.autheo.com | 404 |
 | `https://api.shadw.cloud/healthz` (API host) | Returned `ok` |
 | `https://dev.autheo.com/llms.txt` | Served |
-| `https://api.autheo.dev` (named on an older getting-started page) | Did not resolve (DNS) |
+| `https://api.autheo.dev` (named on an older getting-started page) | Did not resolve (DNS). Not a live host: use `https://dev.autheo.com/cloud` (see 10 December check above) |
 
-So today you use DevHub through the signed-in dashboard, or through the API/CLI with an API key created in the dashboard. See [Status](../reference/status.md) for the wider evidence matrix.
+You use DevHub through the signed-in dashboard, or through the API or CLI with a key created in the dashboard. See [Status](../reference/status.md) for the wider evidence matrix.
 
 ## Authentication
 
-Every API request carries `Authorization: Bearer <key>`, which scopes it to your team. Create keys under **Settings → API keys** in the dashboard, or with `POST /v1/apikeys` once you hold a key. Dashboard sign-in uses Clerk.
+Every API request carries `Authorization: Bearer <key>`, which scopes it to your team. Create keys under **Settings → API keys** in the dashboard, or with `POST /v1/apikeys` once you hold a key (see [Create an API key](../how-to/create-an-api-key.md)). Dashboard sign-in uses Clerk.
 
 ## The dashboard
 
@@ -76,7 +81,7 @@ Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com`
 
 ## Deploy with the CLI
 
-The DevHub CLI is built from `crates/shadw-cli`; the binary is `shadw`.
+The DevHub CLI is built from `crates/shadw-cli`. Its binary is `shadw`.
 
 ```bash
 # configure once (writes ~/.shadw/config.json), or export the variables below

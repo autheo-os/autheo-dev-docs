@@ -1,6 +1,8 @@
 # Connectivity: identity, discovery and transport
 
-**Design / planned.** The proposed connectivity substrate lets a workload or node address a peer without treating a fixed IP address as its identity. This page does not assert a deployed AUTHEO transport stack.
+This page describes the proposed connectivity layer: how a node or workload finds and connects to a peer without using an IP address as its identity. You get the design's four questions, its connection flow, and a way to diagnose failures by stage.
+
+**Design (not shipped).** No transport stack is deployed. Protocol versions and fallback behavior need implementation evidence before anyone relies on them.
 
 ## Four separate questions
 
@@ -22,26 +24,40 @@ Discovery is not authorization. A signed address record can attribute an adverti
 5. Observe path quality and repair or replace degraded paths.
 6. Use eligible relays when a direct path cannot be established; keep this visible in diagnostics and capacity planning.
 
-The planning discusses Iroh/QUIC transport, Pkarr/DHT address publication and local discovery. Bluetooth, multipath, relay optimization and post-quantum negotiation appear in research/design material; they are not a released capability list. Exact protocol versions and fallback behavior need implementation evidence.
+The planning discusses these technologies:
+
+| Technology | What it is |
+| --- | --- |
+| Iroh / QUIC | Peer-to-peer transport built on QUIC, an encrypted transport protocol that runs over UDP |
+| Pkarr / DHT | Publishing address records in a distributed hash table, a peer-to-peer lookup network |
+| Local discovery | Finding peers on the same network |
+
+Bluetooth, multipath, relay optimization and post-quantum negotiation appear only in research and design material. They are not a released capability list.
 
 ## Underlay, overlay and edge ingress
 
-The design's peer sessions still depend on physical links, IP routing, internet providers and often relay infrastructure. Local communication is an intended option; the whole ecosystem is not independent of the internet. DNS, BGP, anycast, PoPs and submarine cables describe different parts of that underlying environment, not AUTHEO-owned infrastructure.
+Peer sessions still depend on physical links, IP routing, internet providers and often relay infrastructure. Local communication is an intended option, but the ecosystem is not independent of the internet. DNS, BGP, anycast, PoPs (points of presence) and submarine cables are parts of that underlying environment. AUTHEO does not own them.
 
-Edge ingress can bring a conventional client request into a service; peer transport connects participating endpoints. Neither decides price or settles a workload agreement. Path locality also does not establish data residency or compliance: artifact placement, backups, logs and relay paths all need separate review.
+Edge ingress brings a conventional client request into a service. Peer transport connects participating endpoints. Neither one sets the price or settles a workload agreement.
+
+Path locality does not establish data residency or compliance. Review artifact placement, backups, logs and relay paths separately.
 
 ## Diagnose by stage
 
-- **Cannot resolve:** inspect record availability, freshness and identity binding.
-- **Cannot connect:** inspect local firewall/NAT policy and allowed relay paths without exposing private topology.
-- **Connected but denied:** inspect authorization, not only transport connectivity.
-- **Connected but slow:** distinguish resource saturation from loss, latency and relay transit.
-- **Unexpected peer or stale identity:** stop privileged actions and follow the supported revocation/rotation procedure.
+| Symptom | What to inspect |
+| --- | --- |
+| Cannot resolve | Record availability, freshness and identity binding |
+| Cannot connect | Local firewall/NAT policy and allowed relay paths, without exposing private topology |
+| Connected but denied | Authorization, not only transport connectivity |
+| Connected but slow | Whether the cause is resource saturation, loss, latency or relay transit |
+| Unexpected peer or stale identity | Stop privileged actions and follow the supported revocation/rotation procedure |
 
-These are review questions, not commands for an unverified daemon. See [data flows](../concepts/data-flows.md) and [security boundaries](../concepts/security.md).
+These are review questions, not commands for a daemon. See [data flows](../concepts/data-flows.md) and [security boundaries](../concepts/security.md).
 
 ## Path policy and advertisement freshness
 
-The routing design considers latency, loss, jitter, bandwidth, reliability, headroom, locality and cost only after hard policy constraints. It proposes hysteresis or cooldown behavior to avoid repeatedly switching between similarly ranked paths. Exact thresholds remain implementation decisions, not published service guarantees.
+The routing design applies hard policy constraints first. It then weighs latency, loss, jitter, bandwidth, reliability, headroom, locality and cost. It proposes hysteresis or cooldown (a delay before switching paths) so traffic does not flip between similarly ranked paths. Exact thresholds are implementation decisions, not service guarantees.
 
-Discovery records need a publication/expiry lifecycle and a stale-record response. Cached information can aid recovery but must not perpetuate revoked identity or expired eligibility. Browser-mediated discovery and node participation may have different transport constraints; no unsupported browser networking capability is assumed here.
+Discovery records need a publication and expiry lifecycle, and a response for stale records. Cached information can help recovery, but it must not keep a revoked identity or expired eligibility alive.
+
+Browser-mediated discovery and node participation may have different transport constraints. The design assumes no browser networking capability.

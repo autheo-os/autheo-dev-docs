@@ -10,8 +10,8 @@
 | gRPC | Typed service interface defined by protobuf |
 | Genesis | Initial chain state/configuration artifact that must match the intended network |
 | THEO / aauth | Display unit and native denomination as published by the network source; see network reference |
-| DevHub | Developer-facing project and deployment concept |
-| Marketplace | Commercial coordination concept; not proof of a released payment contract |
+| DevHub | Autheo's developer cloud at dev.autheo.com: deploys Git projects and databases; see [DevHub](../devhub/index.md) |
+| Marketplace | Commercial coordination concept, coming soon per the owner; not proof of a released payment contract |
 | Freddie | Agent-assisted operations concept; delegated permissions require a separate contract |
 | OpenEdge GitOps | Planned bridge from versioned application source to DevHub desired deployment state |
 | Agentic OS | Umbrella name for developer interfaces and Freddie, not a separate operating-system kernel |
@@ -28,7 +28,7 @@
 | Source-backed | Supported by a particular source revision, without claiming live deployment |
 | Platform map | The three Autheo surfaces (DevHub, app ecosystem, compute/storage marketplace) inside the THEO economy on the L1; see [platform map](../platform/index.md) |
 | Autheo Labs | The team behind DevHub, the first go-to-market surface |
-| Autheo testnet | EVM chain ID 785 (`0x311`), RPC `testnet-rpc1.autheo.com`; target of the marketplace settlement profile |
+| Autheo testnet | EVM chain ID 785 (`0x311`) and RPC `testnet-rpc1.autheo.com` as probed on 12 October 2026; the RPC did not answer on 10 December 2026 and the chain ID is an [open question](./networks.md#testnet-open-question); target of the marketplace settlement profile |
 | Placement policy | Marketplace order data that pins which approved nodes may run a deployment; DevHub never falls back to other nodes |
 | Marketplace release | Immutable, publishable version of a DevHub project with declared capabilities; the unit of app distribution |
 | AtomicFeeSplit V2 | Settlement contract that pays provider and fee recipient in one THEO transaction and emits a `Settlement` event |

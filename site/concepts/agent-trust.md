@@ -1,11 +1,20 @@
 # Identity and agent trust
 
-The **Autheo Agent Environment** is the reference trust layer for AI agents: who an agent is, what it is allowed to do, and a tamper-evident record of what it was allowed to do. It gives every agent, person and environment a decentralized identifier (DID), lets authority be delegated in narrowing chains, and records signed, hash-linked receipts that anyone can verify offline.
+This page explains the **Autheo Agent Environment**, the reference trust layer for AI agents, and shows how to run it locally. You learn how an agent gets an identity, how it receives limited authority, and how its actions leave a record anyone can check.
+
+The environment answers three questions: who an agent is, what it may do, and what it was allowed to do at the time. Every agent, person and environment gets a decentralized identifier (DID), an ID you create yourself with no central registry. Authority passes down in chains that can only narrow. Each action produces a signed receipt linked to the previous one by hash, so anyone can verify the record offline.
 
 Source: [SolutionsAsService/autheo-agent-environment](https://github.com/SolutionsAsService/autheo-agent-environment) version 0.3.0, commit `442b9e5` (2026-10-12), MIT licence. An older 0.1 copy is at [autheo-os/autheo-agent-environment](https://github.com/autheo-os/autheo-agent-environment).
 
 ::: warning Local reference prototype
-This is a tested **local simulation**, not a production identity authority, wallet, sandbox, payment processor or agent-migration platform. Budgets are DEMO units, and **no action is executed, even when policy says allow**. Not available yet: on-chain anchoring, guaranteed revocation freshness (keep validity short), live-tested did:web, and encrypted key storage (demo DID keys are plain local files).
+This is a tested **local simulation**. It is not a production identity authority, wallet, sandbox, payment processor or agent-migration platform. Budgets are DEMO units, and **no action is executed, even when policy says allow**.
+
+Not available yet:
+
+- on-chain anchoring
+- guaranteed revocation freshness (keep validity short)
+- live-tested did:web
+- encrypted key storage (demo DID keys are plain local files)
 :::
 
 ## Concepts
@@ -14,7 +23,7 @@ This is a tested **local simulation**, not a production identity authority, wall
 | --- | --- |
 | **DID** | A `did:key` identifier (Ed25519) created offline, with no registry or server. Agents, principals and environments each have one. |
 | **Passport** | A signed statement binding an agent id, its owner and its public key (v1 model). |
-| **Mandate / delegation** | Authority to act: environments, scopes, resources, tools, per-action and total budgets, an escalation threshold, validity and maximum depth. In v2 it is a W3C Verifiable Credential 2.0 (`AutheoDelegation`) signed with Data Integrity `eddsa-jcs-2022`. |
+| **Mandate / delegation** | A written grant of authority to act. It names environments, scopes, resources, tools, per-action and total budgets, an escalation threshold (the amount above which a human must review), validity and maximum depth. In v2 it is a W3C Verifiable Credential 2.0 (`AutheoDelegation`) signed with Data Integrity `eddsa-jcs-2022`. |
 | **Delegation chain** | Up to 10 links from a root DID the verifier pins (for example human → agent → sub-agent). Each link can only **narrow** authority; widening is refused when issuing and rejected when verifying. |
 | **Invocation** | An agent-signed request to perform one action under a chain. |
 | **Decision** | The policy engine's result: `allow` (reserves simulated budget), `escalate` (needs human review; there is no agent-callable override) or `block` (consumes nothing). Every check is explained. |
@@ -35,7 +44,14 @@ python -m autheo_agent_environment.demo --output demo-output   # no network call
 python -m autheo_agent_environment.webapp                       # browser walkthrough on http://127.0.0.1:8765/
 ```
 
-The demo creates ephemeral keys, issues a passport and a 100-DEMO-unit mandate, shows allow → escalate → block, writes signed receipts, exports a checkpoint to a second environment, and exports a 120-second read-only summary for the [Autheo MCP server](../mcp/index.md).
+The demo does these things, in order:
+
+1. Creates ephemeral keys.
+2. Issues a passport and a 100-DEMO-unit mandate.
+3. Shows an allow, an escalate and a block decision.
+4. Writes signed receipts.
+5. Exports a checkpoint to a second environment.
+6. Exports a 120-second read-only summary for the [Autheo MCP server](../mcp/index.md) (MCP is the Model Context Protocol, the standard way agents call tools).
 
 ## Delegate authority between DIDs (v2)
 
@@ -67,7 +83,7 @@ Bundles also verify in a browser or Node with the dependency-free JavaScript ver
 
 ## Run it as a local trust service
 
-Agent runtimes (for example [JARVIS](./aos-stack.md) and Paperclip) can call a persistent local service:
+Agent runtimes, such as [JARVIS](./aos-stack.md) and Paperclip, can call a persistent local service. Start it like this:
 
 ```bash
 A="python -m autheo_agent_environment --state-dir .autheo-state"

@@ -1,6 +1,6 @@
 # Developer usage and billing
 
-"Developer usage" is the arrow between the marketplace and the app ecosystem in the [platform map](./index.md): what your projects consume, how it is measured, and how it becomes a THEO charge. Source: [`crates/hive-cloud/src/billing.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/billing.rs) and the live [pricing page](https://dev.autheo.com/pricing) (both checked 2026-10-12).
+Use this page to see what DevHub plans cost, what is metered, and how you pay in THEO. "Developer usage" is the arrow between the marketplace and the app ecosystem in the [platform map](./index.md): what your projects consume, how it is measured, and how it becomes a THEO charge. Source: [`crates/hive-cloud/src/billing.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/billing.rs) and the live [pricing page](https://dev.autheo.com/pricing) (both checked 2026-10-12).
 
 ## Plans
 
@@ -33,7 +33,7 @@ Usage is accumulated per tenant from live metrics, charged as deltas, and every 
 
 ## Paying in THEO
 
-DevHub's THEO checkout ([`ui/lib/theo-wallet.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/theo-wallet.ts), `theo_network` and `verify_theo_settlement` in [`admin.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/admin.rs)):
+To pay for a plan or credits in THEO, use DevHub's checkout ([`ui/lib/theo-wallet.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/theo-wallet.ts), `theo_network` and `verify_theo_settlement` in [`admin.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/admin.rs)). Checkout is source-backed; it needs an operator-configured network, and the testnet connection to DevHub is planned for December 2026.
 
 1. You connect MetaMask, Coinbase Wallet or Keplr (EVM mode). The provider object never leaves the page.
 2. DevHub shows the operator-configured network: chain ID, RPC, explorer, THEO token address, treasury address, decimals and required confirmations. If any value is missing or unsafe, checkout is disabled instead of guessing.
@@ -44,7 +44,7 @@ DevHub never holds a wallet secret and cannot sign a payment for you. The THEO/U
 
 ## From usage to providers
 
-When a project runs on marketplace capacity, the order is settled separately through the marketplace's fee-split contract, so the provider is paid directly ([THEO economy](./theo-economy.md)). Per-request usage ingestion from providers into marketplace settlement is **planned**; today an order is a fixed allocation, not a metered stream.
+When a project runs on marketplace capacity, the order is settled separately through the marketplace's fee-split contract, so the provider is paid directly ([THEO economy](./theo-economy.md)). Per-request usage ingestion from providers into marketplace settlement is **planned**. In the source an order is a fixed allocation, not a metered stream.
 
 ## Next
 

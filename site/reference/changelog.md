@@ -4,6 +4,7 @@ Changes to this documentation site. Product release notes live in each product r
 
 ## 2026-12-10
 
+- **Clarity pass and status update, all pages.** Plain-language rewrite of every guide and concept page; status wording now follows the owner statement of 4 December 2026 and the checks of 10 December 2026 (DevHub deploys, apps at `<project>.couchflare.app`, MCP 62 tools, Marketplace coming soon, testnet RPC silent). `api.autheo.dev` is documented as not resolving. Open questions are listed in the planning repository's reconciliation record.
 - **New: [How-to guides](../how-to/index.md).** Task guides with DevHub dashboard screenshots: create an API key, deploy a project, connect a custom domain and read the Constellation mesh.
 
 ## 2026-10-12 (layered stack)

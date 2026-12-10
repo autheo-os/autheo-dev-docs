@@ -1,10 +1,17 @@
 # Security boundaries
 
+This page lists what to protect in an Autheo deployment, what to do when something goes wrong, and where each security control stops. You can use it as a checklist when you review a design or a release.
+
 ## No blanket security claims
 
-This documentation is not an audit certificate. It does not establish that all AUTHEO traffic uses post-quantum cryptography, that a workload is isolated on every host, that keys never leave hardware, or that the entire ecosystem is non-custodial.
+This documentation is not an audit certificate, and it claims no enabled cryptographic suite. It does not establish any of these:
 
-Treat each claim as a versioned assertion that needs implementation evidence and a deployment configuration. A library's capabilities do not prove AUTHEO has integrated or enabled them.
+- All AUTHEO traffic uses post-quantum cryptography (PQC, cryptography designed to resist quantum computers).
+- A workload is isolated on every host.
+- Keys never leave hardware.
+- The whole ecosystem is non-custodial (the user always holds the keys).
+
+Treat each claim as a versioned assertion. It needs implementation evidence and a deployment configuration. A library's capabilities do not prove AUTHEO integrated or enabled them.
 
 ## Protect the right assets
 
@@ -16,7 +23,12 @@ Treat each claim as a versioned assertion that needs implementation evidence and
 
 ## When something goes wrong
 
-Stop the affected operation, retain non-sensitive logs, record versions and times, and contact the operator through an independently verified channel. Do not paste secret material into public issues. This review did not verify a dedicated AUTHEO vulnerability-reporting address, so none is invented here.
+1. Stop the affected operation.
+2. Keep the non-sensitive logs.
+3. Record versions and times.
+4. Contact the operator through an independently verified channel.
+
+Do not paste secret material into public issues. No dedicated AUTHEO vulnerability-reporting address is verified, so none is listed here.
 
 [Sources](../reference/sources.md) and [troubleshooting](../troubleshooting/index.md) describe the scope of verification.
 
@@ -33,10 +45,18 @@ Stop the affected operation, retain non-sensitive logs, record versions and time
 
 ## Reconcile security vocabulary
 
-The design discusses microVM isolation, software sandboxes and hardware-assisted confidential execution. They protect different boundaries; naming several technologies does not prove a composed security property. Specify the host/runtime/device profile and test the actual tenant boundary. Warm-pool reuse also needs cleanup and tenant-state rules.
+The design discusses three isolation approaches: microVMs (lightweight virtual machines), software sandboxes, and hardware-assisted confidential execution. Each protects a different boundary. Naming several of them does not prove the combination is secure. Specify the host, runtime and device profile, and test the actual tenant boundary. Warm-pool reuse (keeping runtimes ready for the next job) also needs cleanup and tenant-state rules.
 
-Post-quantum key exchange and post-quantum signatures are separate requirements. A transport proposal does not establish protection for wallet signing, software updates, stored data or every fallback path. This review does not claim an enabled algorithm suite.
+Post-quantum key exchange and post-quantum signatures are separate requirements. A transport proposal does not protect wallet signing, software updates, stored data or every fallback path.
 
-For sensitive workloads, require a documented threat model, supported versions, deployment configuration, key lifecycle, revocation behavior, independent review where appropriate and reproducible failure tests. Reject absolute claims such as “a tenant cannot affect another tenant” without a scoped assurance case.
+For sensitive workloads, require all of these:
+
+- a documented threat model
+- supported versions and deployment configuration
+- a key lifecycle and revocation behavior
+- independent review where appropriate
+- reproducible failure tests
+
+Reject absolute claims such as "a tenant cannot affect another tenant" unless a scoped assurance case backs them.
 
 See [Freddie permission boundaries](../components/freddie.md), [Mesh runtime choices](../components/mesh.md), and [data ownership](./data-flows.md).

@@ -1,12 +1,12 @@
 # Layer 0 mesh
 
-**Layer 0 (L0)** is the compute fabric between the Autheo L1 and DevHub: a peer-to-peer mesh of independent nodes that runs every DevHub deployment. DevHub is the developer surface; L0 is where the work actually executes. Source: [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) at `29abc9f` (the same repository holds DevHub and the mesh node).
+Read this page to learn how the Layer 0 mesh is built and what a node does. **Layer 0 (L0)** is the compute fabric between the Autheo L1 and DevHub: a peer-to-peer mesh of independent nodes that is designed to run DevHub deployments. DevHub is the developer surface; L0 is where the work executes. Source: [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) at `29abc9f` (the same repository holds DevHub and the mesh node).
 
-For the original design discussion (admission, lifecycle, provider trust), see [L0 Mesh design](../components/mesh.md) and [Connectivity](../components/connectivity.md). This page documents what the code implements.
+For the design discussion (admission, lifecycle, provider trust), see [L0 Mesh design](../components/mesh.md) and [Connectivity](../components/connectivity.md). This page documents what the code implements.
 
 ## Status
 
-**Source-backed** and running behind dev.autheo.com. These docs did not operate a node or measure the fleet; public node counts and regions are not published here.
+**Design, not shipped.** The mesh runtime is a design. Its source is in the repository above and is **source-backed** at `29abc9f`. These docs did not operate a node or measure a fleet, and no public node counts or regions are published here. DevHub itself deploys projects today (see [The Autheo stack](./stack.md#one-deployment-end-to-end)).
 
 ## The five fabrics
 
@@ -20,23 +20,29 @@ For the original design discussion (admission, lifecycle, provider trust), see [
 
 ## Request path
 
-The public router, `fluid-gateway`, picks the deployment by `Host`, resolves the route to a static asset or a function, and either serves the file or leases a Fluid instance and proxies over that instance's tunnel. DNS answers by client proximity using EDNS Client Subnet ([`dns_geo.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/dns_geo.rs)), so users reach a nearby healthy node.
+The public router, `fluid-gateway`, handles each request in three steps:
+
+1. It picks the deployment by `Host`.
+2. It resolves the route to a static asset or a function.
+3. It serves the file, or leases a Fluid instance and proxies over that instance's tunnel.
+
+DNS answers by client proximity using EDNS Client Subnet ([`dns_geo.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/dns_geo.rs)), so users reach a nearby healthy node.
 
 ## Stateless vs stateful
 
-- **Functions and static sites** are stateless: any node holding the deployment can serve; no coordination needed.
-- **Stateful containers** (databases, game servers) get exactly one owner at a time. Nodes agree on the preferred owner by rendezvous hashing; a fenced lease epoch stops a partitioned old owner from split-brain; on owner death the next holder takes over with a higher epoch.
+- **Functions and static sites** are stateless. Any node holding the deployment can serve it, with no coordination.
+- **Stateful containers** (databases, game servers) have exactly one owner at a time. Nodes agree on the preferred owner by rendezvous hashing. A fenced lease epoch stops a partitioned old owner from causing split-brain. When an owner dies, the next holder takes over with a higher epoch.
 
 ## How L0 connects to the layers around it
 
-- **Up to DevHub:** DevHub's API and builds decide *what* runs; L0 decides *where* among eligible nodes and runs it. ([The Autheo stack](./stack.md))
-- **Sideways to the marketplace:** a marketplace order's placement policy restricts which L0 nodes may run a workload. The Marketplace service never joins the mesh or sees node keys. ([Compute and storage marketplace](./compute-marketplace.md))
-- **Down to the L1:** L0 does not run consensus. Payment and settlement facts go to the Autheo L1; logs, artifacts and bulk data stay off-chain. ([L1 testnet and mainnet](./l1-networks.md))
+- **Up to DevHub:** DevHub's API and builds decide *what* runs. L0 decides *where* it runs among eligible nodes, and runs it. ([The Autheo stack](./stack.md))
+- **Sideways to the marketplace:** a marketplace order's placement policy restricts which L0 nodes may run a workload. The Marketplace service never joins the mesh and never sees node keys. ([Compute and storage marketplace](./compute-marketplace.md))
+- **Down to the L1:** L0 does not run consensus. Payment and settlement facts go to the Autheo L1. Logs, artifacts and bulk data stay off-chain. ([L1 testnet and mainnet](./l1-networks.md))
 
 ## Run a node
+
+L0 nodes are not L1 validators. To run a chain node, see [node preparation](../guides/node-operator.md). To run an L0 node, choose one of these:
 
 - **Locally, for development:** `npx @shadw/node` boots one real `hive-cloud` node in mock mode. ([Build with DevHub](./build.md#_1-ide-toolkit))
 - **As a provider:** self-hosted nodes are an Enterprise feature today; read [provider preparation](../guides/provider-design.md). Public provider onboarding is **planned**.
 - **From a browser:** sign in to dev.autheo.com and open `/run-node`.
-
-L0 nodes are not L1 validators. To run a chain node, see [node preparation](../guides/node-operator.md).

@@ -9,92 +9,92 @@
     {
       "file": "index.md",
       "sourceSha256": "f02924aefa5105fe46df898b2b038dd253044fcde8ea679bc867f239a5868cfc",
-      "publishedSha256": "118b217f779d31ea3d1e0d8ea521ad729c84ff3779a68c5acc07ae687aae9a01",
+      "publishedSha256": "b14807117625d4775f4573b1e8ce95e8363442e36e37d0d00d83f663d13aeeee",
       "adaptation": "2026-10-12: added a 'Start with the platform map' section linking the three Autheo surfaces (DevHub, app ecosystem, compute/storage marketplace) and THEO/L1 pages. Existing text unchanged."
     },
     {
       "file": "getting-started/index.md",
       "sourceSha256": "9a8da476636d794c79dfbd6fb4a6476b6ab098bd8a3fc06cca68de2b0a9b914a",
-      "publishedSha256": "32a8e4cd75d4c668f2576bb16cc0eb7626cc81975da5f81173de21b0268a9741",
+      "publishedSha256": "0c701e784c20f7750136209fffe0ef6cf8370e3b9aa51732b232b683da82d140",
       "adaptation": "2026-10-12: added a pointer to the platform map and journeys, and two rows (DevHub deploy, testnet THEO testing) to the next-guide table. Existing guidance unchanged."
     },
     {
       "file": "concepts/architecture.md",
       "sourceSha256": "2159a9c26bf4da68321dc0d8a8edf4bafe8fb635167133eb8ea323a89df5898b",
-      "publishedSha256": "2159a9c26bf4da68321dc0d8a8edf4bafe8fb635167133eb8ea323a89df5898b",
-      "adaptation": null
+      "publishedSha256": "3c4c8adb25870665e174c1ae2bcf966aa791de1dec6fb467211e8f5c56652d2a",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "concepts/ecosystem.md",
       "sourceSha256": "abf6884d14fc2b65cbc3adf451492a2eae38ee37bd35da170337affd80f03548",
-      "publishedSha256": "abf6884d14fc2b65cbc3adf451492a2eae38ee37bd35da170337affd80f03548",
-      "adaptation": null
+      "publishedSha256": "4fcde691b74c75fe4a59a05d0176165a9d7bf47bb1eba419cc8b38132df5d8a1",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "concepts/data-flows.md",
       "sourceSha256": "93cb09ca14c870b757381a57988111390c2e3071bc3052eaff91698a70218f66",
-      "publishedSha256": "93cb09ca14c870b757381a57988111390c2e3071bc3052eaff91698a70218f66",
-      "adaptation": null
+      "publishedSha256": "732918945ab6d84ceb3ec4fbc730fb283e8079500945e4ba5c554a6ddfe25fbc",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "concepts/security.md",
       "sourceSha256": "87b6bf3599a7bf4d31e67b50ecaa2976539bbceb3572aefa537cc27a4dbbbbd1",
-      "publishedSha256": "87b6bf3599a7bf4d31e67b50ecaa2976539bbceb3572aefa537cc27a4dbbbbd1",
-      "adaptation": null
+      "publishedSha256": "1a993a9d836557d923aad43b83142cb476faae7eca3ca34b9fbaa49e0e731817",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "components/mesh.md",
       "sourceSha256": "99fa90a7ee1f9a2841bf5ee3c7b2c4431648d8b0591d1c6872528725caa665f6",
-      "publishedSha256": "99fa90a7ee1f9a2841bf5ee3c7b2c4431648d8b0591d1c6872528725caa665f6",
-      "adaptation": null
+      "publishedSha256": "bad6eb0590963c944dcd63272374e31748c0ff8bf6fe13c7ff7a9e29fb24a638",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "components/connectivity.md",
       "sourceSha256": "7d219e074e7871562c9d18ff0e9105d3b35ca5607cba09e2c787cd35901d83af",
-      "publishedSha256": "7d219e074e7871562c9d18ff0e9105d3b35ca5607cba09e2c787cd35901d83af",
-      "adaptation": null
+      "publishedSha256": "052c7202b050ebe16ba25909ad8b11371190b0e028b8b92fcb9e3ff2e377a940",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "components/devhub.md",
       "sourceSha256": "376d1b14a93bde158791671b5c3faf268dab62809132fee58b15f2a63836cc61",
-      "publishedSha256": "376d1b14a93bde158791671b5c3faf268dab62809132fee58b15f2a63836cc61",
-      "adaptation": null
+      "publishedSha256": "474fc1cf14d2f493577032ca5c8264d8406c8f6d8df47a6705b59fa226410124",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "components/marketplace.md",
       "sourceSha256": "51dc9197b42907fc6a63611adf6d1b63ec118b090df896174788e3c9d890db20",
-      "publishedSha256": "51dc9197b42907fc6a63611adf6d1b63ec118b090df896174788e3c9d890db20",
-      "adaptation": null
+      "publishedSha256": "4ef46c53d095fd7a2cdef61d7ddec308e27900e01fab2eed0c0c148fa31ba155",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "components/freddie.md",
       "sourceSha256": "8e5f234f8e1f0f3e05000aac53e7af8e321518ee90eb4caf6c80623c563f1c81",
-      "publishedSha256": "8e5f234f8e1f0f3e05000aac53e7af8e321518ee90eb4caf6c80623c563f1c81",
-      "adaptation": null
+      "publishedSha256": "1274e13ab54600cae87cdd6d2485f8408abce3ab4dd52bce377310420a07df63",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "guides/integration.md",
       "sourceSha256": "4ad50e34ba30c84477dd2ab8441e71d7ab2e684fbee9b00902404cfa2fac47e7",
-      "publishedSha256": "4ad50e34ba30c84477dd2ab8441e71d7ab2e684fbee9b00902404cfa2fac47e7",
-      "adaptation": null
+      "publishedSha256": "fd4ce06905b7ada4a087a84c2c455b4c33949890cf3a64209870ecad7a22cb3f",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "guides/node-operator.md",
       "sourceSha256": "f8e214a4557790c9f4131c21f309905f58bcf44773798825ea485e0190718f97",
-      "publishedSha256": "f8e214a4557790c9f4131c21f309905f58bcf44773798825ea485e0190718f97",
-      "adaptation": null
+      "publishedSha256": "999dbf691772cfcb0c9b7f180c56ec59cb7b7f346fb1cb600df96e978eaabd7c",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "guides/application-lifecycle.md",
       "sourceSha256": "185b2e0a2f1762fc996a977ecdec9859ac2a38e7c443ce9e584afc787cb31070",
-      "publishedSha256": "185b2e0a2f1762fc996a977ecdec9859ac2a38e7c443ce9e584afc787cb31070",
-      "adaptation": null
+      "publishedSha256": "70998424b97ec55048f762a4e02c99f8f707fb478c70fc60a046401b51300c23",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "guides/provider-design.md",
       "sourceSha256": "f36bf66437ac6830fda15a9bd57bfce2e08dad82539c5acb7c8aac9fe52b083b",
-      "publishedSha256": "f36bf66437ac6830fda15a9bd57bfce2e08dad82539c5acb7c8aac9fe52b083b",
-      "adaptation": null
+      "publishedSha256": "b1908fbbe537b89ab1837f3a92156aa4338a14217b1afc22be33cb00e7a03789",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "reference/api.md",
@@ -105,32 +105,32 @@
     {
       "file": "reference/networks.md",
       "sourceSha256": "2d77a37622b6e785135a3e6905ee17af7d3fc5546ab49f718bdeb4435d7e50c7",
-      "publishedSha256": "2d77a37622b6e785135a3e6905ee17af7d3fc5546ab49f718bdeb4435d7e50c7",
-      "adaptation": null
+      "publishedSha256": "1c19052de0841e39c73a5c7599a4ae7763d6e05a537e99dd5ee2a6433b2fd412",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "reference/status.md",
       "sourceSha256": "955f3f265d85c9679cf66accee2fd5e2efc792dfac800b922560b6236b113a85",
-      "publishedSha256": "955f3f265d85c9679cf66accee2fd5e2efc792dfac800b922560b6236b113a85",
-      "adaptation": null
+      "publishedSha256": "0c3628225b67974002376b793e354719e4f582633ec33410cd63bf017ac9e7fb",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "reference/sources.md",
       "sourceSha256": "c94f43ef6866b37d004f4ae6d93f8245a71d392544a2717dc64f2cb6852b1758",
-      "publishedSha256": "c94f43ef6866b37d004f4ae6d93f8245a71d392544a2717dc64f2cb6852b1758",
-      "adaptation": null
+      "publishedSha256": "3f3294dd90e90ad496c6637d43a40d19406b1d0988806837aab498572e32224d",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "reference/glossary.md",
       "sourceSha256": "ad28b80dbb1524e1d00afbd755f608af979b0abb4e8bcfbb614e3ed523034495",
-      "publishedSha256": "dab70ec9b9e4dc508ed91fd651ace654798f643000bd3547842758c17dcca3a7",
+      "publishedSha256": "4e573c9b1982dce0bc880b0e3c4868242919059d527faa1b4dd75e0b22128376",
       "adaptation": "2026-10-12: appended platform-map terms (Autheo Labs, testnet, placement policy, release, AtomicFeeSplit V2, workflow run, browser node, active CPU). Existing definitions unchanged."
     },
     {
       "file": "troubleshooting/index.md",
       "sourceSha256": "a3e152bd1053e00122dddb27e60e791be3ca1f5245b5ffa4e762257c6ee201c2",
-      "publishedSha256": "a3e152bd1053e00122dddb27e60e791be3ca1f5245b5ffa4e762257c6ee201c2",
-      "adaptation": null
+      "publishedSha256": "523d973abe261efd17580c3bc4176dd03a9f7778e2a19f2cf9a279044a18cc8f",
+      "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
       "file": "contributing/index.md",
@@ -141,13 +141,13 @@
     {
       "file": "deployment/index.md",
       "sourceSha256": "a9f22af6445a142b1c5e7c64c6f48e940dfb7c657470d6e3b5a9b51b36f8e914",
-      "publishedSha256": "a49fb4e9857351c86350e3db3a55a5324e795f6e18666aa6c5806604ddbfef74",
+      "publishedSha256": "e5400547f67381ef255faad65d795a8c55a9ac059312b43a867f705750654879",
       "adaptation": "Plain HTML no-build hosting, portable relative paths, standalone checks and verified GitHub Pages delivery from main/root. No product claims changed."
     },
     {
       "file": "mcp/index.md",
       "sourceSha256": null,
-      "publishedSha256": "d963f35eb31cb9f64f91532d917dc95a096940b99c5c7ddedcf4cbb898288828",
+      "publishedSha256": "5abf2faf7a63a883dbb854952cf285f6aedb16febc370694087fdc7d4be6f8db",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "286f0c9da3449ac62cf9626f44e4f9e4e83f95af51cf724f166be935c00935a2",
+      "publishedSha256": "ff78100f2aa1a7148632ef00b9089f6663e6c3bc8e570a7ce42e53003fe4c7f2",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -193,7 +193,7 @@
     {
       "file": "concepts/agent-trust.md",
       "sourceSha256": null,
-      "publishedSha256": "baf6128a92746b88deae4e3375e78ffc2adb803d47d9b6887c40ea676c57ab98",
+      "publishedSha256": "e6ae5578bd1881f2c7a7ee76940d811268e2abbf98d2d9d5f72c61bcb35a2949",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -205,7 +205,7 @@
     {
       "file": "concepts/aos-stack.md",
       "sourceSha256": null,
-      "publishedSha256": "e662893366e9bf4ac2d7e6787336e2152156174f3f78fc308e7d96c053c583ef",
+      "publishedSha256": "5f52f4fedd67c772815d1db4d5ebfee9973a7bb283e6f1ed59f7e375a53b4a72",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -218,7 +218,7 @@
     {
       "file": "reference/faq.md",
       "sourceSha256": null,
-      "publishedSha256": "02ac98ffbbfcda8000dcb913be473f0b0d3e76ecff4d31a459efbc482cae34eb",
+      "publishedSha256": "490b151b89d242cb2f8275c8d21277b2e490a2598d60dc6648ea821b75c8c772",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -228,7 +228,7 @@
     {
       "file": "reference/changelog.md",
       "sourceSha256": null,
-      "publishedSha256": "c6ebb475e77471d9fc1250999ee6f8dc3972d2274842f440db8cc164747b8dd7",
+      "publishedSha256": "fd3650ee5c9098a434ba0bc6e9b7a924afc1c0d6ae3da9cdd02e1de31c08623b",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -238,7 +238,7 @@
     {
       "file": "reference/live-status.md",
       "sourceSha256": null,
-      "publishedSha256": "ac9ebfe4cf47e1741bddb18def1a631a1d1e507d9c28834a1197a97f979d77f7",
+      "publishedSha256": "dac11760803000c23ceb8d7e9284fd7f638dcce7f9d3b6341fd5e2c7167d951e",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -248,7 +248,7 @@
     {
       "file": "concepts/theo.md",
       "sourceSha256": null,
-      "publishedSha256": "72a74f752734e0183f6007d717987d912660d7af7adac4473f195a2ab84c6980",
+      "publishedSha256": "18f57022ad0a3972dca53ff20b8047ddb3139a79b1140b5a793d739e5bd51223",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -260,7 +260,7 @@
     {
       "file": "platform/index.md",
       "sourceSha256": null,
-      "publishedSha256": "80968460e9ea4ce3bf1fd43ab0963c7ccb6dbc0eea9ae920b673647d5b44ca11",
+      "publishedSha256": "f4edb2582d16522f44e300be93962c85ea46ff36de959323ba5150d207be4652",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -289,7 +289,7 @@
     {
       "file": "platform/compute-marketplace.md",
       "sourceSha256": null,
-      "publishedSha256": "8a18b086cd1a93b9f1c9e02bbd1739e1b2c8ae88508878d428f75c067791c8d9",
+      "publishedSha256": "dfd7c66899e78978b2a536abb38fd2f337e80580d5c19368497973bfed2514e3",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -308,7 +308,7 @@
     {
       "file": "platform/developer-usage.md",
       "sourceSha256": null,
-      "publishedSha256": "738f9585e1c64a857aa45fa186cf9501d5f7ed5485d47afd871ae8ca8e20bcee",
+      "publishedSha256": "48bd5d98214c6daa76ced40da577e2d2902bf0db4537fc2b9454cbf1517462de",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -321,7 +321,7 @@
     {
       "file": "platform/app-ecosystem.md",
       "sourceSha256": null,
-      "publishedSha256": "378d1c821dde3bfa8b8925a479d6e90da9e3df35afbe7eb3672859f95d7a4828",
+      "publishedSha256": "d806f5afb13703876a12664c2833f8171fc4bdcf0704d701bdf64fdfebdb3351",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -335,7 +335,7 @@
     {
       "file": "platform/theo-economy.md",
       "sourceSha256": null,
-      "publishedSha256": "4df0b1c5a349d1fc3c633be50a212fceecbf004203481cf7f6f5d6cdf7f19ed0",
+      "publishedSha256": "0ce4077328cbd289b63004c6962db56d277bcd651fbbb9779fe5c1e523c2fe1e",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -348,7 +348,7 @@
     {
       "file": "platform/l1-networks.md",
       "sourceSha256": null,
-      "publishedSha256": "89b25ec47a749b1df6b3929d1234e8c4b095975a0e332372a202417100a76837",
+      "publishedSha256": "9485505dcf1e6acfeabadb4ef939e71957729af0d15aa19f8a30faf805ef6026",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -361,7 +361,7 @@
     {
       "file": "platform/journeys.md",
       "sourceSha256": null,
-      "publishedSha256": "d5b3a9d4ef71cb3c372a4bafd3c474d3d37146a518ced2bf1147e24e2e2ef4c8",
+      "publishedSha256": "e6ecb233a61f7688df6de060163d64d4b5242bda5d17b6525ceef1ecf6d75ef5",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -373,7 +373,7 @@
     {
       "file": "platform/roadmap.md",
       "sourceSha256": null,
-      "publishedSha256": "5cfb6cd6413e10e86a9e226f10298f36710f0ca95bcd4d20da427e18fc843543",
+      "publishedSha256": "d7ba9b16429eb3ad3b69355f2d927c1cf04840dc9e6bdb752c119acb6c929201",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -386,7 +386,7 @@
     {
       "file": "platform/stack.md",
       "sourceSha256": null,
-      "publishedSha256": "04ca2064dbfc615d72bdb24ddaed40b66561316ca758bb3c3ff62df03b92e947",
+      "publishedSha256": "b3a70702abe4f63f2c31ced23f4f5dbf2aaf670f5deb596250a455d0872386b0",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -400,7 +400,7 @@
     {
       "file": "platform/l0-mesh.md",
       "sourceSha256": null,
-      "publishedSha256": "e89bb780a4e4b24641edb0633d9f500b5d162c6e25f295884503f40d1cb5bd87",
+      "publishedSha256": "8bf0478faba923aafca73ddee29570c7bd545b679f8ff8db3ca69ca62759f450",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -441,7 +441,7 @@
     {
       "file": "how-to/deploy-a-project.md",
       "sourceSha256": null,
-      "publishedSha256": "af1a8109a1d728f8a609711ce83a859579fcae887691713538f9cb351f340bfe",
+      "publishedSha256": "58797b195646d3161c83919b753d5a7116f043936f6672de6e5e55b169eae875",
       "adaptation": null,
       "added": "2026-12-10",
       "sources": [

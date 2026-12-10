@@ -1,10 +1,10 @@
 # Compute and storage marketplace (surface 3)
 
-The marketplace sits between the [Autheo L1](./l1-networks.md) and the [Layer 0 mesh](./l0-mesh.md): it is where L0 capacity is bought and sold, and where those orders settle on the L1: **buyers** (developers) attach compute or storage to a DevHub project, and **providers** (node operators) supply it and get paid in THEO. It is the third go-to-market surface.
+Use this page to learn how to attach marketplace capacity to a DevHub project (buyers) or supply it (providers). The marketplace sits between the [Autheo L1](./l1-networks.md) and the [Layer 0 mesh](./l0-mesh.md). L0 capacity is bought and sold here, and the orders settle on the L1. **Buyers** (developers) attach compute or storage to a DevHub project. **Providers** (node operators) supply it and get paid in THEO. It is the third go-to-market surface.
 
-This page documents the integration that exists in DevHub source at commit `29abc9f` ([autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy)). The commercial Marketplace application itself is a separate service; for its intended design (offers, matching, disputes) see [Marketplace design](../components/marketplace.md).
+The Marketplace is **coming soon**. This page documents the integration that exists in DevHub source at commit `29abc9f` ([autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy)). The commercial Marketplace application is a separate service; for its intended design (offers, matching, disputes) see [Marketplace design](../components/marketplace.md).
 
-## Status at a glance (2026-10-12)
+## Status at a glance (probed 2026-10-12; Marketplace coming soon as of 2026-12-04)
 
 | Capability | Status |
 | --- | --- |
@@ -12,7 +12,7 @@ This page documents the integration that exists in DevHub source at commit `29ab
 | Placement policy v1: an order pins which nodes may run the workload | **Source-backed** |
 | Private DevHub ↔ Marketplace service routes (HMAC-signed) | **Source-backed** |
 | THEO settlement on Autheo testnet (MarketplaceAtomicFeeSplit V2) | **Source-backed**, enabled only by an explicit profile |
-| Public Marketplace host | `marketplace.autheo.dev` did **not resolve** on 2026-10-12; `/marketplace` on dev.autheo.com redirects to `/integrations` (sign-in) |
+| Public Marketplace host | **Coming soon.** `marketplace.autheo.dev` did **not resolve** on 2026-10-12; `/marketplace` on dev.autheo.com redirected to `/integrations` (sign-in) that day |
 | Capacity holds, allocation status callbacks, usage ingestion | **Planned** (deliberately not implemented yet) |
 
 ## What can be bought
@@ -36,7 +36,7 @@ Source: [`docs/marketplace-project-resources.md`](https://github.com/autheo-os/L
 
 ### Placement policy v1
 
-A policy names the order, the buyer tenant, status and revocation state, a validity window, `approved_node_ids`, provider, listing, region, resources (`vcpu`, `memory_mb`, `disk_gb`) and commercial terms. DevHub rejects it if any of these hold:
+A policy names the order, the buyer tenant, status and revocation state, a validity window, `approved_node_ids`, provider, listing, region, resources (`vcpu`, `memory_mb`, `disk_gb`) and commercial terms. DevHub rejects a policy if any of these hold:
 
 - unknown contract or policy version;
 - tenant or order mismatch with your signed-in session;
@@ -47,7 +47,7 @@ Approved node IDs are a **hard allowlist**. If none of them is healthy, reachabl
 
 ## Provider flow: supply capacity
 
-There are two ways capacity joins the mesh today:
+Capacity can join the mesh in two ways (the mesh runtime itself is design; see [Layer 0 mesh](./l0-mesh.md)):
 
 - **Self-hosted nodes:** run the `hive-cloud` node on your own machines (bare metal, Firecracker microVMs, Macs). Enterprise plans include self-hosted nodes and data residency ([pricing](https://dev.autheo.com/pricing)). See [node preparation](../guides/node-operator.md) for chain validators and [provider preparation](../guides/provider-design.md) for compute providers.
 - **Browser nodes (`/run-node`):** a signed-in user can donate a browser tab as a mesh node. It holds a relay identity, can serve browser-eligible functions under strict limits, or replicate a project database ([`ui/lib/run-node-targets.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/run-node-targets.ts)). Requests served by browser nodes are counted but **not billed** today.
@@ -73,7 +73,7 @@ Orders are paid in THEO through the MarketplaceAtomicFeeSplit V2 contract: one t
 
 ## Known gaps
 
-From DevHub's own design notes: the four private routes do **not** provide capacity holds, allocation status, callbacks or usage ingestion. Fleet-wide capacity reservation is intentionally unimplemented until a store with conditional writes exists, to avoid selling the last unit twice ([`marketplace_reservations.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/marketplace_reservations.rs)). Do not treat a successful allocation as a capacity guarantee.
+DevHub's own design notes say the private routes above do **not** provide capacity holds, allocation status, callbacks or usage ingestion. Fleet-wide capacity reservation is intentionally unimplemented until a store with conditional writes exists, to avoid selling the last unit twice ([`marketplace_reservations.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/marketplace_reservations.rs)). Do not treat a successful allocation as a capacity guarantee.
 
 ## Next
 

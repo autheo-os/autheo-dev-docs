@@ -40,6 +40,10 @@ The state is `building`, `ready` or `error`, with the log. When it is `ready`, t
 
 ![The Autheo Team workspace on DevHub: projects with their preview addresses, usage and recent previews.](../assets/devhub-projects.png)
 
+::: warning Build commands need an isolated build executor
+DevHub refuses repository-controlled commands (`npm install`, build steps) unless the node has an isolated build executor. Without one, the build fails with `BUILD_ISOLATION_UNAVAILABLE` and only pre-built static files deploy. This was the case on 10 December 2026. Commit the built site, or ask your node operator.
+:::
+
 ## Deploy again
 
 - **Project name already exists.** A new deploy with a name your team already uses can return `409`. Use `POST /v1/projects/{project}/redeploy` to rebuild the latest source with the current settings, or pick a new project name.

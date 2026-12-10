@@ -1,6 +1,6 @@
 # Sources and verification
 
-Review date: **9 October 2026**. Public source inspection was read-only. No wallet credentials, private planning exports, or live transaction payloads were sent to these sources.
+Review date: **9 October 2026** for the chain and network rows (C1 to N2). DevHub and MCP rows (D1, M1) were last checked against the live service on 10 December 2026; see [What is live](./live-status.md). Public source inspection was read-only. No wallet credentials, private planning exports, or live transaction payloads were sent to these sources.
 
 ## Primary evidence
 
@@ -11,6 +11,8 @@ Review date: **9 October 2026**. Public source inspection was read-only. No wall
 | C3 | [Query protobuf](https://github.com/autheo-blockchain/autheo-chain-core/blob/976ec4328d342a07e6ef7eb9ecaec222c55f29e1/proto/autheo/query.proto) | Bounded API mappings and message fields |
 | C4 | [Chain README](https://github.com/autheo-blockchain/autheo-chain-core/blob/976ec4328d342a07e6ef7eb9ecaec222c55f29e1/README.md) | Repository ownership/context; operator links, with version drift noted |
 | N1 | [Network README](https://github.com/autheo-blockchain/networks/blob/a02ac6576dd3b687effc0d741a71a88b094aba21/README.md) | Published denomination, prefix, binary and configuration role |
+| D1 | [autheo-os/L0_devhub_deploy](https://github.com/autheo-os/L0_devhub_deploy) at commit `29abc9f` | DevHub layers, CLI and API (see [DevHub](../devhub/index.md)) |
+| M1 | [autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) at commit `483d74e` | The 62-tool MCP server (see [MCP](../mcp/index.md)) |
 | N2 | [Mainnet chain ID](https://github.com/autheo-blockchain/networks/blob/a02ac6576dd3b687effc0d741a71a88b094aba21/mainnet/chain-id) | Exact published Cosmos chain ID |
 
 Chain revision: 976ec4328d342a07e6ef7eb9ecaec222c55f29e1.

@@ -1,6 +1,24 @@
 # What is live (dated probes)
 
-This page records what anonymous HTTP requests returned on **2026-10-12 (about 18:20 America/Denver)**. It is a snapshot, not a monitoring service. For which capabilities are backed by source code, see the [status matrix](./status.md).
+This page records what requests returned on two dates: **10 December 2026** (with an API key) and **2026-10-12 (about 18:20 America/Denver, anonymous)**. It is a snapshot, not a monitoring service. For which capabilities are backed by source code, see the [status matrix](./status.md).
+
+## Checked 10 December 2026
+
+| What | Result | Meaning |
+| --- | --- | --- |
+| `https://dev.autheo.com` | Sign-in page (wallets, GitHub, Google, email) | The dashboard is up |
+| `https://dev.autheo.com/cloud` with an API key: whoami, projects, `POST /v1/git/deploy`, builds | All worked; a deploy reached `ready` | This is the API base to use |
+| `https://couchflare.com/cloud/healthz` | 200 | Same DevHub, on the domain Autheo is testing on |
+| `https://<project>.couchflare.app` | 200, valid certificate | This is where a deployed app answers |
+| `https://<project>.couchflare.com` | The DevHub dashboard page for any name | Not an app address |
+| `https://<project>.apps.autheo.com` | Did not connect (no certificate at that subdomain depth) | Fix pending with whoever runs the Cloudflare account |
+| `https://api.autheo.dev` | Did not resolve | Not a live host |
+| `https://api.shadw.cloud/healthz` | 200 | Also answers as an API host |
+| `https://testnet-rpc1.autheo.com` | No answer (empty reply) | Testnet RPC was not reachable; the owner says the chain goes live again in December 2026 |
+
+The owner states (4 December 2026) that DevHub is going live as two instances (testnet and mainnet), the Marketplace is coming soon, and the MCP server is live. These are statements, not probes.
+
+## Checked 12 October 2026 (anonymous)
 
 ## dev.autheo.com (Autheo DevHub)
 
@@ -18,10 +36,10 @@ This page records what anonymous HTTP requests returned on **2026-10-12 (about 1
 | Host | Result |
 | --- | --- |
 | `https://api.shadw.cloud/healthz` | 200 (`ok`): the DevHub API host the dashboard's API reference currently uses |
-| `https://api.autheo.dev` | No connection (does not resolve), although the live getting-started page names it |
+| `https://api.autheo.dev` | No connection (does not resolve), although an older getting-started page named it. Still did not resolve on 10 December 2026; use `https://dev.autheo.com/cloud` |
 | `https://autheo.dev` | No connection, although page metadata names it as the organisation URL |
 
-## Autheo L1 testnet (probed about 18:45)
+## Autheo L1 testnet (probed about 18:45 on 2026-10-12)
 
 | Endpoint | Result |
 | --- | --- |
@@ -30,7 +48,7 @@ This page records what anonymous HTTP requests returned on **2026-10-12 (about 1
 | `https://testnet-explorer.autheo.com` | 200 |
 | `https://marketplace.autheo.dev` | No connection (the production Marketplace URL DevHub defaults to) |
 
-See [L1 testnet and mainnet](../platform/l1-networks.md).
+This is history: on 10 December 2026 the RPC did not answer (see above). See [L1 testnet and mainnet](../platform/l1-networks.md).
 
 ## Related sites
 
@@ -43,4 +61,4 @@ See [L1 testnet and mainnet](../platform/l1-networks.md).
 
 ## Not checked
 
-Mainnet RPC/REST endpoints, validator liveness and anything behind sign-in were not tested. The [Autheo MCP](../mcp/index.md) chain and Marketplace tools were verified against local fixtures only; the DevHub tools were also exercised against the hosted DevHub on 2026-12-05.
+Mainnet RPC and REST endpoints and validator liveness were not tested. The testnet explorer and Marketplace URL were not rechecked on 10 December. The [Autheo MCP](../mcp/index.md) chain and Marketplace tools were verified against local fixtures only; the DevHub tools were also exercised against the hosted DevHub on 2026-12-05.

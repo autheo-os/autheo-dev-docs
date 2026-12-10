@@ -1,16 +1,16 @@
 # AUTHEO documentation
 
-AUTHEO brings together a settlement chain and a design for peer connectivity, distributed compute, a capacity marketplace, developer workflows and agent-assisted operations. This documentation explains each component, how they exchange intent and evidence, and which claims have implementation support.
+AUTHEO is a settlement chain plus a developer cloud, with designs for peer connectivity, distributed compute, a capacity marketplace and agent-assisted operations. These docs explain each part, how the parts exchange intent and evidence, and which claims have implementation support.
 
 ::: warning Publication candidate
-This documentation was reviewed on **9 October 2026**. Source-backed does not mean deployment-tested. This site does not certify network availability, platform launch status, security guarantees, or regulatory approval.
+Chain, network and source pages were reviewed on **9 October 2026**. DevHub pages were checked against the live service on **10 December 2026**. Source-backed does not mean deployment-tested. This site does not certify network availability, launch status, security guarantees or regulatory approval.
 :::
 
 ## Deploy something first
 
-The fastest way to see Autheo work is DevHub: sign in, point it at a Git repository, and get a live address.
+The fastest way to see Autheo work is DevHub at [dev.autheo.com](https://dev.autheo.com). Sign in, point it at a Git repository and get a live address.
 
-1. [Create an API key](./how-to/create-an-api-key.md) (or just use the dashboard).
+1. [Create an API key](./how-to/create-an-api-key.md), or skip this and use the dashboard.
 2. [Deploy a project](./how-to/deploy-a-project.md).
 3. [Connect a custom domain](./how-to/connect-a-custom-domain.md) when you want your own address.
 
@@ -18,7 +18,7 @@ The fastest way to see Autheo work is DevHub: sign in, point it at a Git reposit
 
 ## Start with the platform map
 
-Autheo is a layered platform: the **Autheo L1** underlies everything, the **Layer 0 mesh** runs workloads, and DevHub deploys to it ([The Autheo stack](./platform/stack.md), [Layer 0 mesh](./platform/l0-mesh.md)). It has three surfaces priced and settled in THEO: **(1) DevHub**, the Autheo Labs IDE toolkit with full-stack SDKs, a workflow/DAG engine and the agentic OS; **(2) the Autheo app ecosystem**; and **(3) the compute and storage marketplace**. The [platform map](./platform/index.md) explains how they connect, the [developer journeys](./platform/journeys.md) give a path per role, and the [roadmap](./platform/roadmap.md) records what is live, source-backed or planned as of 12 October 2026.
+Autheo is a layered platform. The **Autheo L1** chain sits underneath, the **Layer 0 mesh** runs workloads, and DevHub deploys to it ([The Autheo stack](./platform/stack.md), [Layer 0 mesh](./platform/l0-mesh.md)). It has three surfaces priced and settled in THEO: **(1) DevHub**, the Autheo Labs IDE toolkit with full-stack SDKs, a workflow/DAG engine and the agentic OS; **(2) the Autheo app ecosystem**; and **(3) the compute and storage marketplace**. The [platform map](./platform/index.md) explains how they connect, the [developer journeys](./platform/journeys.md) give a path per role, and the [roadmap](./platform/roadmap.md) records what is live, source-backed or planned as of 12 October 2026.
 
 | Surface | Read |
 | --- | --- |
@@ -42,6 +42,6 @@ Start with [who does what](./concepts/ecosystem.md), follow [control, data and a
 
 ## What is verified here?
 
-The public chain repository contains Cosmos SDK, CometBFT, and Ethermint/EVM application code. The official network repository publishes a mainnet configuration. [Evidence and limits](./reference/sources.md) identify exact revisions. No live transaction, validator operation, or RPC availability test was performed for this documentation update.
+The public chain repository contains Cosmos SDK, CometBFT and Ethermint/EVM application code. The official network repository publishes a mainnet configuration. [Evidence and limits](./reference/sources.md) name the exact revisions. The 9 October review ran no live transaction, validator operation or RPC test. Later dated probes, including the 10 December 2026 results, are on [What is live](./reference/live-status.md).
 
 Use the [status matrix](./reference/status.md) whenever a capability claim affects your implementation.

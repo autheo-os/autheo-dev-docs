@@ -1,6 +1,6 @@
 # The Autheo app ecosystem (surface 2)
 
-The app ecosystem is where finished work is **distributed**: apps, packaged services, templates and agents built on DevHub, which other developers and users can deploy or use, paying in THEO. It is the second go-to-market surface. The vision diagram marks it "marketplace?" because its exact shape is still a product decision; this page separates what exists from what is proposed.
+Use this page to learn how finished work gets distributed and what you can publish today. The app ecosystem is where apps, packaged services, templates and agents built on DevHub are **distributed**. Other developers and users deploy or use them, paying in THEO. It is the second go-to-market surface. The vision diagram marks it "marketplace?" because its exact shape is still a product decision. This page separates what exists from what is proposed.
 
 ## What exists today (source-backed)
 
@@ -25,7 +25,7 @@ Agents and MCP tools are distributable artifacts too. The [AOS stack](../concept
 
 ## Proposed listing types
 
-A public ecosystem storefront is **planned**. The listing types below follow from the release model above; they are a proposal for discussion, not a published catalog.
+A public ecosystem storefront is **planned**. The listing types below follow from the release model above. They are a proposal, not a published catalog.
 
 | Listing type | Built from | Buyer gets | Publisher earns |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Open questions the storefront must answer before launch: revenue split and how i
 
 ## Status
 
-| Piece | Status (2026-10-12) |
+| Piece | Status (source at `29abc9f`; checked 2026-10-12) |
 | --- | --- |
 | Immutable releases with capabilities and revocation | **Source-backed** |
 | Game presets and starter templates | **Source-backed**; deployable as ordinary projects |

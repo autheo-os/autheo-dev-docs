@@ -16,4 +16,10 @@ The public [network repository](https://github.com/autheo-blockchain/networks/bl
 
 These are published configuration values, not financial guidance or a guarantee that a particular service is available. Do not infer a JSON-RPC numeric chain ID, explorer URL, faucet URL, or bridge address from the table. Obtain those from a reviewed environment-specific source before connecting a wallet.
 
+## Testnet (open question)
+
+- The docs give EVM chain ID 785 (`0x311`) from an `eth_chainId` probe of `https://testnet-rpc1.autheo.com` on 12 October 2026 (block 10,057,744).
+- The chain team's testnet Cosmos ID is `autheo_21270-1`, which implies a different EVM chain ID. This is not settled here. Confirm with the chain team before configuring a wallet.
+- On 10 December 2026 the testnet RPC did not answer (empty reply). The owner says the chain goes live again in December 2026.
+
 Continue with [node preparation](../guides/node-operator.md) or [integration preparation](../guides/integration.md).

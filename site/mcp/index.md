@@ -2,8 +2,8 @@
 
 [autheo-os/autheo-MCP](https://github.com/autheo-os/autheo-MCP) is a [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI client (Claude Desktop, Claude Code, OpenClaw or any MCP stdio host) inspect Autheo DevHub, the Marketplace, the chain and the agent trust layer. It is read-only by default (52 tools); ten opt-in tools can change DevHub, 62 tools in all. The tool list is in the generated [MCP tool reference](./tools.md).
 
-::: warning Prototype, not a live-service guarantee
-The repository README states that the implementation was verified with local contract fixtures and real MCP stdio sessions, "not proof of access to a live Autheo installation". Every tool only calls the endpoints you configure. Nothing is enabled automatically.
+::: warning Live server, local-fixture verification
+The owner states the MCP server is live (4 December 2026). The repository README states that the implementation was verified with local contract fixtures and real MCP stdio sessions, "not proof of access to a live Autheo installation". Every tool only calls the endpoints you configure. Nothing is enabled automatically.
 :::
 
 ## What it can do

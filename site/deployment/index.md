@@ -1,8 +1,8 @@
 # Host these docs
 
-This repository holds the approved public documentation for **autheo-os/autheo-dev-docs**. The 44 documents are Markdown under `site/`. A small Next.js app in `web/` renders them to a static export, and the result is committed in `dist/`. **Serve `dist/` as plain static files: no build, server or SPA fallback is needed on the host.**
+This repository holds the approved public documentation for **autheo-os/autheo-dev-docs**. The 49 documents are Markdown under `site/`. A small Next.js app in `web/` renders them to a static export, and the result is committed in `dist/`. **Serve `dist/` as plain static files: no build, server or SPA fallback is needed on the host.**
 
-**[Read the live documentation](https://autheo-dev-docs.shadw.app/).** The site is deployed on Shadw (and is also valid for Vercel). The [GitHub repository](https://github.com/autheo-os/autheo-dev-docs) is the source view, not the rendered website. This repository has no GitHub Actions workflows turned on.
+**[Read the live documentation](https://autheo-dev-docs.shadw.app/).** The site is deployed at that address and is also valid for Vercel. The [GitHub repository](https://github.com/autheo-os/autheo-dev-docs) is the source view, not the rendered website. This repository has no GitHub Actions workflows turned on.
 
 This documentation deployment does not verify an AUTHEO product deployment. The site keeps **noindex, nofollow** pending a separate indexing decision; this is **not access control**.
 

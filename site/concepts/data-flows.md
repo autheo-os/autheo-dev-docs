@@ -1,6 +1,8 @@
 # Architecture handoffs and data flows
 
-**Design / planned**, except for the separately source-backed chain references. This page makes ownership and failure boundaries explicit; it does not specify released endpoints or message schemas.
+This page shows how a workload, its data and its payment move between Autheo components, and who owns each step. You can use it to find which component to ask when something fails.
+
+**Design.** The flows below are the target model. The exceptions are the source-backed chain references and DevHub deploys, which work today. The Marketplace is coming soon, and the mesh runtime is not shipped. The page does not specify released endpoints or message schemas.
 
 ## Deployment and execution
 
@@ -16,7 +18,9 @@ Artifact and inputs → Mesh runtime → Service traffic / results
                     Logs, usage and outcome evidence
 ~~~
 
-The build artifact must be attributable to the selected revision. The accepted workload must be attributable to its request and provider. Logs are useful for operations but may contain sensitive inputs; they are not automatically public or suitable for permanent chain storage.
+Two traceability rules apply. The build artifact must trace back to the selected revision. The accepted workload must trace back to its request and provider.
+
+Logs help operations, but they may contain sensitive inputs. Do not treat them as public or as fit for permanent chain storage.
 
 ## Commercial and chain state
 
@@ -30,7 +34,9 @@ Dispatch + usage + acceptance evidence → Reconciliation
                  Verified settlement state / unresolved dispute
 ~~~
 
-The exact agreement mechanism is unresolved in this review. “Settlement pending” must remain separate from “execution failed.” A timeout observed by a client does not prove that an action had no effect. Before retrying, determine whether the original request was accepted or settled.
+The exact agreement mechanism is unresolved. Keep "settlement pending" separate from "execution failed."
+
+A client timeout does not prove the action had no effect. Before you retry, check whether the original request was accepted or settled.
 
 ## What belongs where?
 
@@ -46,10 +52,18 @@ The exact agreement mechanism is unresolved in this review. “Settlement pendin
 
 ## Identity boundaries
 
-A repository identity, developer account, mesh endpoint identity, provider identity, agent identity and wallet/validator signer serve different purposes. The design needs explicit bindings and revocation rules between them. Reusing a key or equating two identifiers without a contract obscures authority and makes incident recovery harder.
+Six identities serve different purposes: repository, developer account, mesh endpoint, provider, agent, and wallet or validator signer. The design needs explicit bindings and revocation rules between them. If you reuse a key or treat two identifiers as equal without a contract, authority becomes unclear and incident recovery gets harder.
 
 ## Failure ownership
 
-DevHub should identify invalid configuration or build failure. Marketplace should explain admission, terms and reconciliation failures. Mesh should distinguish no-start, running, failed and unknown execution outcomes. Chain integration should distinguish submission from verified transaction outcome. Freddie should preserve the caller's authority and report the state of the whole task across those systems.
+Each component owns a set of failures:
+
+| Component | Failures it should explain |
+| --- | --- |
+| DevHub | Invalid configuration and build failure |
+| Marketplace | Admission, terms and reconciliation failures |
+| Mesh | No-start, running, failed and unknown execution outcomes |
+| Chain integration | Submission versus verified transaction outcome |
+| Freddie | The state of the whole task across these systems, while preserving the caller's authority |
 
 See [ecosystem roles](./ecosystem.md), [Marketplace](../components/marketplace.md) and [security](./security.md).

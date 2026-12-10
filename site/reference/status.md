@@ -10,7 +10,8 @@ Status here means **what this documentation review established**, not the produc
 | AUTHEO module query contracts | Protobuf source mappings | Live gateway exposure, auth, quotas, response behavior |
 | Connectivity / L0 Mesh | Detailed peer, execution and node-lifecycle design | Release, supported runtime profiles, tested discovery/admission/recovery |
 | DevHub / OpenEdge | Project, build and GitOps handoff design | Released portal/integration, auth, schema, rollback workflow |
-| Marketplace | Offering, matching, evidence and settlement-intent design | Contract state/authority, metering/disputes, released terms |
+| Marketplace | Offering, matching, evidence and settlement-intent design; the owner states it is coming soon (4 December 2026) | Contract state/authority, metering/disputes, released terms |
+| DevHub deploy API | Live-tested 10 December 2026: API key, `POST /v1/git/deploy`, build reached `ready`, app answered 200 at `couchflare.app` (see [What is live](./live-status.md)) | Repository build commands need an isolated build executor (`BUILD_ISOLATION_UNAVAILABLE` otherwise); `*.apps.autheo.com` aliases did not connect |
 | Freddie | Persistent workflow and delegation design | Runtime release, enforceable scopes/caps/revocation/recovery |
 | Quantum-resilient transport | No AUTHEO deployment proof established in this review | Actual enabled algorithms, negotiation and key lifecycle |
 | Security, performance, SLA and compliance | No certification established by this review | Applicable independent assurance and approved claims |
@@ -19,7 +20,7 @@ Status here means **what this documentation review established**, not the produc
 
 - **Source-backed:** an identified revision contains the implementation or declaration.
 - **Configuration-published:** an owned repository publishes a network artifact.
-- **Live-tested:** a dated test against a named environment established a specific behavior. None is claimed in this update.
+- **Live-tested:** a dated test against a named environment established a specific behavior. None is claimed for the chain. The DevHub deploy path was live-tested on 10 December 2026.
 - **Design / planned:** intended behavior without reviewed release evidence.
 - **Unknown:** required evidence has not been established; this does not mean the feature is absent.
 
