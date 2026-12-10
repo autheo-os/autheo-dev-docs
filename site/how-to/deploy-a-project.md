@@ -22,7 +22,7 @@ curl -s -X POST https://dev.autheo.com/cloud/v1/git/deploy \
   -d '{"repo_url":"https://github.com/<owner>/<repo>.git","project":"my-site","branch":"main"}'
 ```
 
-The reply contains a build id. Useful options: `root_dir` for a monorepo subfolder, `target` to force `production` or `preview`, and `use_cache` to skip the dependency cache. Every field is listed in the [reference](../devhub/api.md#create-a-deployment).
+The reply contains a build id. The app is served at `https://<project>.couchflare.app` (not `couchflare.com`, which is the dashboard, and not the `*.apps.autheo.com` alias a build may report). Useful options: `root_dir` for a monorepo subfolder, `target` to force `production` or `preview`, and `use_cache` to skip the dependency cache. Every field is listed in the [reference](../devhub/api.md#create-a-deployment).
 
 ## Watch the build
 
@@ -51,6 +51,6 @@ Sensitive values are encrypted at rest. Redeploy afterwards so the new build see
 
 ## Check it worked
 
-Open the production address from the Projects page, and confirm the build log ends in `ready`. If it does not, see [Troubleshooting](../troubleshooting/index.md).
+Open the production address from the Projects page (it ends in `.couchflare.app`), and confirm the build log ends in `ready`. If it does not, see [Troubleshooting](../troubleshooting/index.md).
 
 Next: [connect a custom domain](./connect-a-custom-domain.md).

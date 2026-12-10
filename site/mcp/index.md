@@ -30,6 +30,8 @@ Every one is a **preview** until you call it again with `confirm=true`. The prev
 
 On 5 December 2026 deploy, redeploy, name retry and delete were exercised against the hosted DevHub at couchflare.com.
 
+Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com` is the dashboard and API host, not an app address. The `*.apps.autheo.com` alias that a build may report is not the address the app answers on. With `AUTHEO_PROFILE=dev` the deploy tools return and check the `couchflare.app` address.
+
 ## Install
 
 Needs Python 3 and git.
@@ -51,7 +53,8 @@ All configuration comes from the **process environment**. `.env.example` documen
 
 | Variable | Meaning / default |
 | --- | --- |
-| `AUTHEO_PROFILE` | `dev` points DevHub at the hosted `https://couchflare.com/cloud`; default `local` |
+| `AUTHEO_PROFILE` | `dev` points DevHub at the hosted `https://couchflare.com/cloud` and serves apps from `couchflare.app`; default `local` |
+| `AUTHEO_APPS_DOMAIN` | Domain deployed apps are served from (`https://<project>.<domain>`); `couchflare.app` on the dev profile |
 | `AUTHEO_DEVHUB_URL` | Private Hive admin origin; default `http://127.0.0.1:8786` |
 | `AUTHEO_HIVE_JWT` / `AUTHEO_HIVE_API_KEY` | DevHub bearer identity; the JWT wins if both are set |
 | `AUTHEO_HIVE_TEAM` | DevHub team; default `personal`; never forwarded to the Marketplace |

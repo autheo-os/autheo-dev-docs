@@ -1,6 +1,6 @@
 # Connect a custom domain
 
-Serve a project from your own domain instead of its preview address.
+Serve a project from your own domain instead of its default address, `https://<project>.couchflare.app`.
 
 **You need:** a deployed [project](./deploy-a-project.md), a domain you control, and access to its DNS at your registrar or DNS host.
 

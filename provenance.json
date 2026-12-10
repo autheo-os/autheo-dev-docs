@@ -147,7 +147,7 @@
     {
       "file": "mcp/index.md",
       "sourceSha256": null,
-      "publishedSha256": "812e5c2a1b8626afcca583bd595d9f6c077fc308e647a178f8b1d319264e0ca8",
+      "publishedSha256": "d963f35eb31cb9f64f91532d917dc95a096940b99c5c7ddedcf4cbb898288828",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "f0a48059296a95e759db990daad27441a686517f9c74caeedf21d6464463c052",
+      "publishedSha256": "bf96d2e2d8f75a6c5412d058ac593a51cc2e2dde6e5eaed81c1de68d26aa784a",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -441,7 +441,7 @@
     {
       "file": "how-to/deploy-a-project.md",
       "sourceSha256": null,
-      "publishedSha256": "1f0256877b7fb7510efabf1fcf50e42a99d3cacf32cfc8a04e75d81859d19313",
+      "publishedSha256": "87b0d9a93a429e05e1754fb36f1a777556c104ce400a91bbaef803f955095a3d",
       "adaptation": null,
       "added": "2026-12-10",
       "sources": [
@@ -452,7 +452,7 @@
     {
       "file": "how-to/connect-a-custom-domain.md",
       "sourceSha256": null,
-      "publishedSha256": "e9ad257512a92e45f826585373e788c9ce023f3b4c3c026f10ae0ca9fb7173ad",
+      "publishedSha256": "03eae6474fe9b5ae8552f9b29953bec4a95f559630f6501dd28f133be6b20ef3",
       "adaptation": null,
       "added": "2026-12-10",
       "sources": [

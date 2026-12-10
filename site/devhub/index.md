@@ -61,6 +61,10 @@ Team settings is where you create the API key an agent or the MCP server uses (s
 
 Enterprise settings hold SAML, SCIM, audit-log streaming and IP blocking.
 
+## Where your app is served
+
+Deployed apps are served at `https://<project>.couchflare.app`. `couchflare.com` is the dashboard and API host, not an app address. The `*.apps.autheo.com` alias that a build may report is not the address the app answers on. A custom domain replaces it; see [Connect a custom domain](../how-to/connect-a-custom-domain.md).
+
 ## Deploy with the CLI
 
 The DevHub CLI is built from `crates/shadw-cli`; the binary is `shadw`.
