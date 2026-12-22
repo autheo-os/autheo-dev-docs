@@ -42,6 +42,6 @@ Pick the journey that matches your role and see where each path stands. There ar
 
 | Step | Do | Status |
 | --- | --- | --- |
-| Connect to testnet | Chain ID 21270 at `rpc.testnet.autheo.com` | Live: answered on 2026-12-10; mainnet relaunch in December 2026 ([L1 networks](./l1-networks.md)) |
+| Connect to testnet | Chain ID 21270 at `rpc.testnet.autheo.com` | Live: answered on 2026-12-10; mainnet relaunch in January 2027 ([L1 networks](./l1-networks.md)) |
 | Use chain APIs | Cosmos and EVM API families | Source-backed ([API reference](../reference/api.md)) |
 | Run a node | Follow [node preparation](../guides/node-operator.md) with an approved release | Guide |

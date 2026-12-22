@@ -2,6 +2,10 @@
 
 Changes to this documentation site. Product release notes live in each product repository.
 
+## 2026-12-22
+
+- **Mainnet date moved.** The owner moved the mainnet relaunch, and the test and mainnet DevHub instances that go live with it, from December 2026 to January 2027.
+
 ## 2026-12-10
 
 - **Clarity pass and status update, all pages.** Plain-language rewrite of every guide and concept page; status wording now follows the owner statement of 4 December 2026 and the checks of 10 December 2026 (DevHub deploys, apps at `<project>.couchflare.app`, MCP 62 tools, Marketplace coming soon). `api.autheo.dev` is documented as not resolving. Open questions are listed in the planning repository's reconciliation record.

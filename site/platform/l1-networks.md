@@ -5,7 +5,7 @@ Use this page to connect a wallet or app to the Autheo testnet and to find the p
 The L1 is an EVM-capable Cosmos SDK chain (CometBFT consensus, Ethermint EVM; see [architecture](../concepts/architecture.md)). It has a **testnet**, which DevHub's marketplace settlement targets, and a published **mainnet** configuration.
 
 ::: warning Status on 2026-12-10
-The current testnet uses EVM chain ID `21270` and answered on 2026-12-10 at `https://rpc.testnet.autheo.com`. Mainnet (EVM chain ID `2127`) gets a relaunch in December 2026, and the testnet-to-DevHub connection follows in December 2026. An older testnet used chain ID 785; it is retired (see the history note below).
+The current testnet uses EVM chain ID `21270` and answered on 2026-12-10 at `https://rpc.testnet.autheo.com`. Mainnet (EVM chain ID `2127`) gets a relaunch in January 2027, and the testnet-to-DevHub connection follows in January 2027. An older testnet used chain ID 785; it is retired (see the history note below).
 :::
 
 ## Testnet (probed 2026-12-10)
@@ -57,7 +57,7 @@ The testnet THEO token and fee-split contract addresses are operator configurati
 | Binary | `autheod` |
 | Bech32 prefix | `autheo` |
 
-Source and full table: [network reference](../reference/networks.md). The mainnet public RPC and explorer were **not** probed for this documentation; mainnet gets a relaunch in December 2026, so obtain endpoints from an official source before connecting a wallet.
+Source and full table: [network reference](../reference/networks.md). The mainnet public RPC and explorer were **not** probed for this documentation; mainnet gets a relaunch in January 2027, so obtain endpoints from an official source before connecting a wallet.
 
 ## Which network should I use?
 

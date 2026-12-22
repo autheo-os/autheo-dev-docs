@@ -36,10 +36,10 @@ The red badges are the go-to-market order from the Autheo "go-to-market 1.0" pla
 Status as of **2026-12-10**. Details are on the [roadmap](./roadmap.md) and [live status](../reference/live-status.md) pages.
 
 - **Live:**
-  - **DevHub.** The dashboard is at dev.autheo.com (sign-in with a wallet, GitHub, Google or email). The API base is `https://dev.autheo.com/cloud`. A deploy through the API built and became "ready" on 2026-12-10, and the app answered at `https://<project>.couchflare.app`. DevHub status: Testing, moving to full live. Two instances, one for testnet and one for mainnet, go live in December 2026. `couchflare.com` is the backup address of the same DevHub.
+  - **DevHub.** The dashboard is at dev.autheo.com (sign-in with a wallet, GitHub, Google or email). The API base is `https://dev.autheo.com/cloud`. A deploy through the API built and became "ready" on 2026-12-10, and the app answered at `https://<project>.couchflare.app`. DevHub status: Testing, moving to full live. Two instances, one for testnet and one for mainnet, go live in January 2027. `couchflare.com` is the backup address of the same DevHub.
   - **Autheo MCP server.** 62 tools: 52 read-only and 10 opt-in write tools.
   - **Public docs and pricing in THEO.** Checked 2026-10-12.
-- **Chain:** the testnet (chain ID 21270) is live: RPC `https://rpc.testnet.autheo.com` answered on 2026-12-10. Mainnet (chain ID 2127) gets a relaunch in December 2026, and the testnet-to-DevHub connection follows in December 2026.
+- **Chain:** the testnet (chain ID 21270) is live: RPC `https://rpc.testnet.autheo.com` answered on 2026-12-10. Mainnet (chain ID 2127) gets a relaunch in January 2027, and the testnet-to-DevHub connection follows in January 2027.
 - **Coming soon:** the Marketplace.
 - **Running:** the Layer 0 mesh. DevHub's Constellation page shows 3 nodes in 2 regions over iroh QUIC, and more nodes are being added. Source for its fabrics exists (iroh QUIC networking, Fluid compute, GuardianDB replication).
 - **Planned:** the open multi-provider mesh, where outside providers sell capacity through the Marketplace.

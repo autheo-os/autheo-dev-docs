@@ -2,7 +2,7 @@
 
 This page explains what DevHub does and how it fits with OpenEdge, the GitOps bridge (GitOps means deployment config lives in a Git repository and is synced from there). You get the control-plane model, the objects you will meet, and the developer workflow.
 
-**Status: Testing, moving to full live.** DevHub runs as two instances, one for testnet and one for mainnet, going fully live in December 2026. It already deploys projects and databases. OpenEdge GitOps runs the live deployments. The main address is `https://dev.autheo.com` (API base `https://dev.autheo.com/cloud`); `couchflare.com` is the backup address of the same DevHub. A deploy through the DevHub API (`POST /v1/git/deploy`) built and reached "ready" on 10 Dec 2026; the app answered over HTTPS at `https://<project>.couchflare.app`. For hands-on use, see the [DevHub page](../devhub/index.md).
+**Status: Testing, moving to full live.** DevHub runs as two instances, one for testnet and one for mainnet, going fully live in January 2027. It already deploys projects and databases. OpenEdge GitOps runs the live deployments. The main address is `https://dev.autheo.com` (API base `https://dev.autheo.com/cloud`); `couchflare.com` is the backup address of the same DevHub. A deploy through the DevHub API (`POST /v1/git/deploy`) built and reached "ready" on 10 Dec 2026; the app answered over HTTPS at `https://<project>.couchflare.app`. For hands-on use, see the [DevHub page](../devhub/index.md).
 
 The parts that are **planned** are Marketplace placement and the open multi-provider mesh. The L0 (Layer 0) mesh itself is running. Sample manifests and CLI verbs in the planning material are sketches.
 

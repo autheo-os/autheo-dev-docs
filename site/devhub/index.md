@@ -28,7 +28,7 @@ Post-quantum key agreement, hardware attestation, veritas reputation and on-chai
 
 ## What is live today
 
-Status: Testing, moving to full live. DevHub runs as two instances, one for testnet and one for mainnet, in December 2026. It already deploys projects and databases. The main address is [dev.autheo.com](https://dev.autheo.com); [couchflare.com](https://couchflare.com) is the backup address of the same DevHub.
+Status: Testing, moving to full live. DevHub runs as two instances, one for testnet and one for mainnet, in January 2027. It already deploys projects and databases. The main address is [dev.autheo.com](https://dev.autheo.com); [couchflare.com](https://couchflare.com) is the backup address of the same DevHub.
 
 Checked on 10 December 2026, with a project deployed through the API:
 

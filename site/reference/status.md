@@ -9,7 +9,7 @@ Status here means **what this documentation review established**, not the produc
 | Mainnet configuration | Official configuration artifacts | Current liveness and peer reachability |
 | AUTHEO module query contracts | Protobuf source mappings | Live gateway exposure, auth, quotas, response behavior |
 | Connectivity / L0 Mesh | The Layer 0 mesh is running (DevHub's Constellation page shows 3 nodes in 2 regions over iroh QUIC); more nodes are being added. The open multi-provider mesh, where outside providers sell capacity through the Marketplace, is planned | Supported runtime profiles, tested discovery/admission/recovery |
-| DevHub / OpenEdge | Testing, moving to full live (two instances, testnet and mainnet, December 2026). OpenEdge GitOps is in use today and runs the live deployments | Released portal/integration, auth, schema, rollback workflow |
+| DevHub / OpenEdge | Testing, moving to full live (two instances, testnet and mainnet, January 2027). OpenEdge GitOps is in use today and runs the live deployments | Released portal/integration, auth, schema, rollback workflow |
 | Marketplace | Offering, matching, evidence and settlement-intent design; the owner states it is coming soon (4 December 2026) | Contract state/authority, metering/disputes, released terms |
 | DevHub deploy API | Live-tested 10 December 2026: API key, `POST /v1/git/deploy`, build reached `ready`, app answered 200 at `couchflare.app` (see [What is live](./live-status.md)) | Rollback workflow and quotas |
 | Freddie | Status: Design. Persistent workflow and delegation design | Runtime release, enforceable scopes/caps/revocation/recovery |

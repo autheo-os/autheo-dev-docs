@@ -6,7 +6,7 @@ Use this page to see what is live, what is source-backed and what is still plann
 
 | Box | Live (probed) | Source-backed | Planned / gaps |
 | --- | --- | --- | --- |
-| **1 · DevHub IDE toolkit** | dev.autheo.com dashboard (sign-in) and API at `https://dev.autheo.com/cloud`; API deploys built and became "ready" (2026-12-10). Public site, docs and pricing checked 2026-10-12 | Deploys, previews, rollback, domains, data, logs, CLI, local node | Testing, moving to full live: two instances (testnet, mainnet) in December 2026. Remaining `shadw` identifiers in the CLI and package names |
+| **1 · DevHub IDE toolkit** | dev.autheo.com dashboard (sign-in) and API at `https://dev.autheo.com/cloud`; API deploys built and became "ready" (2026-12-10). Public site, docs and pricing checked 2026-10-12 | Deploys, previews, rollback, domains, data, logs, CLI, local node | Testing, moving to full live: two instances (testnet, mainnet) in January 2027. Remaining `shadw` identifiers in the CLI and package names |
 | **1 · Full-stack SDKs** | REST API | Vercel-compatible TS client, agent-trust Python/JS, MCP server | First-party typed Autheo SDKs (TS, Python, Rust) under one auth model |
 | **1 · Workflow / DAG tool** | `/workflows` (sign-in) | Durable runs, graph manifest, replay/cancel/wakeup, console | Visual DAG editor; agent-authored workflows |
 | **1 · Agentic OS** | MCP server live (62 tools: 52 read-only, 10 opt-in write) | JARVIS stack catalog, agent trust, GPU inference | Joined agent path: plan → policy → MCP → DevHub → receipt |
@@ -15,8 +15,8 @@ Use this page to see what is live, what is source-backed and what is still plann
 | **3 · Compute/storage marketplace** | Coming soon. `marketplace.autheo.dev` did not resolve on 2026-10-12 | Listings link-out, placement policy v1, private HMAC routes, browser and self-hosted nodes | Capacity holds, allocation callbacks, usage ingestion, public host |
 | **Developer usage** | Pricing in THEO (2026-10-12) | Rate card metering, ledger, THEO wallet checkout | Metered marketplace usage streams |
 | **THEO** | Display price feed `/api/market-reference/theo` (2026-10-12) | Fee-split settlement V2 verification | Mainnet settlement profile |
-| **L1 testnet** | Testnet chain ID 21270: RPC `https://rpc.testnet.autheo.com` answered on 2026-12-10 (block 1,492,495); faucet and explorers answered 200 | Settlement profile `autheo-testnet-v1` | Testnet-to-DevHub connection (December 2026); published testnet token/contract addresses |
-| **L1 mainnet** | Not probed | Published config `autheo_2127-1` (EVM chain ID 2127) | Mainnet relaunch in December 2026; settlement on mainnet |
+| **L1 testnet** | Testnet chain ID 21270: RPC `https://rpc.testnet.autheo.com` answered on 2026-12-10 (block 1,492,495); faucet and explorers answered 200 | Settlement profile `autheo-testnet-v1` | Testnet-to-DevHub connection (January 2027); published testnet token/contract addresses |
+| **L1 mainnet** | Not probed | Published config `autheo_2127-1` (EVM chain ID 2127) | Mainnet relaunch in January 2027; settlement on mainnet |
 
 ## What would move each box to "live"
 

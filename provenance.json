@@ -27,7 +27,7 @@
     {
       "file": "concepts/ecosystem.md",
       "sourceSha256": "abf6884d14fc2b65cbc3adf451492a2eae38ee37bd35da170337affd80f03548",
-      "publishedSha256": "c950fdb67b98a7f1372725cff03b23aa180f3441a2d03e79a2dbdbd32f2868b5",
+      "publishedSha256": "df974463896736e1988fbb4832fc203b1d288b9d87d81962f6b1940fb7cfee42",
       "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
@@ -57,7 +57,7 @@
     {
       "file": "components/devhub.md",
       "sourceSha256": "376d1b14a93bde158791671b5c3faf268dab62809132fee58b15f2a63836cc61",
-      "publishedSha256": "bdd12a32453b01a60c223da317752cb0e6b4b484cc7b91ee9203ba84e81a82cc",
+      "publishedSha256": "cf88499ec88342159029193e14ce43481b490ce1e17c5b146e7b6c0c45f8afa7",
       "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
@@ -111,7 +111,7 @@
     {
       "file": "reference/status.md",
       "sourceSha256": "955f3f265d85c9679cf66accee2fd5e2efc792dfac800b922560b6236b113a85",
-      "publishedSha256": "9c654bce57c560950525847b14ca80f4fc01bd05193fc9bf7d1d778d64f921bb",
+      "publishedSha256": "f46669fe9d4b8fe67e6ec77c2566c8d6b61947dda692a868fd01d8c69467734d",
       "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "fc2ed61f49d5d72ddaf805f9b7aa24dfde81987595bbfa65fe82abeede6f1a77",
+      "publishedSha256": "6d11c003699664d9bd5d657e1002123eb982d643cb6a86d981908ad2506673e4",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -218,7 +218,7 @@
     {
       "file": "reference/faq.md",
       "sourceSha256": null,
-      "publishedSha256": "575278fc35078925bb44c9a3729a895137085f7c827c492cd6c057d1f8152058",
+      "publishedSha256": "d9c83f9a9d2df3e377cfc08a03fb3b2b1bc0185991e654284d65d17bb9e29af1",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -228,7 +228,7 @@
     {
       "file": "reference/changelog.md",
       "sourceSha256": null,
-      "publishedSha256": "6bd6b4eec5ad527e3077639fac23ff3ed4fe2d2ffb6764375f171231893bb075",
+      "publishedSha256": "02145ab27c54fc57df1d34cef34e4fecc0a484e0f1c6f24bb7e8a7c0de563c46",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -238,7 +238,7 @@
     {
       "file": "reference/live-status.md",
       "sourceSha256": null,
-      "publishedSha256": "f8beebcde4245c8a62cae472f0603c0604f2c8c9d26a90555dad50f87952e7dc",
+      "publishedSha256": "6cb2a845389ddd2ee86df123dc64cb187ea7b5ba5c9cbbe44897b90f8bc949a3",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -260,7 +260,7 @@
     {
       "file": "platform/index.md",
       "sourceSha256": null,
-      "publishedSha256": "338b76dadea719588420f695c4e31810e4283ea9576520ae1e12bc0f96a74469",
+      "publishedSha256": "47a82bf962062a6062b45bf0a0b7353e907608f1fb8d1ce23239acb2f907c7d3",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -308,7 +308,7 @@
     {
       "file": "platform/developer-usage.md",
       "sourceSha256": null,
-      "publishedSha256": "48bd5d98214c6daa76ced40da577e2d2902bf0db4537fc2b9454cbf1517462de",
+      "publishedSha256": "ccf175bf50873ecd2c63559773f643c43112032758ec0d6fe27106f636061731",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -335,7 +335,7 @@
     {
       "file": "platform/theo-economy.md",
       "sourceSha256": null,
-      "publishedSha256": "cf6af2e9ead02887b19b2c6a39611ae3c515e7b476f425752a6b6933ec0d9b94",
+      "publishedSha256": "0635152b5afbcf88ac38cb7c7f405b1362b3dedcd050abcf39a4b9b9d716b719",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -348,7 +348,7 @@
     {
       "file": "platform/l1-networks.md",
       "sourceSha256": null,
-      "publishedSha256": "7d6a190562f286ec8cb6d560790cbc6923cbd5a080bcba9d92f44995d15e108f",
+      "publishedSha256": "2db0bac4ffea481abb560aae1fb7aa36be3c1f989dc57e48535b5375d54bf8f0",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -361,7 +361,7 @@
     {
       "file": "platform/journeys.md",
       "sourceSha256": null,
-      "publishedSha256": "bc175199ba86396c208e7a7719f2e9d68f65c43761607dae9e3b7905c1b1ce6b",
+      "publishedSha256": "2190562354110c91734ec9dbb1bf290e59f10b0018e2d9ceb0ca8c9ad31cd489",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -373,7 +373,7 @@
     {
       "file": "platform/roadmap.md",
       "sourceSha256": null,
-      "publishedSha256": "f8508f64214abc1dfa266d57a29471aedbc7e67c343b3adf149d074a634cf426",
+      "publishedSha256": "479f197b0e03d7a38a2a9da4bf6f2cf6c52f49b2d7aab1544b68908b02c5cb8b",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -386,7 +386,7 @@
     {
       "file": "platform/stack.md",
       "sourceSha256": null,
-      "publishedSha256": "704790411cfe19a92767918e6a14093c8ad1154554025b5f78bde2baca8fc86e",
+      "publishedSha256": "0a3815fe5fd195daf9da5bd23a37a8da48c1afbad49a9d7bc734c2c1a16930d5",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [

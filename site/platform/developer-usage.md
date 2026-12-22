@@ -33,7 +33,7 @@ Usage is accumulated per tenant from live metrics, charged as deltas, and every 
 
 ## Paying in THEO
 
-To pay for a plan or credits in THEO, use DevHub's checkout ([`ui/lib/theo-wallet.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/theo-wallet.ts), `theo_network` and `verify_theo_settlement` in [`admin.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/admin.rs)). Checkout is source-backed; it needs an operator-configured network, and the testnet connection to DevHub is planned for December 2026.
+To pay for a plan or credits in THEO, use DevHub's checkout ([`ui/lib/theo-wallet.ts`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/ui/lib/theo-wallet.ts), `theo_network` and `verify_theo_settlement` in [`admin.rs`](https://github.com/autheo-os/L0_devhub_deploy/blob/29abc9f68731963039a2fbfc3371f0237c93d39e/crates/hive-cloud/src/admin.rs)). Checkout is source-backed; it needs an operator-configured network, and the testnet connection to DevHub is planned for January 2027.
 
 1. You connect MetaMask, Coinbase Wallet or Keplr (EVM mode). The provider object never leaves the page.
 2. DevHub shows the operator-configured network: chain ID, RPC, explorer, THEO token address, treasury address, decimals and required confirmations. If any value is missing or unsafe, checkout is disabled instead of guessing.
