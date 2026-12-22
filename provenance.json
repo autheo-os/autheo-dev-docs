@@ -27,7 +27,7 @@
     {
       "file": "concepts/ecosystem.md",
       "sourceSha256": "abf6884d14fc2b65cbc3adf451492a2eae38ee37bd35da170337affd80f03548",
-      "publishedSha256": "df974463896736e1988fbb4832fc203b1d288b9d87d81962f6b1940fb7cfee42",
+      "publishedSha256": "170b693a693705146d0cc1b6f6d87240f73514205670ae367a562e3b87e38dac",
       "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
@@ -57,7 +57,7 @@
     {
       "file": "components/devhub.md",
       "sourceSha256": "376d1b14a93bde158791671b5c3faf268dab62809132fee58b15f2a63836cc61",
-      "publishedSha256": "cf88499ec88342159029193e14ce43481b490ce1e17c5b146e7b6c0c45f8afa7",
+      "publishedSha256": "0c8153adb821143744a200452d5f6fd91df86bea0e4ab504113d647cbc4d0642",
       "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
@@ -111,7 +111,7 @@
     {
       "file": "reference/status.md",
       "sourceSha256": "955f3f265d85c9679cf66accee2fd5e2efc792dfac800b922560b6236b113a85",
-      "publishedSha256": "f46669fe9d4b8fe67e6ec77c2566c8d6b61947dda692a868fd01d8c69467734d",
+      "publishedSha256": "694ae0562ed5641bbcb6575eeae5058c0a9f9c1a0aad5c0b63a24c98f410d25c",
       "adaptation": "2026-12-10 clarity pass: plain-language rewrite, status wording aligned with the owner statement of 2026-12-04 and live checks of 2026-12-10 (DevHub deploy, couchflare.app, MCP 62 tools, testnet RPC silent). Evidence links and probes kept and dated."
     },
     {
@@ -123,7 +123,7 @@
     {
       "file": "reference/glossary.md",
       "sourceSha256": "ad28b80dbb1524e1d00afbd755f608af979b0abb4e8bcfbb614e3ed523034495",
-      "publishedSha256": "d60930c59f663ef156d32752023e2d9fd219e2cc638303dc071a92b88c4e6d2d",
+      "publishedSha256": "707a5ced67fb8fc006421f44f1c1f0f68a494711b031289770cc200696daef55",
       "adaptation": "2026-10-12: appended platform-map terms (Autheo Labs, testnet, placement policy, release, AtomicFeeSplit V2, workflow run, browser node, active CPU). Existing definitions unchanged."
     },
     {
@@ -168,7 +168,7 @@
     {
       "file": "devhub/index.md",
       "sourceSha256": null,
-      "publishedSha256": "6d11c003699664d9bd5d657e1002123eb982d643cb6a86d981908ad2506673e4",
+      "publishedSha256": "7f866d1f0739101d71f871e700d1f17aab898e48f5125f8513ca2516c1cb999a",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -218,7 +218,7 @@
     {
       "file": "reference/faq.md",
       "sourceSha256": null,
-      "publishedSha256": "d9c83f9a9d2df3e377cfc08a03fb3b2b1bc0185991e654284d65d17bb9e29af1",
+      "publishedSha256": "e782bcb0923d97bc857697139d5d8a61b51c95e36210abf78a0d2779266b7ad5",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -228,7 +228,7 @@
     {
       "file": "reference/changelog.md",
       "sourceSha256": null,
-      "publishedSha256": "02145ab27c54fc57df1d34cef34e4fecc0a484e0f1c6f24bb7e8a7c0de563c46",
+      "publishedSha256": "9858b8ec1ff5495f42a8e75f0c2767f0c4aad0ca06cba9fceede84d4b664d6f9",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -238,7 +238,7 @@
     {
       "file": "reference/live-status.md",
       "sourceSha256": null,
-      "publishedSha256": "6cb2a845389ddd2ee86df123dc64cb187ea7b5ba5c9cbbe44897b90f8bc949a3",
+      "publishedSha256": "a1237a7fb772c3e672e118d334374c22fd94a20c17a5b66fb6b3f31b0272e0ba",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -260,7 +260,7 @@
     {
       "file": "platform/index.md",
       "sourceSha256": null,
-      "publishedSha256": "47a82bf962062a6062b45bf0a0b7353e907608f1fb8d1ce23239acb2f907c7d3",
+      "publishedSha256": "b2418a527ecdafac3ad0fecf7d91a3a1fc7317f37f6d29753aec143c9f3f279b",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -373,7 +373,7 @@
     {
       "file": "platform/roadmap.md",
       "sourceSha256": null,
-      "publishedSha256": "479f197b0e03d7a38a2a9da4bf6f2cf6c52f49b2d7aab1544b68908b02c5cb8b",
+      "publishedSha256": "e8499dc69191012df5d02ecef7d649f82085a049e573f4aa34747eb3a7e4711e",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [
@@ -386,7 +386,7 @@
     {
       "file": "platform/stack.md",
       "sourceSha256": null,
-      "publishedSha256": "0a3815fe5fd195daf9da5bd23a37a8da48c1afbad49a9d7bc734c2c1a16930d5",
+      "publishedSha256": "c9094e3262173f27fef3aced894bf57272b62d21e45312d78666150956fb6089",
       "adaptation": null,
       "added": "2026-10-12",
       "sources": [

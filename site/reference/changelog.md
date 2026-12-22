@@ -4,7 +4,8 @@ Changes to this documentation site. Product release notes live in each product r
 
 ## 2026-12-22
 
-- **Mainnet date moved.** The owner moved the mainnet relaunch, and the test and mainnet DevHub instances that go live with it, from December 2026 to January 2027.
+- **Mainnet date moved.** The owner moved the mainnet relaunch from December 2026 to January 2027. DevHub's testnet and mainnet instances connect to the chain then.
+- **DevHub is live.** Its status changes from "Testing, moving to full live" to "Live", by the owner's statement.
 
 ## 2026-12-10
 

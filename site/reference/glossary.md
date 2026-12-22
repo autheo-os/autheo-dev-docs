@@ -10,7 +10,7 @@
 | gRPC | Typed service interface defined by protobuf |
 | Genesis | Initial chain state/configuration artifact that must match the intended network |
 | THEO / aauth | Display unit and native denomination as published by the network source; see network reference |
-| DevHub | Autheo's developer cloud at dev.autheo.com (backup address couchflare.com): deploys Git projects and databases; status: testing, moving to full live; see [DevHub](../devhub/index.md) |
+| DevHub | Autheo's developer cloud at dev.autheo.com (backup address couchflare.com): deploys Git projects and databases; status: live; see [DevHub](../devhub/index.md) |
 | Marketplace | Commercial coordination concept, coming soon per the owner; not proof of a released payment contract |
 | Freddie | Status: Design. Agent-assisted operations concept; delegated permissions require a separate contract |
 | OpenEdge GitOps | Bridge from versioned application source to DevHub desired deployment state; in use today and runs the live deployments |

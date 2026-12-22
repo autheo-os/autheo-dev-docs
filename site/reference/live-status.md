@@ -19,7 +19,7 @@ This page records what requests returned on two dates: **10 December 2026** (wit
 | `https://evm-explorer.testnet.autheo.com` | 200 | EVM explorer is up |
 | `https://cosmos.testnet.autheo.com` | 200 | Cosmos explorer is up |
 
-Deploy works: a project deployed through `POST /v1/git/deploy` reached `ready` and its app answered at `https://<project>.couchflare.app`. DevHub status is testing, moving to full live (two instances, testnet and mainnet, January 2027). The owner states (4 December 2026) that the Marketplace is coming soon and the MCP server is live. Those two are statements, not probes.
+Deploy works: a project deployed through `POST /v1/git/deploy` reached `ready` and its app answered at `https://<project>.couchflare.app`. The owner states (22 December 2026) that DevHub is live; its testnet and mainnet instances connect to the chain in January 2027. The owner states (4 December 2026) that the Marketplace is coming soon and the MCP server is live. These are statements, not probes.
 
 ## Checked 12 October 2026 (anonymous)
 

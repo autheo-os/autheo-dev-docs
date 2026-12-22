@@ -6,7 +6,7 @@ Use this page to see what is live, what is source-backed and what is still plann
 
 | Box | Live (probed) | Source-backed | Planned / gaps |
 | --- | --- | --- | --- |
-| **1 · DevHub IDE toolkit** | dev.autheo.com dashboard (sign-in) and API at `https://dev.autheo.com/cloud`; API deploys built and became "ready" (2026-12-10). Public site, docs and pricing checked 2026-10-12 | Deploys, previews, rollback, domains, data, logs, CLI, local node | Testing, moving to full live: two instances (testnet, mainnet) in January 2027. Remaining `shadw` identifiers in the CLI and package names |
+| **1 · DevHub IDE toolkit** | dev.autheo.com dashboard (sign-in) and API at `https://dev.autheo.com/cloud`; API deploys built and became "ready" (2026-12-10). Public site, docs and pricing checked 2026-10-12 | Deploys, previews, rollback, domains, data, logs, CLI, local node | Live. Next: connect the testnet and mainnet instances to the chain (January 2027). Remaining `shadw` identifiers in the CLI and package names |
 | **1 · Full-stack SDKs** | REST API | Vercel-compatible TS client, agent-trust Python/JS, MCP server | First-party typed Autheo SDKs (TS, Python, Rust) under one auth model |
 | **1 · Workflow / DAG tool** | `/workflows` (sign-in) | Durable runs, graph manifest, replay/cancel/wakeup, console | Visual DAG editor; agent-authored workflows |
 | **1 · Agentic OS** | MCP server live (62 tools: 52 read-only, 10 opt-in write) | JARVIS stack catalog, agent trust, GPU inference | Joined agent path: plan → policy → MCP → DevHub → receipt |

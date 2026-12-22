@@ -20,7 +20,7 @@ DevHub's own README uses this layering ("The Autheo Developer Cloud": developer 
 | **Autheo L1** | Ordered state, THEO, settlement, durable evidence | Cosmos SDK, CometBFT, Ethermint EVM, IBC | Testnet live (chain ID 21270; RPC answered on 2026-12-10). Mainnet relaunch in January 2027; mainnet config published | [L1 testnet and mainnet](./l1-networks.md) |
 | **Marketplace** (3) | Sell and buy L0 capacity; pin placement; settle in THEO | DevHub marketplace boundary + Marketplace service | Coming soon. **Source-backed**; public host did not resolve on 2026-10-12 | [Compute and storage marketplace](./compute-marketplace.md) |
 | **Layer 0 mesh** | Run workloads on many independent nodes | iroh QUIC, Fluid compute, microVM cells, GuardianDB | **Running** (DevHub's Constellation page shows 3 nodes in 2 regions); more nodes are being added. The open multi-provider mesh is **planned** | [Layer 0 mesh](./l0-mesh.md) |
-| **DevHub** (1) | Turn code into running deployments | Dashboard, API, CLI, SDKs, workflows, agentic OS | **Live**: dashboard, API and deploys (checked 2026-12-10). Testing, moving to full live: two instances, testnet and mainnet, in January 2027 | [Build with DevHub](./build.md) |
+| **DevHub** (1) | Turn code into running deployments | Dashboard, API, CLI, SDKs, workflows, agentic OS | **Live**: dashboard, API and deploys (checked 2026-12-10). Two instances, testnet and mainnet, connect to the chain in January 2027 | [Build with DevHub](./build.md) |
 | **App ecosystem** (2) | Distribute apps, services and agents | Immutable releases, presets, templates | Releases **source-backed**; storefront **planned** | [App ecosystem](./app-ecosystem.md) |
 
 ## What each layer gives the one above
